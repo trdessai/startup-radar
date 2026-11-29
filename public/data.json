@@ -1,12 +1,272 @@
 {
- "generated_at": "2026-11-29T04:13:56.441509+00:00",
+ "generated_at": "2026-11-29T13:24:15.436452+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 11,
-  "fresh": 7,
-  "alerted": 0
+  "fetched": 23,
+  "fresh": 19,
+  "alerted": 5
  },
  "items": [
+  {
+   "id": "0e29cf414363",
+   "title": "UP CM inaugurates projects worth over Rs 502 crore on GIDA's 37th Foundation Day, launches Gorakhpur Trade Show",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNEpKRkQ5cENiVnh1ckpfVng0elIzMFRQMGk5WHh5RnpMdjFUc1V1VXhJVkJWTDRDZy1aQUNURG1qajRTVkx4SEdrbnhtVENWS3d6UFpWN3ZCZjYyUHAzVjFjZWp5bHEycDRSeTgzYmZBWUVUSjF1OWlwVE9jMGhhb2pGcHduVXJDVTBVWFJtS3lSYnNnQXB6bTRiZXFsSVAzMUd3Z01yY2QxUzJOekR0SHRSaC1aMjZwaFFzSlFVSU9jTkJ2ZUdTUjZFR1VCc2liY3h3bWh4UHc3SmNFTEtZRUxYMHQ?oc=5",
+   "source": "India's News.Net",
+   "published": "2026-11-29T13:20:57+00:00",
+   "score": 86,
+   "category": "launch",
+   "company": "UP CM",
+   "amount": "Rs502 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline",
+    "Rs502 crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "0de118f8d457",
+   "title": "Rocket New Shutdown: AI Vibe Coding Startup to Close on December 31 After Fundraise Collapse",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHBlTVdUaVlCUFZXbldHaWZYTTRmaHowNHB0Mk05UGc3Nk80dG9aMURkMUZYaVdYUUk2bWJBckwzcm11RjRiOU8zQWtxY3E4cUlLSXNOcjc5M0cyS3FPVzBTYzFleC1adDZ4b3M5Wk1hSWxpVEh3UGhYRjJONVBBUG5XRm9VZzVQM1BSdnNZb1gydS1YdEpsVQ?oc=5",
+   "source": "theopenpress.in",
+   "published": "2026-11-29T12:51:30+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "Rocket New Shutdown: AI Vibe",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "1058eabe464f",
+   "title": "AI app builder Rocket.new to shut down on December 31",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnhNSHdZajhQV2JaRFhVMkk2WGhHdjJmZFZwaVA0dUFvaEpaQlVJS0pSczQ3T21UUjA1TEd4dmZ1M19QWlBQMFNSdjBQeWh2RUtrQXRVOHRFYjlTYWhfRWtOemRuSlFRMWJncjRtRjJXWGRjU0JwWF9RYnRZSWNiRGVSNUVOdw?oc=5",
+   "source": "YourStory.com",
+   "published": "2026-11-29T12:44:29+00:00",
+   "score": 11,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "1b9695a93145",
+   "title": "Black Friday online shopping rises to $13.1 billion in the US",
+   "url": "https://economictimes.indiatimes.com/tech/technology/black-friday-online-shopping-rises-to-13-1-billion-in-the-us/articleshow/136267417.cms",
+   "source": "ET Tech",
+   "published": "2026-11-29T12:37:11+00:00",
+   "score": 38,
+   "category": "other",
+   "company": "Black Friday",
+   "amount": "$13.1 billion",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "$13.1 billion"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "2cef18677ba5",
+   "title": "Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year",
+   "url": "https://yourstory.com/2026/11/-bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-6-deals-a-year-",
+   "source": "YourStory",
+   "published": "2026-11-29T12:17:12+00:00",
+   "score": 36,
+   "category": "other",
+   "company": "Bertelsmann India Investments",
+   "amount": "15 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "15 million"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "2f726d4601d5",
+   "title": "Kolkata records 50% rise in data centre pipeline",
+   "url": "https://yourstory.com/2026/11/kolkata-records-50-rise-in-data-centre-pipeline-",
+   "source": "YourStory",
+   "published": "2026-11-29T12:13:02+00:00",
+   "score": 22,
+   "category": "other",
+   "company": "Kolkata",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "c94647010d52",
+   "title": "IKEA aims to double production in India in next 5 years; increase furniture manufacturing",
+   "url": "https://yourstory.com/2026/11/ikea-double-production-india-next-5-years-increase-furniture-manufacturing",
+   "source": "YourStory",
+   "published": "2026-11-29T12:10:41+00:00",
+   "score": 40,
+   "category": "other",
+   "company": "IKEA",
+   "amount": "400 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "400 million"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "c5baf4264f58",
+   "title": "Coca-Cola Launches Zero Zero in India, Takes Caffeine-Free Cola to Four Cities via Zepto",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2JNS0RnNFdpMlJybko5SVNMU3MyMGQ3d0pWZlBGME1WV0JRSFdjLXVRU0lzVktfMkFsaHdLeGpyS2ZtbFV3d09waW5EY3M1U0U1dXJjUGVRODRlNnlFQk9ZM2cwLXc2VjA2MzdoVnVtTFo5ZUhsWEdrV2FJOGNpUXd3R2JpRkRMZUNPLWpaRnFxVC1KdWZnNnMtRmY?oc=5",
+   "source": "ascendants.in",
+   "published": "2026-11-29T12:07:57+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Coca-Cola",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "22d0817d370a",
+   "title": "Drishti IAS State PCS Current Affairs for PCS Exam Preparation",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rb1NqVjJZMDJoYTg4akRnaWFUVllwaDJUc3JjQmlkX3dlblo5dXQ0emJYSnRmOVhXRGdUSC1TREdLQmJSc3ZuSl9Sdw?oc=5",
+   "source": "Drishti IAS",
+   "published": "2026-11-29T11:58:28+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Drishti IAS State PCS Current",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "6d8591f12719",
+   "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+   "url": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+   "source": "ET Tech",
+   "published": "2026-11-29T11:02:27+00:00",
+   "score": 65,
+   "category": "launch",
+   "company": "Samsung Electronics",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "0ecdafc46671",
+   "title": "What\u2019s next for Flipkart\u2019s Kalyan Krishnamurthy? Swiggy Instamart, Masters\u2019 Union cut jobs",
+   "url": "https://yourstory.com/2026/11/whats-next-for-flipkart-kalyan-krishnamurthy-instamart-masters-union-cut-jobs",
+   "source": "YourStory",
+   "published": "2026-11-29T10:51:38+00:00",
+   "score": 22,
+   "category": "other",
+   "company": "What\u2019s",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "c892082c86b4",
+   "title": "Accel-backed AI vibe-coding startup Rocket to shut down",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSDhZeFk5aXJRZkRPdWJrcGQtdTU5VXUtUzF4RlBKY2hFYXZkVC1HVFA2azg5VGJJMU9LVElYVm5mSG9fMlNTcVU2azdJTjFXZlF0Mnc0dWlSSnZVUE82QmpwNExhVGtsUmlLQlY1WU9qWW9kZEVvU2JBdm9iYk9PQk9JQUZqTmtIMTlwRVJZWjZHRk5lS1dqRlJuaWVVb3Q0ZUUybjl3Qm53aU9jN0Y1MTBEQ18yYW8tS194R2Nzby3SAcYBQVVfeXFMTy0weHJPaVloeDlGc3JPQ0VtcVBxUXFrQVJ0bW8tZ293bnhFeEpMZ251RWZqQ2daT3NDb2Yxajl5M003ZXgxd3pzaUoxbHY4T1lya2Y0MmZMX3JoMkpxSndnak55dnJjZDA5YVlDX3J2SU45ek5ablZORWlrei00VE5MVzBQSlVyS1U2RUFwNnlCZUhUT3lJdVE2U09sQ0ZYNDBJa0tITDBlZkxTSEVSM0FsTkhqT0JNOEtuM3VoaVkzVTl2ZE1R?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-11-29T09:55:52+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Accel-backed AI",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "a21e5a4e455f",
+   "title": "Mandaviya launches India's first Olympic film at landmark 100th Fit India Sundays on Cycle",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbllFRXRoclhDT1M5X3FsYjNPM2Roc3p4VWRveGZSTHBQbzhEVlc3Q3o0OXlqVkFQQndaWGlER3o2Yk1qenBZU2E1cHgwbzFiTURXaV9mQ2U1R3kteGd2RW5pVVE3aERWeVZDZVZPR1IyeGFDbXpTZTFSU3JEaDZmUmxzdE13UzA4UXhFMEoxSjgyMUk2OTEtQWwxVjNENGQzM1RXcVJtX0dVTFp6YW5pUDgyRkFETEp5akVaNWdIQUg1aTVBM1JxbFFvZXl5ZDjSAdQBQVVfeXFMT3BjLU5YblpuNXpwWlA1cVpLQ0ZWbi0xajVmTHRXVjVpRGhzTzRrbER6azNWZjBPQURDTEp0ZjZWdktha29iR0FEM0loRTQwVGVXbUpBWE95UkZ6Sm9XMWZUY25FT0h1Ujh2NXBkNC1VXzd2Y2NkSHNyM25aRGk5Nm1kQlExREJMR3BucF8yb3BMRm5jVDhYX2FJX2hQYUxQNnhVMUdMek1hZU96ZDdSRGZ4cWFBNzZsVHV5Y0F2TWc1b09jWktXaV9EalNxZmo3WnNRdDk?oc=5",
+   "source": "CNBC TV18",
+   "published": "2026-11-29T09:55:37+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Mandaviya",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "15b320ee1159",
+   "title": "Road to 2036 Olympics: India launches first Olympic film as 50,000 cyclists take to Pune streets",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcF9ROEVfQkE0c2lqNlFuRUNGZFNyMi02TnRPcHN0TGlZNUlPR1VJc1I0cWlpb1ZRbnFjdnJ0OEh6RGd1OTlKN1pxRjZMaEZYekNuTy1JRFloTTNTVFZITFgwR081WWZNR1l5cXVxZHd4S295Z3hQVmlvaXhXTlhYVkxGWGQ5STBPeC1HTnByX2tvNTE3ajRSSE5iRkliTjJrY3dqSGZXaFBXMUJSRm5NdmZwRjNQVEhxNGJwYUt2aFJOcl9aMnVMYlFPN3NnVFBsbUdFMW12dU1NQW9uODJRbmhqRTZsZkhCVXfSAe8BQVVfeXFMTmd4Z2ZtNy16M0Z0eUhIWmRuOXVRZ056N0ZreWIwRmN4azFZNUlHeGV6T21BQ2lqdENQaDRfUWFTNDJfS1ViRmZneXFfUENGdWhkbUthaW1nbzgwMy1SV1ZTTUlRVHFKZVp1UFZDZzN3VVAxLVZDNms0eGtnZk41Y0xxaEdMSmRQOW5YOHM1Q2h0RW42OEZXRFdhTGUxYXNWMWtucHlBNE1BZnpFNjY5UzJMbjFUV2pzQ1pPVUIySENZUzg5TXRsY0lNenBKWjI4alhWWF94bF83OFJrcTZGUk0xQ0tTQk1TYVNJUk9KYzg?oc=5",
+   "source": "Business Today",
+   "published": "2026-11-29T09:47:56+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Road",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "30fdd3f7d4c5",
+   "title": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
+   "url": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
+   "source": "YourStory",
+   "published": "2026-11-29T09:26:04+00:00",
+   "score": 22,
+   "category": "other",
+   "company": "Automation",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "9443c4065774",
    "title": "- MediaNama",
@@ -5078,176 +5338,6 @@
    "reasons": [
     "funding in headline",
     "$75 billion"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "ac576bc0262c",
-   "title": "India's Defence Strength Powering National Security through Self-Reliance",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
-   "source": "pib.gov.in",
-   "published": "2026-11-22T13:22:49+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Defence Strength Powering National Security",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "55e89fee9dd3",
-   "title": "M1xchange in talks with banks in Russia, Brazil for overseas expansion of India\u2019s TReDS model",
-   "url": "https://www.livemint.com/companies/news/m1xchange-in-talks-with-banks-in-russia-brazil-for-overseas-expansion-of-india-s-treds-model-11795325157574.html",
-   "source": "Livemint Companies",
-   "published": "2026-11-22T13:13:37+00:00",
-   "score": 48,
-   "category": "expansion",
-   "company": "M1xchange",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "expansion in headline"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "3431b3c6a34e",
-   "title": "Comet \u2018Crashes\u2019 a Kaali Peeli Taxi Into Its Khar Store in Mumbai to Launch a Limited-Pair Sneaker Inspired by the City\u2019s Iconic Cabs",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTVpsdjNxc0FxX28wX3dTSlVCa0tKb1JjM3NhVDhCRXZuY0FkdFZRTXppUEdXbTY5Z0NlSnlCZTlGUGtEcHBCOGpqa3hyeV9pbnVJUlV0LTlHd0w0WWVoYW1xMDgxV21rRkttVWQzSUczZF9iN1JGUTVEeENpYTJsUWpoZG1vcER1cWFRSU51WTFGYldRNnE0eVRuMW5WZ2wzXy0zS2tnUFhaQzYtSDhoWWhwUjB3bkc0T3BF?oc=5",
-   "source": "Startup Pedia",
-   "published": "2026-11-22T13:06:39+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Comet Crashes",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "7bb56eeaf56b",
-   "title": "VinFast To Build Dedicated E-Scooter Assembly Line At TN Plant",
-   "url": "https://inc42.com/buzz/vinfast-to-build-dedicated-e-scooter-assembly-line-at-tn-plant/",
-   "source": "Inc42",
-   "published": "2026-11-22T13:03:22+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "VinFast To Build Dedicated E-Scooter",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "a4da37d67d4d",
-   "title": "Narendra Modi",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb0VKMUFwM0piYkZpOWNKd1VYSHZHdllTNlNUYS13WjVyc0psbHpIWHk3eXF2cS1NQkE3RjNEbHhjVHdJSkVmMFFxZXQ0MktrMWY4alM3VFl5Z0FjaUJrbTZqSEczWTg5SV9RMmtza29mMjlHdTc4MWtwMkt0TDJkZW16QjFVM09VV2stR3E3MHNoREhHYl9ua1BnMFVjVWoyUkFDeXJja19VNjhNTldxeXU4cmxJTVBGODF6UEVHbHg2Sms5RHIycXlwbjRGQ3FDOEZsSXpiQng2N2dK?oc=5",
-   "source": "NarendraModi.in",
-   "published": "2026-11-22T12:37:39+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Narendra Modi",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "60152de0b0d0",
-   "title": "OrbitAID plans India's first space refuelling demo ahead of 2027 mission",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMm42SDFoeTc2QjJpNXhNejAzZ1B0T0M2ZHpXTkdGc1lXb3V4R0xvMnQwa00tTXY0ekRpN2ExT195V0dpRXNIbXdTQXRha1hxZ0NUSGRNcmZVeU1fQjFkRDA0NEc3T3RJX1JWQ2w0RHJNeWo3MzdHUFVwdGIyU1FFa2doa25hakRkTHpkM1VoUzFPMUowdnM3bDFpbUZBWHBYcW9TVDNVTV9hTS1ta3VtOVJFbXVCLVVvSUNvRnJBaTRVRVZkMzhnMTZYWVN5cWNmc1o0bDlzQnNQcWdKME1DTNIB5gFBVV95cUxOb1dBUGF3T01VWXdNZUl3c3U1Z1FzcGZmdFhmQjZtNWpGVk0tVXJ1TWdhM1FpdTRoV3BDMktYSHR6REhwdlFIUlV2UUVNTWZRenVwaDJCNm93U3dLYU5wU3FBVklxaUV5Tzlsd3dDc25RNnBIWVNzVU5RUkZ0WTNJd0dMbnVlc3gxdHZwM3BPTElQN2xKSTUxTUpwMHJxQXFGbUhvQks0ajJzUWFmeXowbXRHZVpVVTdqa1JkVlktQndULTdSYW9KaFdaMXhGRERGY2g5VFhZc2NzU0wtYS1SZktZanBHQQ?oc=5",
-   "source": "Business Standard",
-   "published": "2026-11-22T12:19:18+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "OrbitAID",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "64fed7983d6f",
-   "title": "CII proposes 15 financial sector reforms to boost long-term growth ambitions",
-   "url": "https://yourstory.com/2026/11/cii-15-financial-sector-reforms-boost-long-term-growth-ambitions",
-   "source": "YourStory",
-   "published": "2026-11-22T12:13:28+00:00",
-   "score": 22,
-   "category": "other",
-   "company": "CII",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "075d4bac73d3",
-   "title": "Bhima Gold launches bridal jewellery campaign featuring Janhvi Kapoor",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDAzYzF3LVlsOVVPdHlQT2tCaGlNcTFyQkl4c19FYXNaVWcwY3dGYjZVZHM4NnVEVnNybXVGaW9jUUNDWDhieFVSUl9OMjc0blRQc0lpOFd6RjVEbW5SWTI3c21LTDVxLVlKSmhPUkJoS2JTbV91aEkxcmhHc2d6TDZJckxsX2c4SHEtbWRSOG1tZFdSSnFuVG1VcXUwSXU4aExLSC1IR1NmeW1kY3JzZUdoNzhGNzlHcE00b3p1amx1elHSAcgBQVVfeXFMTzgwbkN0T2laSUk2X3dJQjFIbFdEUGVkVEN0Nkhfcml4cWVxckhyS1lWRDFsc3ZOdlNCcDliSWFXNEs5VVFCRWc2WXRZcTBQUVpGcHZndzJWZ2dfZUV6NVQ0ZnFjS2poNHlOV2pLbGhiM3JuNlR4dUd5djNkcGRVRFpwVlNRRHBQdGZDV1VQT01qRXpDOFU4Y193RGtNMk54ejkzUnQ3TDd2VXBuM2I2T0w5bzZNQ1hobDZsLVBWX0pMb1lVMVhhNlk?oc=5",
-   "source": "Storyboard18",
-   "published": "2026-11-22T12:01:01+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Bhima Gold",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "e717e8ee42d8",
-   "title": "Microsoft Plans National MSME AI Adoption Playbook With NITI Aayog, Samhita-CGF",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhNHlSR0I2Z29INlBwUEluQ0pSaVMtWk9KNGZNQTR2bXFKcE0wWHZnT0owNUJDR3hfYXQ5SEtCT3oyU0pHNzFQMXRDZnJEcGk4MjFwRHcwNFR3YlZqOGVTaGJoZ0pGTEthWWpJUERtRFJHYWw4UE5tXw?oc=5",
-   "source": "Sahyadri Startups",
-   "published": "2026-11-22T06:49:37+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Microsoft Plans National MSME AI",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "dd091947ca61",
-   "title": "The GTA VI-Sized Hole In Indian Gaming",
-   "url": "https://inc42.com/features/the-gta-vi-sized-hole-in-indian-gaming/",
-   "source": "Inc42",
-   "published": "2026-11-22T05:30:37+00:00",
-   "score": 61,
-   "category": "launch",
-   "company": "The GTA VI-Sized Hole In",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch"
    ],
    "alerted": true
   }

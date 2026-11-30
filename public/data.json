@@ -1,12 +1,267 @@
 {
- "generated_at": "2026-11-29T21:23:23.485375+00:00",
+ "generated_at": "2026-11-30T02:47:26.990654+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 4,
-  "fresh": 2,
-  "alerted": 0
+  "fetched": 36,
+  "fresh": 19,
+  "alerted": 8
  },
  "items": [
+  {
+   "id": "99760977f60a",
+   "title": "The Agentic Commerce Catch-22, Weekly Funding Rundown & More",
+   "url": "https://inc42.com/buzz/the-agentic-commerce-catch-22-weekly-funding-rundown-more/",
+   "source": "Inc42",
+   "published": "2026-11-30T02:30:11+00:00",
+   "score": 71,
+   "category": "funding",
+   "company": "The Agentic Commerce Catch-22 Weekly",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "825034636f96",
+   "title": "The Agentic Commerce Dilemma, Startup Funding Tanks & More",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU1VKc3dSUHJ2YmsyUjF6Mkw5aU8tbnNMMnlfTWpTUXNTMWtoZ0lhTV9LSUdYZFo4TW5mdEd5NE0zZkNfQ2kyYnBlUHVKNU9WeFNCUnVjenQzQVpMaS11OTNNdVhrVXJ6MW1KTDRwOVZLY1gzdjh1X1Bsb19IMnlKQklLNFNLR1VO?oc=5",
+   "source": "Inc42",
+   "published": "2026-11-30T02:30:11+00:00",
+   "score": 65,
+   "category": "funding",
+   "company": "The Agentic Commerce Dilemma Startup",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "94808eacccdd",
+   "title": "Indian startup raises 75 million USD to develop reusable missiles",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNlBUVTI4X3NQS3R4NzJ1Z0tacDhlazVaTm1rMmhKMlc2TURma3NIS19ucDNGSjRoc1JiX1VFazVkdUMxa2lLUW5fNHYzS1EyX3N2ejZEaWp0dHVWZ3lJSDctdVJoMFZCaDQ5M0ZpT0kxaUJRTFR2YnA0M0NQa25VMDJBLVBHbnQwWGdFZFZWUWdfNUJyN1lIY0oweVFiYTg3LUNxdWJJc2NCRzdpZFE?oc=5",
+   "source": "Laodong.vn",
+   "published": "2026-11-30T02:27:19+00:00",
+   "score": 71,
+   "category": "funding",
+   "company": "",
+   "amount": "75 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "75 million",
+    "no company named"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "37509a097f57",
+   "title": "India's Rocket to Shut Down at End of December After CEO's Serious Illness Derails Fundraising",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TREFLekJlMzhfMHZMTjFENHdKZWYxVEhSZTRGb0VlQ2t0S0pTSGt6c3ZiZWdiRzQtU21ybEttOFhGYjYwa0R4QzlvYnk4MXdBT2puVkk0WnlyQ1dyUTlFMkd6OXZGanBZb2dTQTRadmFmTmVLRlE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-30T02:26:00+00:00",
+   "score": 28,
+   "category": "other",
+   "company": "Rocket",
+   "amount": "",
+   "stage": "",
+   "founders": [
+    {
+     "name": "December After",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "5e577c464d37",
+   "title": "Japan's Digital Agency proposes chip-based identity checks for My Number-linked & benefit-payment bank accounts",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS01wbzdCWm5Uajc3Z1o5czhEUjExaUVBdkR3dUhVcDVVakpDWVNicFkyRDJUTnRtd0VtM1hyVGlnQUZ1bjZXTTJjWE8wckNRQWV5TlB2amJiRFg1QzVxQWJ3M19qN09uRjR5UG0zazhYWVQtbTk2emphdmEwblB1VG9DY24xXzAya0FrRlVFWWJ5SmttcjBGS3J6NE5XTE9uSzZabUxhOXFEbUdFQm5ZV0RENHJuY0ItYU5HUWNFZTZWWXFreUxOc3RvOHd3Tk4zNXE0?oc=5",
+   "source": "MediaNama",
+   "published": "2026-11-30T02:00:57+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Japan's Digital Agency",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "55589e95a729",
+   "title": "AI tests can reach outside the lab: who reports failures? Singapore panel examines accountability",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXVqWHc4OVdnRGNUZGFGVi1OTzg1VktrN0I5c3A0SzU2eUdkUmRubXRIelBNenVuV2wyNkIwTHdTcGdpb1IzalVtQXIyZDF4elN1WnZFcmpEVHY1TF8tT29hakk5dFdWRDRFZTl5N01MRzJ5YkNhRWNUSXZneGFjSGM4eUJWV3RaVUE4TE9YSlJURDBiQ3pVSUxJOUpiSGZfOUJxa0RXSHdnVjVldjY1ZUVjSjA1b21WODNZdFZ6ZHNEdw?oc=5",
+   "source": "MediaNama",
+   "published": "2026-11-30T02:00:56+00:00",
+   "score": 6,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "f4cb1e9deeb3",
+   "title": "Astrobase Space Technologies raises $75 million in Series A funding",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5",
+   "source": "Business Standard",
+   "published": "2026-11-30T00:50:00+00:00",
+   "score": 88,
+   "category": "funding",
+   "company": "Astrobase Space Technologies",
+   "amount": "$75 million",
+   "stage": "Series A",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$75 million",
+    "Series A"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "9fc5aa5c953f",
+   "title": "- Inc42",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXNDRU84QzBsYzdYUl9RYVpZTnV5bnRGa2dBSTJBcXpNaGgzMmhLTXd0Q01xUHZZTXNadnYwVnpLNjdTM1hqUFZfUTJHRXZMOEJWRlhmbUw4end2dFVDNVNVOW14SlRjLVZ1RnF4VDZmdkFYeG5lVkk2MnRPQmcwNVNoU1VFVDlpZWEwNU9ybWJFMzNUMkZOdDVlVQ?oc=5",
+   "source": "Inc42",
+   "published": "2026-11-30T00:48:27+00:00",
+   "score": 6,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "81071d69fd76",
+   "title": "Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in India",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEE?oc=5",
+   "source": "Moneycontrol.com",
+   "published": "2026-11-30T00:43:39+00:00",
+   "score": 88,
+   "category": "funding",
+   "company": "Astrobase",
+   "amount": "$75 million",
+   "stage": "Series A",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$75 million",
+    "Series A"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "5ae99dfa95df",
+   "title": "IRDAI\u2019s Bitter Pill For Insurtechs",
+   "url": "https://inc42.com/features/irdais-bitter-pill-for-insurtechs/",
+   "source": "Inc42",
+   "published": "2026-11-30T00:30:30+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "IRDAI\u2019s Bitter Pill For Insurtechs",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "d066b62efd41",
+   "title": "India's Astrobase raises $75M to build reusable rockets",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0s1cFlvOXg0eUh6UEZ6Y0RXVlpHVFc3S0gxcUUyN1VMeHdKNmc0dGZjTnRYdWtaZElvWUhTSzkzQ3FaTGRTS0RhTTJDY3A2dnJXMExiYXAwUFA4TUZyRzFvdGJ0bG95UE5meUtFMUJING41Z0JyZ2wyWl9oVzlaTUZoem5BRjRVR256Q0NhR1BlZw?oc=5",
+   "source": "Dealroom",
+   "published": "2026-11-30T00:29:42+00:00",
+   "score": 78,
+   "category": "funding",
+   "company": "Astrobase",
+   "amount": "$75 M",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$75 M"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "b6d88f55ac41",
+   "title": "Indian startup Astrobase raises $75 million for reusable rockets \u2014 TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYkhrdmZBU3ptS0dBYXFJUVZZUWJvV0lpUHMyUEhDQkZkS1R4TXdIaW4xWm5BYzNXSl9LLUZqQXczN2Y1c1lIeHFEdHo0VE9Oei1TUEtFQWJsRWxJbk9aSVVuSDRqVEhGMktHWWx2V19IX1ZRVjhyblV6UjM4eHEtOURXNmU0VVBTTEo5ckhBck02dUxPOUY0R2hxQjJRU3JKam40NDdyLTUwZkU4QVdv?oc=5",
+   "source": "UA.NEWS",
+   "published": "2026-11-30T00:12:59+00:00",
+   "score": 78,
+   "category": "funding",
+   "company": "Astrobase",
+   "amount": "$75 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$75 million"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "61c466342a48",
+   "title": "Buried in a lawsuit: Tata Trusts peg Tata Sons at \u20b912.1 trillion",
+   "url": "https://www.livemint.com/companies/news/tata-sons-listing-valuation-board-meeting-agenda-tata-trusts-11795959286365.html",
+   "source": "Livemint Companies",
+   "published": "2026-11-30T00:10:14+00:00",
+   "score": 36,
+   "category": "other",
+   "company": "Buried",
+   "amount": "\u20b93,39,201 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b93,39,201 crore"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "a0e5473c880f",
+   "title": "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1hQcjVDLXFCWHN6YVZkcTdsTjZnUHNoTGc1SUtwdkRTb0FNdmN3eTltb1FkaFNnb2RieDFUN3NzYUx5MHUwQktKWWdYcktvd0tvQk0wckNSTzgxcktpXzBvbFB1amRnS2ZicDVMcGEwMzRmODhpQlRuTEVnenN0Rkx2YVFsTDdpaTZkMEJ0SXprYWJVS2hPRFRhSm5GZFg2eURadDY4LTAtZ0pxNEhDbWJacmRtemlsUjYzNTNpTFNjUjUxY0xybTg0aXNUX0M5dFRzRVBxNHBadVlGcHhHTkowTXlFVWF0TDVnMVVIZm5oaFFpTDV3Q9IB_gFBVV95cUxNSnNpdHZ4N19qVm9sT0UwelZwRTIwa1paaGhVYnIwYWdiMy11VVdMU2tSM1BsOWZtOUFSQ1Q1UWkxdU9LcXctSTY0c0xpX3RQMXNtUTJmano2aUpNRHdRSTlTeDJNM1AwYkZYbHZsNnN5T1NlLXdfTm9SSFZhWUNfUUI4SUxaYWdVLVBfWXgtcFhEdjRLeEViNENfZjhGazROcU5ERDVqQVJCb3JBT3c5WVB1dFJKd19GVVo3SFE1ampRaHMtR014RUpqV18wNEVDN0RFb1JBcUlmOEgtSS1kZllQUUY2UHIwRTJaQ1p1eUIyTjJId2t3ZXlrbV95dw?oc=5",
+   "source": "Business Standard",
+   "published": "2026-11-29T23:34:00+00:00",
+   "score": 74,
+   "category": "funding",
+   "company": "Ripik.ai",
+   "amount": "$14 mn",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$14 mn"
+   ],
+   "alerted": true
+  },
   {
    "id": "b79c90743fd2",
    "title": "Daily Uttarakhand Current Affairs for UKPSC Exam (30-11-2026)",
@@ -5119,157 +5374,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "42616f3bd4b5",
-   "title": "After missing salary, employees at Indian-origin CEO's robotic soldier startup backed by Eric Trump lose health benefits",
-   "url": "https://www.livemint.com/companies/news/after-missing-salary-employees-at-indian-origin-ceos-robotic-soldier-startup-backed-by-eric-trump-lose-health-benefits-11795396927193.html",
-   "source": "Livemint Companies",
-   "published": "2026-11-23T01:38:59+00:00",
-   "score": 62,
-   "category": "funding",
-   "company": "After",
-   "amount": "",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Sankaet Pathak",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "funding"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "407676b02b36",
-   "title": "US rates will raise the bar for foreign investment in India: Jenny Johnson, CEO, Franklin Templeton",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdWJVUC1yX0xUcnlYcFZpRWpBRW1vWFMxNGxncF83ZVBmMldFbzZpZmRVMW44ajhjVVV1QUVramdjZzJhQWFTUDloYXN3ZXp4RGRwLTh3dlF5X1lpV0luQmtNeGZZdDRIYlg5d3NubHNuTzRUaTVpRDQ2clNKSHM5dUdZVjI2cE1jNE9OeGNtUG85NTU1NHp3anhtWkVXY0p0UVR1b2EyZnNiMXg5dFh0Y01DZV9fRlJuekNHRmhCMlhpZVYyblNVWTh1c2Eyd9IB0wFBVV95cUxOeXE5WnRxcXJyV0dDeDVFOHpqeUloM2hfM1dacEttREIxdFFYN05WNVIzczY2bkVKbUd2dHVQdzBZLW5WY09KazFvcHU4TS1pdVByX0xoZGZKR0NuMlgycTZETFRVWDdpSU1uNFhTWHFKc1paMmg1VlVlVXdyajZ4UkVndnlMYWxLMU9EaTRGekZSZUMwMFdQNGRoRTFHejZsSFM5YV94VktSOHdVQ3FrREtJLU45NmljOVJJd0MxSmpOSG9laUY0ckpiQjVmd2FXXzQ4?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-11-23T01:17:19+00:00",
-   "score": 28,
-   "category": "other",
-   "company": "US",
-   "amount": "",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Franklin Templeton",
-     "handle": null
-    },
-    {
-     "name": "Jenny Johnson",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "41f2b818a5ed",
-   "title": "Blue Dart Launches Next-Day Delivery from Srinagar to Five Major Indian Cities",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3JuY2lKc2Q2dXVCYXczXzJPZEJCeGl1ZUEyeUNVejFnTUg4aHpGQld0eUNiR1lOQ0xrT25QNDdCOFc0Q2RZbldqbUotMVFOQTZ0ZzNXUk9ZbDlkam1FcVM3LTBaand1WmZqRXpvbG9Xa2F2dGRrZnB0MEJxTmlSR2dJYzIwZ1pJamFlVmk4ZHRlOEdHazVRMllKWVd0ZXZrS3RuYXEzYkRFdnM5NjY1ZFFn?oc=5",
-   "source": "Machine Maker",
-   "published": "2026-11-23T00:56:15+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Blue Dart",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "31a1f0dcb852",
-   "title": "What Anthropic listing means for AI startups in India",
-   "url": "https://www.livemint.com/companies/start-ups/anthropic-ipo-impact-india-ai-startups-sarvam-gnani-11795162629316.html",
-   "source": "Livemint Companies",
-   "published": "2026-11-23T00:31:03+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "What Anthropic",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "5bdd4d3adcbb",
-   "title": "Fintech Stocks Put MDR Dreams On Hold",
-   "url": "https://inc42.com/features/fintech-stocks-put-mdr-dreams-on-hold/",
-   "source": "Inc42",
-   "published": "2026-11-23T00:30:44+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Stocks Put MDR Dreams On",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "220ac1f60aba",
-   "title": "Perfetti Van Melle to close 2026 at \u20b94,000 crore revenue; tough year ahead, says MD",
-   "url": "https://www.livemint.com/companies/news/perfetti-van-melle-to-close-2026-with-4-000-crore-revenue-tough-year-ahead-md-fmcg-chocolate-cocoa-confectionery-11795337168596.html",
-   "source": "Livemint Companies",
-   "published": "2026-11-23T00:30:39+00:00",
-   "score": 36,
-   "category": "other",
-   "company": "Perfetti Van Melle",
-   "amount": "\u20b94,000 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "\u20b94,000 crore"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "99b09d7c7b7b",
-   "title": "Bengaluru fintech Bright Money offers AI app for middle-income Americans",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2NudElJQk1GeFpQNGNVQy0tRjQxV0o1ZmpnY2p4ODBMTUtqN0JCaFdHRTJhcXVqVFhUWVItX0NaclBpRE9fTUNCZC0zTjZKWENTTzNleFNXUVI2VUliOVRRYVJCTnI2aUJrSnVaZ3ZCdEZINUM0ZXBOVVNjcEdpbkNyMHFzV1lvcXkyM2ZEenRUZEVsRERncUc4bWFVcG9yTnpuWUl3VWw1aW9EN2p4ZDM3Z0hVNHRVTmdIbw?oc=5",
-   "source": "NewsBytes",
-   "published": "2026-11-23T00:09:42+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Bengaluru",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "59b6d376ed86",
-   "title": "Bengaluru-based Bright Money builds AI-led fintech platform for US consumers",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYUZKS0M2VUFRRE1QX1EySUxoczRvcUI1VHU4aXhyV1gyQktaY0xCampfS2JfdzdIV1FKNWNTRk9qT0JNY1B2S2lacTBxdVJpcmRzbUV6THRneC0yalJObnpIWDBBU2l0YnVRc0NNZUxQY0dTbG13cjZaWXZZemc1S3E0T25yQ3lLZDI5TlNPNmV4MkZuOXJzX0hJbnl2bGgzd1NFYlMwRW9NS1dINnpWd0k1Z2pndmVjeVFabFZFN2dRdzJDQnRXZ2lwdmluOG1JQVVEUjcteVbSAdgBQVVfeXFMTWFGSktDNlVBUURNUF9RMklMaHM0b3FCNVR1OGl4cldYMkJLWmNMQmpqX0tiX3c3SFdRSjVjU0ZPak9CTWNQdktpWnEwcXVSaXJkc21Fekx0Z3gtMmpSTm56SFgwQVNpdGJ1UXNDTWVMUGNHU2xtd3I2Wll2WXpnNUtxNE9uckN5S2QyOU5TTzZleDJGbjlyc19ISW55dmxoM3dTRWJTMEVvTUtXSDZ6VndJNWdqZ3ZlY3lRWmxWRTdnUXcyQ0J0V2dpcHZpbjhtSUFVRFI3LXlW?oc=5",
-   "source": "Deccan Herald",
-   "published": "2026-11-22T23:56:48+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Bright Money",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   }
  ]
 }

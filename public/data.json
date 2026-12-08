@@ -1,12 +1,31 @@
 {
- "generated_at": "2026-12-08T11:59:00.779408+00:00",
+ "generated_at": "2026-12-08T23:06:41.125852+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 77,
-  "fresh": 52,
-  "alerted": 22
+  "fetched": 2,
+  "fresh": 2,
+  "alerted": 1
  },
  "items": [
+  {
+   "id": "c934541c1e0d",
+   "title": "Israeli startup Oraqon Labs raised a $23 million seed round for an AI-driven optical radar it says spots small drones that radio-based sensors miss, including fiber-optic models",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPNWZ1TkVYMzZ5UnR1U2MxaTNtRERSa0xOMTkyV2s2NHhRb0lNV1pDZmtUU3ZGV2RNdTRSY2lmTk84U1RXazFnLUtjQ1RSdlJoaTlOZ1ZfNEd5UXQ1UlVzV09tb2g1eG1selUwcU5VeUkzdkZrY1JRcFZIRnlCOW1wOG04YmZUSkltU1E4ckdkaUR1c3JIUmprZjhXbjQ0c3Q3cUpaVnhDUC14emJ5V2p1MjcyQlh4MDg4TVV6Wm9KekdoZmFpM3duU2VXZ3VjZXhPNlA5aHhZNE11SGlrRVBVbjFMX2YxYTJyN3RDWmt6aGNibFIwR3hSQWpVR3ZKN2dhdkZPMURNZ1UwdWFFeVVfQjJ5bVowMUstalRLelNKVVl5aFktM1V0YnVhTWw4akhYUEYxemt2OWNzQXV3VmxQT2YxVFdUWlRxQXhQVGlDekZRZU1MVk9sRDlR?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-08T19:13:07+00:00",
+   "score": 90,
+   "category": "funding",
+   "company": "Israeli",
+   "amount": "$23 million",
+   "stage": "Seed",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$23 million",
+    "Seed"
+   ],
+   "alerted": true
+  },
   {
    "id": "63f98e023b19",
    "title": "Craev Foods Raises \u20b910 Crore Seed Funding from OG Capital to Expand R&D and Manufacturing",
@@ -5309,187 +5328,6 @@
     "no clear event"
    ],
    "alerted": false
-  },
-  {
-   "id": "117d4d2c4df2",
-   "title": "India Leads Soket AI $27M Sovereign AI Seed Round",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWxKYm45VHo5bHZCVkwtaEg0Q0J4aU5VUURNdGdGMnZ6NFpxNl90WFhwUnRraWRjMVN6eFV1MjRXUkdHWWtYQk9NVFVuZzFaUm9hVE8wQm84N214UUZBX3NWUXhqZE5XR3VmNWpjVkw4MUplNzZOQjl3RTlIalAzTE9iS3h4dWVPR3c?oc=5",
-   "source": "CASRAI",
-   "published": "2026-12-01T19:22:25+00:00",
-   "score": 53,
-   "category": "other",
-   "company": "India Leads Soket AI $27M",
-   "amount": "$27 M",
-   "stage": "Seed",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "$27 M",
-    "Seed"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "d3e3d0ecc410",
-   "title": "CAT 2026: HiveSchool outpaces several Baby IIMs in placements, with two consecutive batches averaging over 16 LPA and a 31.5 LPA highest offer",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPT2c1MWF2TjFBNTBkNjVOMUhVWlh6TUYxLXEyRGJDVUx5cDRkMms0UkJIM0NZS0lGQmpaZHFtSzV0a1dMYTA3X2UtVDZFYTZaeTNPeFRUbHpzaVRSTHlNYmpLbmZic3BIMUVUb3pUWUV3QlgtOGZxTTRjVFVvdE9OT2tBNG9uRXRFaUJDb1piUV9KeDhjR1d6T214X18xUENXN0VaRTFoanVneFhhazJTSi0welFZN3JyV1hobWItYi1iZW54X3VjRmFFbG5ManNqbThHUmQyYmMzbl9pc0R3RnY5aFVXR0pQNEpDQUdqOTBFMENjYmJxOWUwbEZGYXRXZC1wTUtGZHBZUXNqTVE?oc=5",
-   "source": "India's News.Net",
-   "published": "2026-12-01T18:45:00+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "CAT",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "83ec5c25869d",
-   "title": "Amazon Kindle users alert: Ebook purchases move to Amazon.com, UPI, other local payment options discontinued",
-   "url": "https://www.livemint.com/companies/news/amazon-kindle-users-alert-ebook-purchases-move-to-amazon-com-upi-other-local-payment-options-discontinued-11796147201032.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-01T17:55:07+00:00",
-   "score": 48,
-   "category": "acquisition",
-   "company": "Amazon Kindle",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "acquisition"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "f9c8a0b2603f",
-   "title": "NeuralGarage Raises $3 Mn in Series A Funding to Expand AI Video Models Across Global Studios",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWRLelBmMlE0TmlqSm5ZS09sX0o4aHdudThpTHJUXzhpbnBQdG95Tjl5LXp2YzR0V0E2SGY4bEdTcFRydWpPVjB3RWZaeUk3dVRiNG00LUVVbG83R1pPUDBSdU1NZWlKYy1nY25hWTN1LVQtN0lXWmJoOVRHaFUyeXRJUFZTTFdTd1VyUUdPRVlWLVpvOEt0NUJZdXdFVWhhalhnczFVRG9vVEdPc0lyLWRGczZvd2xTbnJmVXRpa3g1ZHdLUFYzXzI1N3BzZw?oc=5",
-   "source": "Indian Startup Times",
-   "published": "2026-12-01T17:13:00+00:00",
-   "score": 80,
-   "category": "funding",
-   "company": "NeuralGarage",
-   "amount": "$3 Mn",
-   "stage": "Series A",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "$3 Mn",
-    "Series A"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "e2190066a25d",
-   "title": "IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYVM5UDBuczJFQVZLM2RuVE9hQVlEaXlXTnRtTEo5OWs4VERYYVBabVVwM1QybWNnZHhxeHFxSDhjZ2poQ0diSzBYdHZsM3RTWHBEdzhtc1hvWHFDLVE2czg2SDJsR19HMXVkZFJRTG52SzNhM0ZpMlZxcUc4Nm1XX0JkRWhiRTAxaVNlSnRHLXN0dm1zMTlweXo3d0l3N2EySGsyb0JNZjhEM2JSeWc0SFFwaHNjTGdhRjlCY194V09wb3ZXTWc2QXBR?oc=5",
-   "source": "CXOToday.com",
-   "published": "2026-12-01T17:00:07+00:00",
-   "score": 90,
-   "category": "funding",
-   "company": "IndiaAI Mission-backed",
-   "amount": "USD27 million",
-   "stage": "Seed",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "USD27 million",
-    "Seed"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "348cd4c8eaab",
-   "title": "FirstCry-backed Swara Baby Products raises Rs 239.6 Cr from anchor investors ahead of IPO",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaTVhZVZSa0swdU5DeHBBWkJhRTZLSGpPTzUzS1N2RWs4NFo5VTRjWlNWMVRZcnhNXzluUkM0WTZBMVQ3Vml3eV9HYnpxTzRwSWRRZkxTZ2hpMENYQ2pTVi1taVkyejI1QVZTMmxuUEw0Tm1tY0hhZ1luazFRTDdYRTIxTEdXakJtazRHS193eFFXYkN5akpkV09MaXBjclhRZ0pYR1RodHZYYnh2dDR3ZzFpY0lHLURmaHZsdEJvc0rSAcABQVVfeXFMTmk1YWVWUmtLMHVOQ3hwQVpCYUU2S0hqT081M0tTdkVrODRaOVU0Y1pTVjFUWXJ4TV85blJDNFk2QTFUN1Zpd3lfR2J6cU80cElkUWZMU2doaTBDWENqU1YtbWlZMnoyNUFWUzJsblBMNE5tbWNIYWdZbmsxUUw3WEUyMUxHV2pCbWs0R0tfd3hRV2JDeWpKZFdPTGlwY3JYUWdKWEdUaHR2WGJ4dnQ0d2cxaWNJRy1EZmh2bHRCb3NK?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-01T16:38:39+00:00",
-   "score": 78,
-   "category": "funding",
-   "company": "FirstCry-backed Swara Baby Products",
-   "amount": "Rs239.6 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "Rs239.6 Cr"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "1ef4f6d3216c",
-   "title": "Air India fundraising: Singapore Airlines approves $935 million capital infusion amid questions over Temasek exposure",
-   "url": "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-01T16:33:45+00:00",
-   "score": 70,
-   "category": "funding",
-   "company": "Air India",
-   "amount": "\u20b911,500 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding",
-    "\u20b911,500 crore"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "9cd54445fdf8",
-   "title": "Amazon offers trustworthy AI agents with humans in charge amid rising RoI calls",
-   "url": "https://www.livemint.com/companies/news/amazon-offers-trustworthy-ai-agents-with-humans-in-charge-amid-rising-roi-calls-11796116110930.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-01T16:31:03+00:00",
-   "score": 8,
-   "category": "other",
-   "company": "Amazon",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "India only in body",
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "f956a7b8f4aa",
-   "title": "PhysicsWallah to acquire College Vidya, TeamLease EdTech for Rs 134 Cr",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTHF0YnhMdnltQWJPdUN0eDQ4MzFSTDZ2WmtnQjdvMGY4QkJxdzRKUmtXUlJyV3hQOFNUUVRtNkZxVy1ockJSUHN4eUxfQzE4SktRNlY2NHMxVTFkME01MWRvWlI2SXZwOFdIcDM1blQxakthWmhGcWUzUmpYcWlaWE5Mdms3cGNsX01hUjYzYmhVSGxMLXhva2tPMmgtX3dRMFZ4cDlSb9IBpwFBVV95cUxNTHF0YnhMdnltQWJPdUN0eDQ4MzFSTDZ2WmtnQjdvMGY4QkJxdzRKUmtXUlJyV3hQOFNUUVRtNkZxVy1ockJSUHN4eUxfQzE4SktRNlY2NHMxVTFkME01MWRvWlI2SXZwOFdIcDM1blQxakthWmhGcWUzUmpYcWlaWE5Mdms3cGNsX01hUjYzYmhVSGxMLXhva2tPMmgtX3dRMFZ4cDlSbw?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-01T16:28:11+00:00",
-   "score": 32,
-   "category": "other",
-   "company": "PhysicsWallah",
-   "amount": "Rs134 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "Rs134 Cr"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "0e4602dc6d15",
-   "title": "Spalba Invests Over Rs 30 Crore to Launch Lead Khata, a Pay-Per-Enquiry Platform for Event Venues",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVlLNmY4blg2cnBON1RoTE81UHNkUEtrOEtyNW1EM2NMZUVLMXB6RmFWVVB3MWYxSldBUHJwaWJzQTFtM3RDYmxoQWlTbkpYSUpPTlFsWVV5bTJFdGpFWFQySTdfU21OMGtDNE9rQ2dQV2NHXzNzSk1ia2EzeWx4SGZBUE9HaEFySHlwM1UxTmhYalhBempvdWxJRE1xV0hHVjM1TGE2bGE3N2I1MVduNllpR1RqNW5yYkZoSEhKY3p6a3dFdnNyNDdOTVlrMzRhd0pz?oc=5",
-   "source": "Indian Startup Times",
-   "published": "2026-12-01T16:13:54+00:00",
-   "score": 73,
-   "category": "launch",
-   "company": "Spalba Invests Over Rs",
-   "amount": "Rs30 Crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "Rs30 Crore"
-   ],
-   "alerted": true
   }
  ]
 }

@@ -1,12 +1,293 @@
 {
- "generated_at": "2026-12-07T12:00:09.002497+00:00",
+ "generated_at": "2026-12-08T01:26:08.008810+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 73,
-  "fresh": 59,
-  "alerted": 15
+  "fetched": 22,
+  "fresh": 17,
+  "alerted": 6
  },
  "items": [
+  {
+   "id": "02ab49fcc13b",
+   "title": "Mela Ventures raises Rs 440 Cr as first close of Fund II",
+   "url": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii",
+   "source": "YourStory",
+   "published": "2026-12-08T00:35:00+00:00",
+   "score": 82,
+   "category": "funding",
+   "company": "Mela Ventures",
+   "amount": "Rs440 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "Rs440 Cr"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "58484fd31f4e",
+   "title": "Scripbox engages IIFL, Nuvama to raise \u20b9700-800 crore via IPO",
+   "url": "https://www.livemint.com/companies/scripbox-iifl-nuvama-ipo-700-800-crore-ipo-11796651211978.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-08T00:30:57+00:00",
+   "score": 36,
+   "category": "other",
+   "company": "Scripbox",
+   "amount": "\u20b920,000 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b920,000 crore"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "edcfdd753abb",
+   "title": "Mela Ventures hits \u20b9440 crore first close for Fund II",
+   "url": "https://www.livemint.com/companies/news/mela-ventures-deeptech-startups-venture-capital-firm-11796638276331.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-08T00:30:54+00:00",
+   "score": 36,
+   "category": "other",
+   "company": "Mela Ventures",
+   "amount": "\u20b9600 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b9600 crore"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "f7a2ffb8ed4f",
+   "title": "ARKLE Energy Nets \u20b920 Cr To Expand Battery Production",
+   "url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/",
+   "source": "Inc42",
+   "published": "2026-12-08T00:30:25+00:00",
+   "score": 80,
+   "category": "funding",
+   "company": "ARKLE Energy Nets",
+   "amount": "\u20b920 Cr",
+   "stage": "Seed",
+   "founders": [],
+   "reasons": [
+    "funding",
+    "\u20b920 Cr",
+    "Seed"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "6b241167dd94",
+   "title": "Indonesia's Komdigi reports handling 67.578 online-scam content items, cites 24-hour number-blocking duty",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWhTV1ZSSXZ1bjFQVzlDUjEtVjF4bVgyWEdlV1VULVJOZW14NGVMOGhmVVJzclJRMGgzRFpxQWl4OVo3NFUtbi1CY1F2NnR3UDRXMHJSRkZ0dFpYUE0yVE4zWmlMVUNqa2Z3N2NUUmVhY2hjel9RSFFkajhqcTZlQzdvTmFpakRQT1BCSng4UkZlaWVqVkl2YTlzSVFxTFdEV2RPQm1kdFAyOFRUT3Q1RThGQV9IaE5FRjltQVdoTEtkU3dLNV9zbE1PVlE?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-08T00:28:49+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Indonesia's Komdigi",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "c2482eeb2f4e",
+   "title": "South Korea's communications disaster management committee extends recovery planning to cloud resources",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVEY1QlFXdkFoTVZVdkRRTDczUERwWWJFRkFmS2t4dVJWYXZrSnVkSjE5Q0tyZ2RxMVk5OUhIZjJESTZxXzJiWlVFbUdkbEhnNFN5WmVBbERGRW5xRnlwT1dCeWpVNUQxZHBLM1JYX2xCa0kyMW9fWi1sdWFZUzVXTnl6bDdOeWJCZWlPOVNZZHh6d2dRaU1wZFBWWllpYXlRNmVxbk83Z0RnOUxmY0JCUDhUMTNUdVp2b2U4WC10OGo5cGZDTkVRZWM2Zw?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-08T00:28:47+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "South Korea's",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "e35c47551a6d",
+   "title": "Empty chairs at SpiceJet: auditor exit puts governance lapses in focus",
+   "url": "https://www.livemint.com/companies/news/spicejet-crisis-cfo-auditor-missing-financials-11796633992465.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-08T00:00:53+00:00",
+   "score": 53,
+   "category": "product",
+   "company": "Empty",
+   "amount": "\u20b91,805.5 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "India only in body",
+    "product",
+    "\u20b91,805.5 crore"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "ec03a73f2468",
+   "title": "Netanyahu is a criminal, Iran does not care about Israel domestic politics: Abbas Araghchi",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSkVKSF8xdGx5bDRHUW11VXBjeFJ5dlUzbzQ3UDZhZU1lN1VoOFF4WUw2VFlDTGZZQWluZlMzUWx3Z2pDVnF2ZGs2TWR4UFBqV0VnT09TNDRYOExaYlI3N0NEb0w2aTNuWnFnLW1ocGhndVdtcDdxYzFGR2lxT1ZGYkJxaHljeXF4UU9ZX1pVeDhIVlRWRE1BOE1KcDZOdUpLR2tYV3NUeDFJeDNZWDdyazd5Y1ZGTE4tOC16MzdWcFgxQ0NfOGEtR0NrTGx6a3FPZmo4eWo3d9IB3AFBVV95cUxQWVFfbU9uUTd5d2ZnblhZeGkxUVNubTN6aVRDOVp2STU4dVo3MWJudXdJZUE3dFRlcFNHN2QwcFZDOUQ0NkdDclB6SWZrU080bmVoWlc0LXIxVVpJdEViOVdQTERnOV9sUFZWNzUxWkRSRDFzbFFla1BpSVhaWFQ4LWFCOTloNGRPYXhCVl92RVJvZnpmbXZWNmtwZ3JQR3hKZUVocG5tZ21qMFNaY29Zb2VUTFNVTkNaUFFjQkJlUTlEeVVGZVRwd3JpSFFTWTdYbWZteEc2bWk2SXhi?oc=5",
+   "source": "Lokmat Times",
+   "published": "2026-12-07T23:10:40+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Netanyahu",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "abffb2abb0ad",
+   "title": "Trump threatens to pull US troops from global bases and halt foreign aid if Democrats force shutdown",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOC1pWEZZV0FJX2doWUMxOF8yTi1yU0J2YWNWVl9jbFVZT2o0dGZMOUtNWkxGT2V0VWVQSFBpVHJ6TzRQaDIxa0xLTFp1Ty1SWkJueTJKTTAzX0lubmVxZ1lsakFmU2pfa3pUR1g3MnZVMDdEOVNNSzBBcVFGN0o0czRULWlENW90WkJHRjhvQnNlMnZRMFVjYmlZSGY4dHNEYTc4dEdyZEgtTmpxNW0wOENNZXFva2FiQUNxdkRBdldOeFdXbVk5cU9OR0tHR1psVjdmMmxhNXYxME5fdXJqZTVrSF9xZEHSAewBQVVfeXFMTVBpUFhHOWd4R2FkYV81OElwc2NjSjM5QnN2MlJSZ3ZRUElCb1htM2gwUnNZTFd6YnBPT3BONGllVko5dUF0ajNlSGRiNE92MWw3aGhiVEU3TzJ5Um1UZVBHbk5fa2R1T094R3pfY2hDN1BWS1o2UEZwRFhhdjFKZ2p4OHE0V1ZZTkRpWkJHRTlNbmZRRlVFODJqdWlHQ0lrS3Bzb1VGQ0NEZnpVWWFsdG9JZ3p1VEVEMERoUTFzSHFqQWcwWjJmYkRMamktVnkyb0F6dzJDYlFNcHJLa21NWnNqcF92U01fYWtyMVA?oc=5",
+   "source": "Lokmat Times",
+   "published": "2026-12-07T23:10:40+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Trump",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "68c812acec24",
+   "title": "American people defrauded of 2 billion dollars: JD Vance announces crackdown on alleged Obamacare...",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNU19iSEVmRzhwb0RnU2JNajRYbVlyb2IxeDFzZF8xZTRIMk9TOTJRYjZrQXJPMEdPTkVlSHF0QlBmSE5MbFdJVGNhTVhJeXUzV1JZXzFsdFB0N0xFNWZpdk80WVRLR2l0ak83WWR6d0pfdVN2SUl6a1UyTkM5eEJxWVF3RmhJaFVMREdfbHJlclVvSndCOG5lR0toOS1ydldwa1hGQWRxcDZSX05zZU90cjU5bGVxcV9RYVlyREJ2TTByWWROd19Ea1QwUlZfNXMxbGF6VUI4RThsckx0S2sxeEFqT2tFQ25NZDhWY0Q5OFNEbGJGOEVn0gH8AUFVX3lxTE1vbzhvaENzX1R6MU1NUEdtRWdva2tNRjhjWlBnVEdjcVlxMHpDdUd5YmJrZnVpVWNCY0FNMEZ1VmJlWFNoOGJSZGZVNmhVTU5DQ0xyTjllNHdLOGZYQVV5eTNhaXowbUI2TTVub1VRZWlDaXZKenptaXNnQWhTbGVRSlZVMDJMQmkzaEZTc2pyYTRyVDQ2em5EX1ptRWYxdzJNX0o0WUd2aldWa1pzR0lONHdaeTdSWFpXSEpzVFloWTFRYVdnekNhQ2cyZ2ozUkpXNDdZdWZIVWV6em1xVGJ0SkRJSmJZVElhSER0czVBdjlGYnVEUkxKb2dyNA?oc=5",
+   "source": "Lokmat Times",
+   "published": "2026-12-07T22:56:14+00:00",
+   "score": 71,
+   "category": "product",
+   "company": "American",
+   "amount": "2 billion",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "product in headline",
+    "2 billion"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "6aecbb30050a",
+   "title": "Cortex To Invest \u20b960,000 Cr To Build AI Data Centres In Maharashtra",
+   "url": "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra/",
+   "source": "Inc42",
+   "published": "2026-12-07T22:55:43+00:00",
+   "score": 69,
+   "category": "product",
+   "company": "Cortex To Invest",
+   "amount": "\u20b960,000 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "product",
+    "\u20b960,000 Cr"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "27957682d70f",
+   "title": "US not in stage of major combat operations after F-16 incident: Vance",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWJ6QnAwRzZ3c0FTb0RDUXlpS0lGOUxrRVRIdmdraTFHc1N1MFl1b1h3ekNVUk1IWjhDUHhnY2VrRnlldjNNMW5tUWg4UUxkRm04SU4tc3ZVVnZiQlVXYm1RRzZLc0lYWFdYR3FZRnFMenlIa3Jza21rdUE4dnptMWRhMmM5RHBnajkzM3hNTVBlOVFoVzZ1bUpYR0Z0Rk9vVWZnSmE1UncyOUtydTN5aEhIc0l1ZlE0bEF1ctIBwgFBVV95cUxQSW01SGtQUTN1d0ZpZ3dNa0ZuOS14RWViS0VnOVlsNkItLXFtSzJXRTdqZl91TmhYRlBpMlZFNS1rOXhBREVGSVQ2OHhpanVDZGpiOHpfWGhXcDhJd1drWkhLb092al9Eam95WkFWc2ZLbEdIRzdrblFXZFAwU3ZrM2U0VHB2a0w2Z3pwZG5VYXZfX2V6RlhsUUVGaVJlQkluc0FyTFVOemtFbm9kOGVTbHZlZnlQR1FGci0wQkx6WmJuZw?oc=5",
+   "source": "Lokmat Times",
+   "published": "2026-12-07T22:24:22+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "US",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "742ca06fc0c0",
+   "title": "Amid Starlink Launch Delay, US Regulator Flags India\u2019s Satcom Barriers",
+   "url": "https://inc42.com/buzz/amid-starlink-launch-delay-us-regulator-flags-indias-satcom-barriers/",
+   "source": "Inc42",
+   "published": "2026-12-07T22:16:48+00:00",
+   "score": 69,
+   "category": "launch",
+   "company": "Amid Starlink",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "5fdd6376fcf7",
+   "title": "Rajnath Singh Launches DRDO\u2019s SRIJAN Missile Start-up Village in Hyderabad; 19 Start-ups Get Projects",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUtDbFB3bS1TTVdYMTZzbGxncVlvMXh6TVlKejhCQlo4bmFXOXVGZE9IZ09aVU1QNjlJNE1ONUJ1NzBIVXBLeEh3dkkybkRueEk4Ti1uUF9XbXlqbkV0aE1DbHloMWQ0QzloY1JsS094ekF2bWd6M1FyLXc1TUlsSVNEUjd4QzhPMjFGWTAxTnhGMTYyeGl0T2VFa2xrY1pW?oc=5",
+   "source": "Indian Masterminds",
+   "published": "2026-12-07T22:09:33+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Rajnath Singh",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "3fd71c5e8fcf",
+   "title": "We do not want war, but are more prepared than ever to fight back: Iran Foreign Minister",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObVhwT1lBRmVOLWJJMXl2bVRWcTM5SUloazhkektxNE4xU3RTSjBWaC1hTFk1V1dQVTh6RGlIZ0hSTzZJQVpGRzB2U1ZtOVdoX1NaZmdwVzFkQ2x0Z3RiMmJKZG43UDh4TGVVTEM5dGh1MUtsZkttTlNrLWNkWUlNUGRZSFhpY2ZCUW5wWmlQM09fNW01Q2hOYmlHTlo5cU1VcVgxWGkxMHNvaXdQcTNEQldBVXI0LVpMNFduSlg1blFuU0FzMGZzRllHOHlxRmZFSk5zd9IB2gFBVV95cUxOdVVKVGdmOTJPSHVtNUJDVm5nYnJCM1Q2NjBuUDRhZzRZOGtEVE5nSFZya08zbVlxMlJNRUJNYUtWNF9zX3JUV2pUVV9qTS1RMXp0Tjg0NERvUDZISzJDa0hkTGNzS1RYZThReVVyOHFaTDVqSzNJQkRnaVFJUF9jRDFXUWExb2lVQ0d2QjlVdkpXTm9MOWRka1d4a0I1VFowQXphNTBTdVoyeHpjZ085NUZwUVNvelhuNEx4eDV0YlZkeDNmcFo0a2w3b0RyODlnQ0tkZVk4U2lDZw?oc=5",
+   "source": "Lokmat Times",
+   "published": "2026-12-07T21:58:30+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "We",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "eccc6720e6c3",
+   "title": "Ayodhya-like situation: CPI MP accuses PM Modi of threatening secularism in southern India",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN2I5T0JPOTNHXzRzaU1XbmtZcUZLR0Y5SHhMS3QzeHpzMTRxREw1RDZKQXAzbDUySWRwalYwN1pKZDV1SkhWXzJpUFFOdmFSMVJ2OE11SzU5TlZuSkdWemJpb0dDOUM5ZjJWa2h4WGk5N0NFSWVqMFoxQ1VDZE1HbV8wM29PSkpaSENRUGhFMjR1Z3BxMFo3TGM1aWEyVFpaWnVNcUZXYjJPNEZaUHNXSHFzYTltU3ZEMDUxMGM2MkMweUh2ZFItVTd6UkM1ZldnQ0HSAdcBQVVfeXFMTkY2WURIQkFPcDVTWnZpSjB1ME9reDZEbEtycDFGc2Q5Z3pDUVV5VDVmY1VQWUpETjFpMS0yTjAySlR1bEJvSS1JQnRvemV6dTY3SVgzWkdhR3E1UnEzdGZ6RjNjWEh4bi1Ga0dSbTdFV2xXWTAxNElYZHNrWTJSWGh2ak9qZDAweVJpUUM1MWlFb1gta2p1Ulcwa0tVR0FILWRpaUcwTDM5TEtvUnpPaTJidklGRkM5M1JfV1VuTjlqYjRZM1d2SjEzNHlMVFZkdmhqN3VFSWs?oc=5",
+   "source": "Lokmat Times",
+   "published": "2026-12-07T21:55:40+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Ayodhya-like",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "9d6775b8be75",
    "title": "IPO-Bound Fibe\u2019s H1 FY27 Profit Surges 79% YoY To \u20b9225 Cr, Revenue Up 58%",
@@ -4385,24 +4666,6 @@
     "no clear event"
    ],
    "alerted": false
-  },
-  {
-   "id": "97d03a9c39a5",
-   "title": "SIDBI Anchors Capria Ventures\u2019 \u20b9800 Cr Fund",
-   "url": "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund/",
-   "source": "Inc42",
-   "published": "2026-12-01T00:30:58+00:00",
-   "score": 76,
-   "category": "funding",
-   "company": "SIDBI Anchors Capria Ventures",
-   "amount": "\u20b9800 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding",
-    "\u20b9800 Cr"
-   ],
-   "alerted": true
   }
  ]
 }

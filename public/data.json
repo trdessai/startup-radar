@@ -1,12 +1,131 @@
 {
- "generated_at": "2026-12-10T10:49:52.352832+00:00",
+ "generated_at": "2026-12-11T03:55:06.834661+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 74,
-  "fresh": 58,
-  "alerted": 19
+  "fetched": 18,
+  "fresh": 15,
+  "alerted": 0
  },
  "items": [
+  {
+   "id": "8e89b40d90b3",
+   "title": "Art, architecture, design: India Biennale kicks off a four-month celebration of creativity",
+   "url": "https://yourstory.com/2026/12/art-architecture-design-india-biennale-creativity-photography",
+   "source": "YourStory",
+   "published": "2026-12-11T03:33:12+00:00",
+   "score": 27,
+   "category": "other",
+   "company": "Art",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "8adf6b150ebf",
+   "title": "Autonomous drone race accelerates as year draws to a close",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/autonomous-drone-race-accelerates-as-year-draws-to-a-close/articleshow/136641408.cms",
+   "source": "ET Tech",
+   "published": "2026-12-11T03:15:14+00:00",
+   "score": 25,
+   "category": "other",
+   "company": "Autonomous",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "1ed549ffecb2",
+   "title": "'Now people care': IBM CEO sees rush to post-quantum security",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/now-people-care-ibm-ceo-sees-rush-to-post-quantum-security/articleshow/136641224.cms",
+   "source": "ET Tech",
+   "published": "2026-12-11T03:01:11+00:00",
+   "score": 20,
+   "category": "other",
+   "company": "Now",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "3001b7a65658",
+   "title": "OYO\u2019s D-Street Check-In, Quick Commerce In 2026 & More",
+   "url": "https://inc42.com/buzz/oyos-d-street-check-in-quick-commerce-in-2026-more/",
+   "source": "Inc42",
+   "published": "2026-12-11T02:30:08+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "OYO\u2019s D-Street Check-In Quick Commerce",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "5f6bcf0c8992",
+   "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/articleshow/136640788.cms",
+   "source": "ET Tech",
+   "published": "2026-12-11T02:29:29+00:00",
+   "score": 54,
+   "category": "funding",
+   "company": "Anthropic",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "5460340bb989",
+   "title": "How Parkobot is tackling urban parking problems by monetising unused private spaces",
+   "url": "https://yourstory.com/2026/12/parkobot-rent-private-parking-spaces-robotic-barrier-app-kolkata",
+   "source": "YourStory",
+   "published": "2026-12-11T01:35:00+00:00",
+   "score": 22,
+   "category": "other",
+   "company": "How Parkobot",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "ed5ac9998e35",
+   "title": "South Korea's MSIT reviews AI agent access to platforms before drafting new laws",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbEFPclNYakZYWlc1ZkJSeEM4djlxTE1Ob3ptY0NCRklmZHVGRGs1dlpBbllQT1dGWUY5bHJxTXhrYkx1WV84M1Z4YlVIOWZuRUJuYXp5amd0dWNXQWNtOXhOSU45MEQ1RDRqd1ZFY25rcWJXRW9CdndTM1BqdGZKYXc0S1Z6X1Voa1h0YnZIV0tFT2N4RnFwLTZhQjUxVUYxMGdZSzhxTG5sQTV3?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-11T00:56:15+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "South Korea's MSIT",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "acc3318d1403",
    "title": "Amazon Targets 10% Of India's Textile Exports By 2030, Introduces New E-Commerce Export Model",
@@ -6053,307 +6172,6 @@
     "no clear event"
    ],
    "alerted": false
-  },
-  {
-   "id": "0536e98bfa87",
-   "title": "Anthropic to launch frontier AI lab in India to support development goals",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYU1YX2l2QlFKMm1PM0RvNVR1ZzdIZFZhaFpfaEpZZkJBX0FteVJXVUx4TG5zMk9qQjhrRmZLWmxiQmJrZnNlbWNqekhiWnBHVi1CQXZSaTNVN1BocmhBWUE1TFA5bldCbWtZU3dNVXBmRXFQOFplT0tnTktfcHptR2ZqVHV0dmg2c2U0UE1wOURRbV9rN19oMEd2QXdLREpobW5VT3J6NVRfUWYwYnNBT0FfUThJTE9DbXZ2U2JZSUtJYnVncXgzYVprR0VhMUNYb3FwYVZzTVdIVXZwaDdjYkt30gHnAUFVX3lxTFAwS2pPbzBRTlZYaWlfNklGb3JfeVAzR3ZLdEFwVzVZaEtuZnNZTEJOM2lZVFdocWhtYnhpdkpFYjVnM2tmMVlMOE5LQm54bFpfdElMLWZ3WkVfR053R3o3dVlmV1JGRUNfUVhSOGVwVE5XY0VHSFBlY1NVZ1JPVndFNlp0VTRmTUM2aFl3MWgxZE02bTRxbTFRb0xMdTRndmlLSktneUc4MXBGWWlDMWZETEVtdHhYSjNXTHY5dlBFQnFGajJCMnRKU3ZqQmh4UXZRc2ZYem55Q21yaVhZNUFmZ213cTFpRQ?oc=5",
-   "source": "Business Standard",
-   "published": "2026-12-03T17:10:25+00:00",
-   "score": 68,
-   "category": "launch",
-   "company": "Anthropic",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "13cc5827b103",
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup | TechCrunch",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9VWFNZMm1hVE5iTXp5VXZSX0hmWXpGQm9CbnIxQ0FXSmM5cGNPblk2TUFoODBFb0ZDdzYw?oc=5",
-   "source": "Howl.Link",
-   "published": "2026-12-03T16:27:49+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Aikido",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "8ebbec1d9fcd",
-   "title": "President Murmu presents National Awards for Empowerment of Persons with Disabilities",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQkhxc3pjczZCU2hTWnFCcm1DdjMzTjBWMFdNRTY2cFJENHIzVDA5RnR5U1hqempFMVlkMWdsQUNhMWh0M0hJWF9QSVRFODhiaXEwWGJIakdBYlRCb3dkUjNVMG43TWpzY2Iwc0ZkN1FyaGhlejlsd2l3eTJlbktUeEJ6V1ZUZ1Z5M2hDSGpiaTh4cjR3SFlVSEttcng1UE1KNVlEQXNRbUQ5alZvakdIcG9CRWlCc241Sm5jOWw5R3dMQy1DbHc?oc=5",
-   "source": "India's News.Net",
-   "published": "2026-12-03T16:13:00+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "President Murmu",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "063f2c6fbc6f",
-   "title": "AI agents may enable one-person startups in 6-12 months; businesses must focus on value creation: Industry leaders",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX1dIS21vUmdnTkt4elFKVlY0Zm1tUnFPSFZGamVnVzFrN1k4SEV0WTZUY1J4Y3F2TVJlMU45cXhlRW5UejNtOXBFNzcyZWRKWklGNHlDQlk4akNBd3d6MExYUFdaV01qRUxGWHBvSURsVjFSOGNWLXgwbkZZOWxIaWRxdW1WNDhkY3lobHc3TElBMlNWLXVOUUVmZUxxaWVULXVkWkFjTGlUR285NHlFcUV4bHYxWEtPaVBoTGM5eFpCOGI4alNqN0hHUmRiSk1zdHBpYUpsaVVkVW9NbnZMOFBHREsxbWxGelE?oc=5",
-   "source": "India's News.Net",
-   "published": "2026-12-03T16:13:00+00:00",
-   "score": 6,
-   "category": "other",
-   "company": "",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "no company named"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "687aa2ec7264",
-   "title": "SpiceJet operates no scheduled flights on Thursday as financial crisis deepens - Report",
-   "url": "https://www.livemint.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-crisis-deepens-report-11796312371221.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-03T15:43:18+00:00",
-   "score": 26,
-   "category": "other",
-   "company": "SpiceJet",
-   "amount": "\u20b95,500 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "India only in body",
-    "no clear event",
-    "\u20b95,500 crore"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "fd8d2b02ccdf",
-   "title": "Travelstack Raises \u20b9298 Cr From Anchor Investors Ahead Of IPO",
-   "url": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
-   "source": "Inc42",
-   "published": "2026-12-03T15:06:49+00:00",
-   "score": 84,
-   "category": "funding",
-   "company": "Travelstack",
-   "amount": "\u20b9298.2 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "\u20b9298.2 Cr"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "8d5950d0595b",
-   "title": "Kusha Kapila\u2019s Underneat Clocks \u20b980 Cr Revenue In FY26, Posts \u20b91.3 Cr Profit",
-   "url": "https://inc42.com/buzz/kusha-kapilas-underneat-clocks-%e2%82%b980-cr-revenue-in-fy26-posts-%e2%82%b91-3-cr-profit/",
-   "source": "Inc42",
-   "published": "2026-12-03T15:06:21+00:00",
-   "score": 38,
-   "category": "other",
-   "company": "Kusha Kapila\u2019s Underneat Clocks",
-   "amount": "\u20b980 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "\u20b980 Cr"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "45e1f73750b4",
-   "title": "Huma Qureshi Co-Founds Premium Cosmetics Brand Rice\u0113, Enters India's D2C Beauty Market",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHFETGp2bXNYWnk1RWNoRF8wQkZVNEdUYlA3Q2s4SzRxcmFxNlpEM0RVVlFaZXpXMzhLTFFjdWYwdFZqN2J0b2xzOTFLRkU0YXlfemM4NXpCNC1LTlBlOXFCdmpjTGNnS0ZuQVJ6MThoc0RmRmZfZFZZVzJTblF2VUJDdTBlbEpyTFBUaWZieUFYRVllandBMkFQelpEdTJNVzdOcmd6V0I0LXBYMzRXRFJoUTRNV2FxOGVnc0ZLMVJQTFU?oc=5",
-   "source": "BW Disrupt",
-   "published": "2026-12-03T14:56:07+00:00",
-   "score": 48,
-   "category": "expansion",
-   "company": "Huma Qureshi Co-Founds Premium Cosmetics",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "expansion in headline"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "7a5384bd26d4",
-   "title": "A San Francisco startup has raised $93.5 million to develop headphones that can turn movements of the lip",
-   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNcjFXeTN1LW92WEk1b0lDZk5fZmFOYnlmWlFYQ1hVeUV3RTNzcUpmWDkyTXRmM1VVU2xuYmFwYl8xTzlQNlNvZmlJTDVsSnh6U1lUMzNoQ1RsLS1qdWNJQ3RGamJBb1k5N2t6TXg3aFFJWXZzUzY2eVplVjhOLUpySVlpdDdkWjhJVVJ5d1lSYWVNOC04bWpmMERBblZGZlhiRGJzOGNuX3dhbDVueXFJQXVEU0VLUzJjRHI4QzlHQ3AzbGEyTFA5M1RXQ3pjUGtVTUFzSlkyMEdpQVJuY3ZhZ25fbmp4UXZXdjlFSnlTWnBQX2FSWUotZWJwb2dxb09GeTRhRmRCX250YTBuT016N3FQMjEyLUtTT0JzUmxMNk5HbDE4U242N3laNkNVakh5eTJXSEJoelJiLWhUOTB3VlRvanIyOXhKM2Vsajd2d05UMWZOb1E1S3NKQzV5R2VtdmpNX0psUlZtbDEtVndwT0tXYlVpYlXSAfcCQVVfeXFMTXIxV3kzdS1vdlhJNW9JQ2ZOX2ZhTmJ5ZlpRWENYVXlFd0Uzc3FKZlg5Mk10ZjNVVVNsbmJhcGJfMU85UDZTb2ZpSUw1bEp4elNZVDMzaENUbC0tanVjSUN0RmpiQW9ZOTdrek14N2hRSVl2c1M2NnlaZVY4Ti1KcklZaXQ3ZFo4SVVSeXdZUmFlTTgtOG1qZjBEQW5WRmZYYkRiczhjbl93YWw1bnlxSUF1RFNFS1MyY0RyOEM5R0NwM2xhMkxQOTNUV0N6Y1BrVU1Bc0pZMjBHaUFSbmN2YWduX25qeFF2V3Y5RUp5U1pwUF9hUllKLWVicG9ncW9PRnk0YUZkQl9udGEwbk9NejdxUDIxMi1LU09Cc1JsTDZOR2wxOFNuNjd5WjZDVWpIeXkyV0hCaHpSYi1oVDkwd1ZUb2pyMjl4SjNlbGo3dndOVDFmTm9RNUtzSkM1eUdlbXZqTV9KbFJWbWwxLVZ3cE9LV2JVaWJV?oc=5",
-   "source": "The Times of India",
-   "published": "2026-12-03T14:42:00+00:00",
-   "score": 78,
-   "category": "funding",
-   "company": "A San Francisco",
-   "amount": "$93.5 million",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "$93.5 million"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "c3f85d3a892b",
-   "title": "Isomorph",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DUk00ckJxeGF3Z3dBSUt0N3pxSmk1OE53eEVUQUtGT1dCZERuS0hBM2EtaUxwazRzTzRLbktMa2tYUmJhZ1BaYlhB?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-03T14:37:30+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Isomorph",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "331117ced89e",
-   "title": "Panasonic to invest Rs 470 cr in India to expand wiring devices manufacturing capacity by 2030",
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPLVF5b1pBT3F6TXFhdG02SnFDc3RubjNIT2FxQktQSmRzbUd0LWRyM21Rb2dLeDB5bWVQRms0S1BOU2NSLXhpOFpub2swMUxyM2hrcFNWTFloN2Jwelowc0tyd1hORDVRWXBZZjRZa080NDRlZGlTTFpYQXBKUFF0UDBLeHptVktlMEl0UzQ2djAzWlJuUjZYMnBfSjJIMF8xNGxwb1lINHZDZmZLWWt6R3E4MnFjcEE4dWRfcEJtOUtrT2I1b2ZMQzRneldURDlSS3VZdXBIZS16NG9fRTlyZXByZFhyWjMtaklvZU5zN2l5bmVBZjZkWGt3QzB2UUNXdWVXS19kQTBLV2NBS2kyOVd0VC1VcmIxLTUtWVl0dWNzbjdWY3ZnRWFJb20xQUp0QTJmMVNETFoyOTJVRmFTRNIBxgJBVV95cUxQN296YXd0b00yUWhOOGVmRTl1MzB2bnBDd0xQMUFlNVd4TXBaMThtdmNwSGQzaGVPdEUtUDNFVWtzWTlZSGx6VjBTV3BLRmJTRF9JLW94N3NKOWw4bkdfamJHVFppdTIwX0xwM1E5R3FlYVlrOEg2VHQwWnZ5ZWQ4UUdHTHZ0MkZRU1lDNngyY2x6ZzhTNjZVbWhtNENKVzdCb0I5MUd2bWJ1NXFIaWtrWFowUGRDYjRSNlhvOWtlY2liRDZiNlhQbmd4WEl4MDAySGpXaDY2ZGRycGtDcjRyN2VubjJ3ZlVRZzVTZ1VDNDc1WlhnZ0Z1MTZ2aTd2dllWV3YwOWRwYVVxc1ZxbXZLUjFKSnFzRkNhRW1zcUhvdGhBV1kybEota1ZnUHNYZjJESVV0bG5lanRVQ1A1amxIeEYtczlMZw?oc=5",
-   "source": "ET Retail",
-   "published": "2026-12-03T14:29:26+00:00",
-   "score": 66,
-   "category": "expansion",
-   "company": "Panasonic",
-   "amount": "Rs470 cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "expansion in headline",
-    "Rs470 cr"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "07f7bc5f6c4c",
-   "title": "Centre Asks Social Media Platforms To Notify Users Of Takedown Notices",
-   "url": "https://inc42.com/buzz/centre-asks-social-media-platforms-to-inform-users-of-content-block-orders/",
-   "source": "Inc42",
-   "published": "2026-12-03T14:25:43+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Centre Asks Social Media Platforms",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "78cca423cc8d",
-   "title": "Rebel Foods Launches The Sandwich Factory Pan-India Across 75+ Cities",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZE5RT2JWZ1A1cExMZXVUUkZLM2tOTTVoSDVZR2QxRGlGYzRDaUZTcU9oaHVDeDd5ZHNjTkhwNTB3a3A2MEN5c3FrNWQ3SGIwc0tVWUxqemp4eXRUZFQ3X2UzVHRQNzR5Qkg5ZHpyYkppSWFyR2tRWm1NaWg2VFo5TzNGMkNNUVVMVld2eFp2VDJxU1BhNXM5Ym1QS3FzUWotMWxzTWlfWFBhZ012V0E?oc=5",
-   "source": "Indian Startup Times",
-   "published": "2026-12-03T13:57:48+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Rebel Foods",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "647ca1d568cf",
-   "title": "Skye Air unveils 10 km range drone for faster food and grocery deliveries",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbi1FUUdWM3VYTERfX05naU5VYW1vWnlLQmpFUHctUFZuUTdBbHpzbHpWdEJ6SEY0MGpWTzA4NlNWaTc3QWxRLXFVOHotWDViUUFsbGkxbFFLOGZSUG5GaC1YdTZKOWU0aXV1U0VPMEdlVnk5MGhfekw1YVJjSzJNREFIOHY4bnVVdDNudEViTlNfNWdmc0h4Q2x3SUFWek9zNm00U0tPdFBndkU?oc=5",
-   "source": "India Business Trade",
-   "published": "2026-12-03T13:56:12+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Skye Air",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "73ed653eb368",
-   "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
-   "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
-   "source": "Inc42",
-   "published": "2026-12-03T13:49:21+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Anthropic To Set Up A",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "adda2b33f8c6",
-   "title": "Suspected spy, China chip trail and 'willful blindness': What the closed-door Nvidia hearings have revealed",
-   "url": "https://economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms",
-   "source": "ET Tech",
-   "published": "2026-12-03T13:45:37+00:00",
-   "score": 25,
-   "category": "other",
-   "company": "Suspected",
-   "amount": "",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Jensen Huang",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "27d1bf7e9e1c",
-   "title": "Unlimitr Launches New Campaign With Sonu Sood, Promotes Happier Approach to Personalised Wellness",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTklNV1ZUT2t4aGZDa1VaZEM4dG1xdDQ3LWNNMkFRUFdyOUVUSmVQUlJpNHFOUFpWY3lTZXhaUDV0ODYxc0M3Y29XbHp3d2NpdkNwMjBfVVcxNktXMWhvZDgzZnVqakpIVTczcnhjNVR2VS1waE1KRWxreElWMzUwemdzWlF0aXNoSVJmaVpRSGxocEZ4ZFN4RmpFMnJaR01jQV8tRFdBMWlYbk54RmJfc2MtSHA4Yk5EZElEQjdHbnFWamdFZktiS2huV0VYRzhSRlNVX0tRZU1uVlpCSUVDWEJXRk1PcUpo?oc=5",
-   "source": "Indian Startup Times",
-   "published": "2026-12-03T13:35:58+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Unlimitr",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
   }
  ]
 }

@@ -1,12 +1,29 @@
 {
- "generated_at": "2026-12-12T10:32:08.698857+00:00",
+ "generated_at": "2026-12-13T02:13:24.883540+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 45,
-  "fresh": 34,
-  "alerted": 6
+  "fetched": 2,
+  "fresh": 2,
+  "alerted": 0
  },
  "items": [
+  {
+   "id": "3af165114c50",
+   "title": "Indian Startup IPO Tracker 2026",
+   "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+   "source": "Inc42",
+   "published": "2026-12-13T00:48:54+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "IPO Tracker",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "9d3af39f5612",
    "title": "Inside IPO-Bound Navi\u2019s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listings",
@@ -5423,163 +5440,6 @@
    ],
    "reasons": [
     "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "b27a53fe74cb",
-   "title": "'This is the childhood I dreamed of': Latvian high school dropout launches missile startup at 16",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb0E5YzZhRnlUeWVmMnR1alFYcmVvSDV5bEpQSU03R3M4RDlLTkxTRVlUWnpBRlc0VTFVU2dIWUpGdDRYRXUtbnhfbVJoTXBZaG5ZSTFPZHFMVmtuclptM0tndlh0Mmd5TEpNMWxUSndHR1dQSVdBZkExRWRpVU9sbUdxejEwOVpSY2pHbklMLUlNcG9qLWJYQ2lGc3YycEJ6b2Q1aDlsLUk3T2d0Sm4yM0RtS1NheEM2bERaaGxSU19jdjdJMThRY0ZlaGY3djkzNHdsQ2Zlc2ppNEpRSk1aZENTcUVnNEd5RXc?oc=5",
-   "source": "VnExpress International",
-   "published": "2026-12-06T00:37:53+00:00",
-   "score": 51,
-   "category": "launch",
-   "company": "",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "no company named"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "7f6abef1a13c",
-   "title": "Xiaomi 18 Pro India launch confirmed for 2027: 200MP cameras, battery, features and price",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOE1ZYVlkVzZnSkI4V3BwLTJXa0d1WXpJRS00VXBVZkVZcG8xRFJjVENld3ZNRWxWcmdXSnk3WWNvYTdUcjdoS1I0QWEtbXprRTR6Wk92V2JlbjlURUVPSy13R3M0eEJzTTJhNzYtcXZkTE1qREFsY1ZmVnB0R2NHNjV0OWgzRjlrbmJTM19wbHc5VXVwOGFlRjc4dmZIcEdEOWgxcXZfYkpyV2Z0bW81NjJnVGFRUXBiWThNUnZ6Sl9oa292S0VSbDBwYnQ3cVYwajJYUU1qS2MwQmZ0YVBZ0gHkAUFVX3lxTE9ORy15S3dOU2Q4cVJvOVdYSUlZYU5EQjRmT2pPTmVyZEV6aHo0Q0ZzRVpVVVpyYVRVeEwyMHlPMTJCZDJlLU84X092bHFtdEdvbDR4ZnZYazVhVC1sbDdad05mVjlLSUdKbUV5UVdDOWNjWGNmUjZrQ2xMNDFoZjd3allRbHZJQmk3czZOZDFCeFRRY2xUdDUxT0U3V3JYVkhfenJvS2hjb0xwTWd5eldPTl9CbzBMS19kdnN0T3dnSTNpS09KYVVQenhtcEh5TkJQSllaV3RDRHdSSXE4eW1ZYk1zNQ?oc=5",
-   "source": "Business Today",
-   "published": "2026-12-06T00:30:07+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Xiaomi",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "b8f2eca9469a",
-   "title": "Alienkind Logs \u20b95.8 Cr Loss On \u20b96.5 Cr Revenue In FY26",
-   "url": "https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/",
-   "source": "Inc42",
-   "published": "2026-12-05T14:59:15+00:00",
-   "score": 30,
-   "category": "other",
-   "company": "Alienkind Logs",
-   "amount": "\u20b96.5 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "\u20b96.5 Cr"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "963dba0bdb59",
-   "title": "Centre Launches 23 More Undergraduate 'Quantum' Teaching Labs Across India",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTJyTTBZMkVNUm1zeDg2cXpueGphX2JZTW5lWHR1MjRNZHJIRElDb1Jwam8zbkpvdmEyam10SXhmM19SMF9Md0I3NlRNV0hkX0s0Ym9WN3VRMEVZWWwwbVU5SHpsZmtrYW5ueW1laHZTdnJjWXlmc2tiX2lwcVVNWW95Tk1tZHE3UTNhSExDT1VvZklSb2lHUUl4aTNhdDJfdHZEWVRfQV80aU9RTk9ieUp30gG6AUFVX3lxTE5hNmF3aE10Y3M5OGdYRG9MQ3V6eHl6U08yWVVINGh2T0l6ekZURGk0bzJEdEJ5SEx6NHNDc1NwRTh4YU83WE5oUzJLVzgtMjBleEptR0tMMV9RRjAyc2F4dURMRW1KSjhwVFgzRktmOU1qSzU3NEFzWm9XRng4eVVjcWVOZlgxY3RXOUxnYnR1Wk1OYmxUZS1HMko1dlBGek50Q2xmN1BBdHZzOHRWMzhxSjk3TndjLTFrUQ?oc=5",
-   "source": "NDTV",
-   "published": "2026-12-05T14:54:40+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Centre",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "82f41aaf38b8",
-   "title": "After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor Concerns?",
-   "url": "https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/",
-   "source": "Inc42",
-   "published": "2026-12-05T14:39:51+00:00",
-   "score": 12,
-   "category": "other",
-   "company": "After Tiger Global Ruling Can",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "question headline"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "5ea66d9a2ac2",
-   "title": "Five timeless lessons for startups from Warren Buffett's shareholder letters",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVHpkLVNrRldjU3lpTndIdGN4a0l6akFieXlNM0lZS1hTMDAzc2Y0Qy1qMnlZcVVmSlVLVThiWlg3eUxRejdvVm9FZ1JQVlhmeHNZQU1SeTMtYnY0WmZJZ1gxQ01ERTY2U3JRTk5Ceko5dm14dkg2SWs2VlFjMjBRcHNCa2hpZ1M5OGZFZ3NOalZwWnpoNWRoTWJkWWRTQ1Mzdk1DOHBCQ1VIM0RsclF3LURIa2dxQkJsX013dk54ZFJjdjlLSzVGRGZBSjHSAcwBQVVfeXFMTlR6ZC1Ta0ZXY1N5aU53SHRjeGtJempBYnl5TTNJWUtYUzAwM3NmNEMtajJ5WXFVZkpVS1U4YlpYN3lMUXo3b1ZvRWdSUFZYZnhzWUFNUnkzLWJ2NFpmSWdYMUNNREU2NlNyUU5OQnpKOXZteHZINklrNlZRYzIwUXBzQmtoaWdTOThmRWdzTmpWcFp6aDVkaE1iZFlkU0NTM3ZNQzhwQkNVSDNEbHJRdy1ESGtncUJCbF9Nd3ZOeGRSY3Y5S0s1RkRmQUox?oc=5",
-   "source": "The Week",
-   "published": "2026-12-05T14:37:00+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Five",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "e1e565de842a",
-   "title": "\u2018Entrepreneurs have to love pain\u2019: Tech investor Rajan Anandan bets on India\u2019s startup decade taking off, says country\u2019s AI race has just begun",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY3NWaDE4NERpRExDcEYtbFZMdi1OaHlKS3RKcnBvbS1sSGN5LVRpaXRCUTAtT01wZnVSVDN0OTdTbW1LMEVMa2lHV1huOEJOdDR3UXVsdDU2OVVzYlMtRlotTy1EX1VNa3kxZDA3ZFQ3a2JmU3pQWnp4Q200LVp0Qk9MOXJWQlB6TXVfV3VtcTVnVEtSNWNlbTZ6S0hpQXhka1V3Y0ZNQ0NKaUdhT2hjaTIzNUpnUk9lTWF5YnY4T0dhbnM3OHZ0N2RVdHFSMWRta3JEQVpKclcteG84bF9JRHgtbEMtVmlyaTRFYmRpYXhxYjBW?oc=5",
-   "source": "Onmanorama",
-   "published": "2026-12-05T14:24:55+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Entrepreneurs",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "d9e2c3cfacd1",
-   "title": "HUNO app launches at IAFM 2026 conference in Bengaluru",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVJVc1dFUWhhSEtrV3Z4aENJLXBEaHBpTmxYaGlNMUI4QUxvTEZHemtxX0F5ZFRxdDg2cHJQajhlNEZhU0ZtczY2TmZJWU83VHB2VWhhNjc1UlJFcnJwd09WM29jb1QyZm1rR1ByaVRXRDVyZ3RHTGpyQXpOQnhKcWpMRlBLeFBJVWYzNGM1S1U?oc=5",
-   "source": "The News Mill",
-   "published": "2026-12-05T13:47:58+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "HUNO",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "e4814cae842c",
-   "title": "Kusha Kapila\u2019s innerwear brand Underneat mints \u20b91.3 crore profit, \u20b980 crore revenue in FY26",
-   "url": "https://www.livemint.com/companies/news/kusha-kapila-s-innerwear-brand-underneat-mints-1-3-crore-profit-80-crore-revenue-in-fy26-11796476365002.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-05T13:45:44+00:00",
-   "score": 32,
-   "category": "other",
-   "company": "Kusha Kapila\u2019s",
-   "amount": "\u20b980 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "\u20b980 crore"
    ],
    "alerted": false
   }

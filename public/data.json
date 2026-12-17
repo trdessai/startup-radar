@@ -1,12 +1,315 @@
 {
- "generated_at": "2026-12-17T13:51:53.975239+00:00",
+ "generated_at": "2026-12-17T18:43:54.484771+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 71,
-  "fresh": 51,
-  "alerted": 18
+  "fetched": 25,
+  "fresh": 21,
+  "alerted": 6
  },
  "items": [
+  {
+   "id": "4545aa14ead2",
+   "title": "Aditya Birla Group, Times of India consortium completes RCB acquisition",
+   "url": "https://www.livemint.com/companies/news/aditya-birla-group-times-of-india-consortium-completes-rcb-acquisition-11797527928769.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-17T18:02:38+00:00",
+   "score": 61,
+   "category": "acquisition",
+   "company": "Aditya Birla Group Times",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "acquisition in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "e835aa747b80",
+   "title": "Deloitte India Launches NVIDIA-Powered Data Centre Digital Twin for AI Factories",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmUyNi04eDZnRlFRd1BWeVpGeTZzdGd1dW52ZlUyaGtIcloxMVFXSHozRkRnM0IwYjRNUFdLYXUzMzdvVGdacHpqaFNUalVZVXJOSEhxZ3lFdWNPVEQyanV6ZEJUWmpxcC02N3JqTnd6Tms0aFFtbWhibm1oc1VBaTlCZm1teHFxLU9UOUZKX2EweDBESTVROGNDdzZIU0JFZ2NzNy1xYlZrVkRpWXc?oc=5",
+   "source": "CXOToday.com",
+   "published": "2026-12-17T17:58:56+00:00",
+   "score": 68,
+   "category": "launch",
+   "company": "Deloitte India",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "782e04366f84",
+   "title": "US appeals court overturns $525 million patent verdict against Amazon",
+   "url": "https://economictimes.indiatimes.com/tech/technology/us-appeals-court-overturns-525-million-patent-verdict-against-amazon/articleshow/136828889.cms",
+   "source": "ET Tech",
+   "published": "2026-12-17T17:06:52+00:00",
+   "score": 38,
+   "category": "other",
+   "company": "US",
+   "amount": "$525 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "$525 million"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "74486d9b3df2",
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHVVZzZrWjBNQWdRT0JITkJ4ZlliQXZPQU1VeXFXejk1R05sMWsxemhyazktVVlKVGc3WFp3cmk2X2dmWXo2OHppbEJXWVpnUmgzN1NVX3RjTEFhUVoxdGVKWURKT0Z6LVU4U1RieEpoOENDQUJaWUtuaFIwYldPUWZYVlFTc29nMHlXOTVhLWFPNHNRMmpoMG1BRUR3Y05PemNJaGF3cFZyVUJBUUxMYWpOWUpsajZNOWdDV2VtTQ?oc=5",
+   "source": "TechCrunch",
+   "published": "2026-12-17T17:00:00+00:00",
+   "score": 69,
+   "category": "launch",
+   "company": "Pocket",
+   "amount": "600 k",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline",
+    "600 k"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "519f53168518",
+   "title": "Apple Launches Self Service Repair in India, Offers Genuine Parts",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaG0tcUh3MmdEeHlkNkR1RkNQLV9vazBIOTZEWHFYSXBSMlQzY3pYWDJ5WFN2bGNoRXpWYVQwZUhBa09SUVY4YmYxdklLaDJjalpfZjNDcGxua2Job2p2TVRfbjBjQ2NxYkRoSWxIcHFMUEVVcUpuTGt1aG40MkhYd29jc3FMWHRXZl9qU3VVUGpnbEpxRTlOZTFoMmpTWkU?oc=5",
+   "source": "India Business Trade",
+   "published": "2026-12-17T16:51:57+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Apple",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "b978988e1119",
+   "title": "Inside Groww\u2019s AI Plan: CTO Neeraj Singh On Building Within SEBI\u2019s Lines",
+   "url": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/",
+   "source": "Inc42",
+   "published": "2026-12-17T16:39:47+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "Inside Groww\u2019s AI Plan: CTO",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "a652a70497a6",
+   "title": "Noida startup spends \u20b91.5 lakh on Delhi Comic Con stall, clocks \u20b92.5 lakh sales \u2014 founder\u2019s blunt tip for Indian brands",
+   "url": "https://www.livemint.com/companies/news/noida-startup-spends-1-5-lakh-on-delhi-comic-con-stall-clocks-2-5-lakh-sales-founder-s-blunt-tip-for-indian-brands-11797523241434.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-17T16:31:32+00:00",
+   "score": 29,
+   "category": "other",
+   "company": "Noida",
+   "amount": "\u20b92.5 lakh",
+   "stage": "",
+   "founders": [
+    {
+     "name": "Anany Shukla",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event",
+    "\u20b92.5 lakh"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "1f34d6dfbd80",
+   "title": "[Update] Fibe Ends Debut Session 8% Above IPO Price On NSE",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSzhGdlc5dS1LSXl3cHF3NkRUdWI5R2ZXV1BIMWdLeXBjaEhKdDBNMEllN2Vmd3pmT3NiLXNpNVBJTzkxY2RKbEY5eU1QLWkzMnNhM3BFNFcwdHQ5ZVpfMFlNUFBfdWY3RC1LZXYzc3Q3eXVtbjdVYnl4U05xOW5Fc2lIMGNDY2RUMllXM2JIZm9aTHhiUlE?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-17T16:24:39+00:00",
+   "score": 51,
+   "category": "launch",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "343157676c0c",
+   "title": "Vijay Deverakonda-backed Unhype sells 75,000 skincare units in two months, launches third routine",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTZvM1dJam8yY09IVXdIR01qaFZLQUpZNUFKdHZibTBzamsxUDhUcGRBVFN6WjU1SlNfUlg3WFlheFdwbE5ZNzVucElfaDRQTUJqdVJQU1lpSzVYY1VnZHV0Y0pvRlBKZ01BUXgyU3ZaT29UbVJvejh5RE1QTU0wYzBQUnRvQTUtdF9IeHk4U1NWODAzQzlxRkZ4WThZQUw2ZWU3bDZqTXY0c0Rhc0NadWpyUjctN1hrdGFHSV9XVlhqNnFfTUNrRzFkdGVCMnRBejFPdEFaRzZkSnowN0xqRThEa0k0MVJkYlJuNGZFS2RBYWNkUjR3M25jUG80Y2psa3fSAYcCQVVfeXFMTm5MWktBZWRJTTIyU19pWG1OeVR0MGZNYlo4N1lvOXVybjdkQkZDZldZeW9BMUZOVmVCczIxa05FUzFNZ0VJQ25GR0s5ZmdRMElUend2dUNkbUd2LWFtRG5VbVc5TGhZelJ0X2JlcGxUY0k3WEpZTnZ4cDZfZnNOTS1kelo3WWZrVmNMUVpGMVMyM3NYUEFIaUJMY1hnQTNxc1pBc3htVlQxcmEtaUdKb3VYVVQ1emtjcGptU0FYaF9tSHlzcElDYUZHUkpudXRfcTcySkluY0hTQUR4a2I4RzdOYkdOQTZKR0xBWktVbXdnWUtfaDRpTkdINXZaQTVZMzB3bnU1UUU?oc=5",
+   "source": "ET Retail",
+   "published": "2026-12-17T16:12:42+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Vijay Deverakonda-backed Unhype",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "5ce3f56d0f8a",
+   "title": "Zostel\u2019s unfinished OYO deal returns to court a day before PRISM\u2019s \u20b93,350 crore IPO listing",
+   "url": "https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-17T16:03:25+00:00",
+   "score": 36,
+   "category": "other",
+   "company": "Zostel\u2019s",
+   "amount": "\u20b93,350 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b93,350 crore"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "8abe91f171b8",
+   "title": "Can Yatra Take ixigo The Extra Mile?",
+   "url": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/",
+   "source": "Inc42",
+   "published": "2026-12-17T15:57:20+00:00",
+   "score": 12,
+   "category": "other",
+   "company": "Can Yatra Take",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "question headline"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "2241c2c0a102",
+   "title": "TikTok fined $2 billion as EU targets features that keep users scrolling",
+   "url": "https://economictimes.indiatimes.com/tech/technology/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling/articleshow/136827251.cms",
+   "source": "ET Tech",
+   "published": "2026-12-17T15:52:57+00:00",
+   "score": 38,
+   "category": "other",
+   "company": "TikTok",
+   "amount": "$2 billion",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "$2 billion"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "fd430f80a556",
+   "title": "52",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DQUpTSHlvTURLTHNpLWFFYk5INGowYnY4OGVndWZEb3ZaZ25VcGNfOGhMRG1XQkNwN1pxYnd1YTVfTklMeWhVS1VlZml2ckY0amE1dXNtUUFMVnpCczJTMGNMSFQ?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-17T15:50:31+00:00",
+   "score": 6,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "be646b556d1f",
+   "title": "India-EU FTA opens new opportunities for joint innovation in AI, chips, quantum tech \u2014 Nasscom",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2R4SmJZVzZwdEI0NUZaSGp0WUcxNUhnMV8tTm53SjJiS1UwLV9pWXp4Q05ERU5JUlQ3WDgtbWdOcFd5UVNpRGhLWWl4MjlwVTl6ajB6UW82SGY5VVJMeDVUcXlwMzJKSXpheS1HY19EWVBGNlVBRDcxd3hGSklDajBPelUybzJwcklOTDNQSWRZbTk2YkllU1g4dDloeFZjY0FYRjZkYkkxYy1Vdy1rV2wtbkF0NXMxUG5Qb2FSajNIYUhlVjA4?oc=5",
+   "source": "Eastern Mirror",
+   "published": "2026-12-17T15:11:15+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "India-EU FTA",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "68ee71057d49",
+   "title": "SpaceX veteran has an eye on Mars",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpMZ2dFeGg0X0syMkIzSG5yTVJBZUNnRFBRblA2T2g0X3B4emlNTG1IZ3JZTGxVOFdyYVhvLTh2LVdpTEJDRWVTakVXR2hrUG5Wc3M2VEhLZlYtTExDRFlhNDlBSlJiV0h5QTk0aWRWQ20wVVpCckkzUTc4c1docWFKQno0bTZ1OEI3alowX1p6TFJDSk5MTg?oc=5",
+   "source": "Magzter",
+   "published": "2026-12-17T15:07:49+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "SpaceX",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "a768d0126acb",
+   "title": "Dream11 to relaunch as AI-powered sports platform in January",
+   "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
+   "source": "YourStory",
+   "published": "2026-12-17T15:01:50+00:00",
+   "score": 22,
+   "category": "other",
+   "company": "Dream11",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "c4929e19bc00",
+   "title": "GenWorks Health Raises \u20b965 Crore from Existing Investors and Wipro GE Healthcare",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb2toNFdId2FkVm5oUld5RG5SRTZlU29LLXBTeEZlMUFKZHh5T2FieHAyUkpvRTIwUWhwbmdoVjF3emNZeDZmazhObUd0TV85ZXJXMTNuYzRDb3Q3cEl2TXdsZTkzMGI3c0VnTW9ISDBFSUZ1WjRWYmhJblhjSWg1VGtXVGZTZEdIX0dBS0ljSXZCNDhuVUtiN1ZFS3pEYXE0QUFoZnRVWHdsRFBOVUhKS3hLVGo1WEY1QTF3QnFzaUp2cEN5U2F3dQ?oc=5",
+   "source": "Indian Startup Times",
+   "published": "2026-12-17T14:43:53+00:00",
+   "score": 74,
+   "category": "funding",
+   "company": "GenWorks Health",
+   "amount": "\u20b965 Crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b965 Crore"
+   ],
+   "alerted": true
+  },
   {
    "id": "355636eb9c5c",
    "title": "RouteChef Launches AI Holiday Planner That Turns a Single Prompt Into a Bookable Trip, Adds Group-Funded \"Gift a Trip\"",

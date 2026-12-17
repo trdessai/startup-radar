@@ -1,12 +1,80 @@
 {
- "generated_at": "2026-12-17T18:43:54.484771+00:00",
+ "generated_at": "2026-12-17T22:31:28.985214+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 25,
-  "fresh": 21,
-  "alerted": 6
+  "fetched": 11,
+  "fresh": 5,
+  "alerted": 1
  },
  "items": [
+  {
+   "id": "fde492212da2",
+   "title": "Anthropic rolls out dictation tool for desktop, expands language support",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/articleshow/136832062.cms",
+   "source": "ET Tech",
+   "published": "2026-12-17T19:13:12+00:00",
+   "score": 65,
+   "category": "launch",
+   "company": "Anthropic",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "c50527b5af0c",
+   "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply: The Information",
+   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-the-information/articleshow/136832030.cms",
+   "source": "ET Tech",
+   "published": "2026-12-17T19:10:38+00:00",
+   "score": 20,
+   "category": "other",
+   "company": "Microsoft",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "f9813ab91efc",
+   "title": "Nvidia proposes revenue sharing terms of new business model: Bloomberg News",
+   "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-proposes-revenue-sharing-terms-of-new-business-model-bloomberg-news/articleshow/136831997.cms",
+   "source": "ET Tech",
+   "published": "2026-12-17T19:08:39+00:00",
+   "score": 20,
+   "category": "other",
+   "company": "Nvidia",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "e5c5514dfef5",
+   "title": "The words that made tech in 2026",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmk5ZWpQS2JBTFJwOFN2VzE0aGEydnhnTkRSTkZwdGZZOG00eXNacTFXcWw0b2psVmNxNGU0ZnhDcmJrTld4MG5nR3FBcEV1U1JjN3RSOENuTUQyWHZ0VjIxUDI4VFZVRk1YeXdJV0MtUE9tYVVaUG9SdGNCTF9Wa2hmOUdjWlFjZHJzZXhBZWdMTmtVQi0w0gGkAUFVX3lxTE4yX0NQMTFYclhFNWVQWmFuYlhnS24xQjVha0dRTlE1UURZTXphWThLZ3hkOTdTOG9fUmNhVEY2MFJDMmcwVk5QQnQyN1ZaeHhMSVdFajBKNXotTTUyT2laZ0FPcVhjNGpaY1c5NDgtb2kzakNYdkJCSzkxLWZBSjdfbVVrNkVGMEIyUE1YRERnLWh0M3AzMFBEaFAxOUNZQUZSa3k3?oc=5",
+   "source": "The New Indian Express",
+   "published": "2026-12-17T19:01:09+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "The",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "4545aa14ead2",
    "title": "Aditya Birla Group, Times of India consortium completes RCB acquisition",

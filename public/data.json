@@ -1,12 +1,155 @@
 {
- "generated_at": "2026-12-17T22:31:28.985214+00:00",
+ "generated_at": "2026-12-18T01:42:42.892834+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 11,
-  "fresh": 5,
-  "alerted": 1
+  "fetched": 40,
+  "fresh": 12,
+  "alerted": 4
  },
  "items": [
+  {
+   "id": "6de304b67521",
+   "title": "Deep Industries secures \u20b9208 crore ONGC contract for gas services in Karaikal: All you need to know",
+   "url": "https://www.livemint.com/companies/news/deep-industries-secures-rs-208-crore-ongc-contract-for-gas-services-in-karaikal-all-you-need-to-know-11797489541096.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-18T01:42:41.786870+00:00",
+   "score": 83,
+   "category": "funding",
+   "company": "Deep Industries",
+   "amount": "\u20b9208 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b9208 crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "2eb23d3b1220",
+   "title": "HDFC AMC joins institutional rush to tap India's private credit market",
+   "url": "https://www.livemint.com/companies/news/hdfc-mutual-fund-amc-india-private-credit-11797508241813.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-18T01:42:41.786599+00:00",
+   "score": 28,
+   "category": "other",
+   "company": "HDFC AMC",
+   "amount": "",
+   "stage": "",
+   "founders": [
+    {
+     "name": "Navneet Munot",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "437c17a28761",
+   "title": "No slots, no response: foreign airlines cry foul over Adani's Mumbai airport silence",
+   "url": "https://www.livemint.com/companies/news/adani-navi-mumbai-airport-foreign-airlines-flights-slots-11797516449780.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-18T01:42:41.786508+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "No",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "bae8cc82ca41",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1NmS0hseXZ6dEVrUUljWUN6Y3dfWVBKS1BUVDdXTGNUWjRLUUx3bkxaQWpzQzc2cmRfT3JMVVN6emtJeXEweGMwZHB5eXpKVHdDSWlfVGQ1Vk5sMHVuVEVtQ09ZeW4xNjdsMjB4R3lzdnN1S2xMSkQ3NmUwaXZNY2xkdnA1WnI2c2dMblc3eVB4cXlhY2xoTWVVcXd6NWZ1YVIyRWh4SjVQc0pWQzktS0ZuMzYtUU9fS2VBaTdxRi1TTlp6elZmY0YxT2h5Zl9YVzk0RHBVNGJzWjJVa2c?oc=5",
+   "source": "TechCrunch",
+   "published": "2026-12-18T01:32:25+00:00",
+   "score": 68,
+   "category": "launch",
+   "company": "Thinking Machines",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "ac7228992489",
+   "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXNESENDZ1pmZXRUSXlOVTU3X3BtbmJTajVBVllvODVFRXlmaGRQOWM2elFOdUpTZWR0Y1ZvaTVvOW8tSWppa1VkeVhtOEVwNFFkS0hlcjgybmVjRzlJMmhFQXFodjBwRWpkM0hLTjNfd1oxVlZDeVVDeko3aDVSOXVGNUY1T3FuMU5hWU1ERGY3WkJ2c3pXT1g2YXE?oc=5",
+   "source": "TechCrunch",
+   "published": "2026-12-18T01:02:00+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "India\u2019s",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "29b8c954a860",
+   "title": "Cult.fit-backed Sugar.fit raises $17 million led by Bertelsmann India Investments",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdjQ2V2ZIZHdVQktyMHZ2bHVfOXFWb3JjSlZyM3NUdTNFUDZBRm9fUkY1ZjZCUnprcVY2QTNZZ28xcThZb3lCNy1zcG1RZG1EVDRBalplRTF2bjBNRHJrWWkxel9OekE2Zm1xN29ZZGkwTHdhU3JTR2V1M2JNRXk2bGdjVTNDZjVjeVlCZmN5S0NlRkZLbmczT09iODFsbGRIb1FiODNEVk9WV250V1laenRWNnl4Z3luLXBFSWdNcy1kd0lpaFV3cXVpa3Jva3loU0pLQjhYakI2QklvaUpXN9IB5gFBVV95cUxNS01PQTlRYmFYNFprTjkzVlR1QW51XzN6TW5nNGdOckprTTdoWExZT1RRTDFMMjFBcHdYYXBYSG93U25nd2h4RHBTUGxLYnQxR1ZkVnRYQlMtZDZXQXYzRERSNG9GRlpJZDJnUFR4b0lGTzJab09nVlUxRzNrSjFEcUduanpPY3dIU202d0dNQWdZNVJOVWdjclJ5OTdQd2NhaGlJRG9Dc2NmZWFqRVBrNjI5dGRRLURkRENnSlJ6bmJRb1F2U1NIVk81bzEwY2tXMGUyN2U3T3owSHB1dXQzTEZqaFpJUQ?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-18T00:30:00+00:00",
+   "score": 74,
+   "category": "funding",
+   "company": "Cult.fit-backed Sugar.fit",
+   "amount": "$17 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$17 million"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "dfba2b1f5cc2",
+   "title": "Latest Plutas.ai News | Plutas.ai News | Plutas.ai Funding | Plutas.ai Fund",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ti1DQnhUV3BnTTh3TmNCMzNFWUhxZ25oaTRTbU42b2Q0VWlxMHJVZ0g4eGszTHNka1ByTTdkc3UyT1hHaFpCYjExX3lkX1BlcG93?oc=5",
+   "source": "VCCircle",
+   "published": "2026-12-17T23:10:44+00:00",
+   "score": 60,
+   "category": "funding",
+   "company": "Latest Plutas.ai News",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "26cfed9ed472",
+   "title": "Symbio Generics India Pvt Ltd",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OMTM1OVM0QldKZmY5NGpJQ0pLOFBPVGlpZmNOYjVBNURKSjFXS2FNbFlsYWYtdVQ4U0M3d2Nqc0tkWURWcTdwRU1JVXhJZnZjbnRnb0RCdWF2VE1YMUJaZWVmWjg3R3RYZlE?oc=5",
+   "source": "VCCircle",
+   "published": "2026-12-17T23:08:43+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Symbio Generics India Pvt Ltd",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "fde492212da2",
    "title": "Anthropic rolls out dictation tool for desktop, expands language support",
@@ -4928,40 +5071,6 @@
    "founders": [],
    "reasons": [
     "funding"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "5460340bb989",
-   "title": "How Parkobot is tackling urban parking problems by monetising unused private spaces",
-   "url": "https://yourstory.com/2026/12/parkobot-rent-private-parking-spaces-robotic-barrier-app-kolkata",
-   "source": "YourStory",
-   "published": "2026-12-11T01:35:00+00:00",
-   "score": 22,
-   "category": "other",
-   "company": "How Parkobot",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "ed5ac9998e35",
-   "title": "South Korea's MSIT reviews AI agent access to platforms before drafting new laws",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbEFPclNYakZYWlc1ZkJSeEM4djlxTE1Ob3ptY0NCRklmZHVGRGs1dlpBbllQT1dGWUY5bHJxTXhrYkx1WV84M1Z4YlVIOWZuRUJuYXp5amd0dWNXQWNtOXhOSU45MEQ1RDRqd1ZFY25rcWJXRW9CdndTM1BqdGZKYXc0S1Z6X1Voa1h0YnZIV0tFT2N4RnFwLTZhQjUxVUYxMGdZSzhxTG5sQTV3?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-11T00:56:15+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "South Korea's MSIT",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
    ],
    "alerted": false
   }

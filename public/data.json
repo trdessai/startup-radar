@@ -1,12 +1,64 @@
 {
- "generated_at": "2026-12-19T20:17:54.911713+00:00",
+ "generated_at": "2026-12-19T23:07:21.619647+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 2,
-  "fresh": 2,
+  "fetched": 8,
+  "fresh": 3,
   "alerted": 1
  },
  "items": [
+  {
+   "id": "ab24fecb0d4e",
+   "title": "Meet the Indian Startup Ecosystem",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBySkNkOFByNUtBMlctZGF5X2VDUWFvU0VmMVgxcC1XYzlqaUVDRTk2TnVZMUtfbFNTekt3MkNyUGtKNEgteU9CSFVZNTZvQl9FdnlreTM0UHhCSkdkUU5xVEN6RQ?oc=5",
+   "source": "Founder Institute",
+   "published": "2026-12-19T22:05:15+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Meet",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "a793698386c6",
+   "title": "12",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tQkY1T3lyVzZBWGkwUFpMQXg1N2ZzNUp6NHVXMUIwajR6WEhudnF2NWVfN3FYcWhid19NTFBKa2ZLNjVyU2owZExTb25FRnV0Vm5PQUNSTUxUbXZQLWJ5dlZWQjVNUVNw?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-19T21:17:13+00:00",
+   "score": 6,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "7b11c8bf2170",
+   "title": "Indian Army introduces sovereign model PRATHAM AI for operational support",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3I2b09TakdSeklBNU1EUDhHNFVFazRvUWU5WGlUZFBFdnVkSkRsejFCR1hjcTRVMUtTUVFyYy1LdnZxSGdyVGxpTlJHZi13MzNFUlFDMVIxd0hGTzJydGk2X2ZHMUdodTVnYW5vU3A4cGppQlBDNTcySGhsS0tRRlppR05PRmRNVHBCSk1OVG5jZ0xzYnJpMnNfZm5zUncyYUdvTGxuR0ppVTFoTk5LTGpJYTlDZw?oc=5",
+   "source": "Industry Odisha",
+   "published": "2026-12-19T20:44:38+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Army",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
   {
    "id": "ae664ef2b4f2",
    "title": "PC Jeweller plans \u20b9750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores",
@@ -7039,23 +7091,6 @@
    "alerted": true
   },
   {
-   "id": "199a63f57bef",
-   "title": "CII pitches expenditure review for FY28 Budget ahead of pay panel hikes",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUnJOaDhrQ29oWnFfV0lXSUo2WXJjZ3IybkNaWFUweUFLRDlzUzN6NWpZeGljaUdsamlYVjl6U1NYZC1wMGVEVDRmUVVkSW1FMGtDaHZzLXdkbmRuN2hhQjZrOFdoU3AzNGRTbkk4LXJDNTNaTF82clRQVjlIYUk2dHRyTE9FeW8yY3NJMUZKYU1TSVo2TmNIOEtQYzZweGU2S3pMajdzTDJvamZnai02amV3Uk1mdVRJdGZONDBaTDhfa1hrd3FBc1lfaV9yS3VIeG5v0gHYAUFVX3lxTFBFa0JHcmdVSVU3YW1wekMyVjM5Q01oSkRLTDFjTkk2MktmMExmakc4T2s1M0lCSk9pOWV2V2laYUpKa3BYZGVqaFdacjZuUTFib1NmSU9LNkdlckxKckY3RVRNbS1yQ3c2ZEU1OWhfUHdXUUFMMUpVa013cEFGVkw1OUVFZ21HQ0NJLWxKWTJFN0NxOXV3OHNVWmo0REtFY2lNb2k4OTYybWtONUlaanRHeFpMbmpfZ0VaTWh5SmhkUHR5QmxmbzNMV3hGTjRRTjFnVzVpbWFLbA?oc=5",
-   "source": "Business Standard",
-   "published": "2026-12-13T14:03:12+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "CII",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "15f642330bfe",
    "title": "Rajnath Singh Launches Rs 500-Crore Military Drone Technology Hub at IIT Kanpur",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0VTalFpeV9wajlBTHNZUjJxSGd6TDlYdHNkcGt4Z182ZFdVYTMtcXpmLU9MNjRZdUEyWDE2WXdWRWlTWWxhMXZmUWRJcUt6UHFIb3RwLUtnU3U4aE5uZ3JKRTIyb25ETGJETjZ3d3Z1TW5RS3k1djZRdkd6NW11THFBVWVNaFVONnNENnFDUU1wbkYtbVN6d29OZnNoa2FwY1dQOUhDUQ?oc=5",
@@ -7071,41 +7106,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "d18ed246495e",
-   "title": "PRISM\u2019s Ritesh Agarwal On Building A Global Brand, IPO Timing & More",
-   "url": "https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/",
-   "source": "Inc42",
-   "published": "2026-12-13T13:30:31+00:00",
-   "score": 42,
-   "category": "other",
-   "company": "PRISM\u2019s Ritesh Agarwal On Building",
-   "amount": "\u20b93,350 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "\u20b93,350 Cr"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "1933c515bf66",
-   "title": "Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMElSd0FnakFpaEg2UUdyMFdjMUhKcG8xc2hOY0JHWXM5SmltM2lFREhhd1ZDSkdPaWJYTWc3VmV4RjJfVENNQ3hwalNSU1ZoSFdMdENhTmlrdUl3SXFaZDl4cnhQWWIzZ2pkYzFNR3R4eHZZbG81MWl5eURaYnlMbFpKQ2RBQ1VSMTRSSkNJd0NxU2dmVkVKYXNn?oc=5",
-   "source": "Inc42",
-   "published": "2026-12-13T13:21:18+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "IPO Party Fizzles: Why",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   }
  ]
 }

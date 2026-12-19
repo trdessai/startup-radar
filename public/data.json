@@ -1,12 +1,414 @@
 {
- "generated_at": "2026-12-19T01:21:04.724987+00:00",
+ "generated_at": "2026-12-19T06:33:36.844027+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 9,
-  "fresh": 1,
-  "alerted": 0
+  "fetched": 33,
+  "fresh": 28,
+  "alerted": 10
  },
  "items": [
+  {
+   "id": "963634f9a3a9",
+   "title": "Indian Oil refuels Air India\u2019s London-bound flight using sustainable aviation fuel: Here\u2019s how it's different from ATF",
+   "url": "https://www.livemint.com/companies/news/indian-oil-refuels-air-india-s-london-bound-flight-using-sustainable-aviation-fuel-here-s-how-its-different-from-atf-11797661108951.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-19T06:30:18+00:00",
+   "score": 45,
+   "category": "expansion",
+   "company": "Oil",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "expansion"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "e8c0253260f3",
+   "title": "21-day reset for 2027: Small habits that change your year",
+   "url": "https://yourstory.com/2026/11/reset-habits-2027",
+   "source": "YourStory",
+   "published": "2026-12-19T06:30:00+00:00",
+   "score": 15,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "ec4635bca697",
+   "title": "India\u2019s space sector took off in 2026: Private rockets, a revived NavIC and 400+ start-ups",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNFQ2ZW8yODVERkNOY29CLTdzR3oxMmdPTTQzRVZ0LXVmSGtqa1Q5Z2U0T0xpNmswOGFMOGhpRlpsejByeXpPdjd2TzB1cVhCS2hpdU13Q1VGQWt0SUExVDBVQXBLNFg1U1ZHc0EtRWdDZEs3QzE4ZUd1ZktQRVVCazgyVHd0d2pVSjU1UGVvSTdPdFFray1ubWM5MVV1d0FZODhqN0dYaUpYaGVtSThsYWE5SFhDc3JqTkRrV2NBc1EtUllqNm1SVTBrXzB0SXRVSExTaHVyTVVQakllelc2RDFwR2VNT29kczVwWTZ4MDUtaUs5UFJ5TmJDc05hMUpoZFZXODY1RGlCdGfSAZICQVVfeXFMTmx0MU1YN29KTkI1WDN1OGg5S1Y5MVpCM2plZlAzOFdTUE5Cdk4tekxKcnR6aUdLYVBEc2lCNWRzMWYxLWlLeWd6UUx1RlZWZjlpdTlCUnpyelM0TTZsWG5VQlBmUUNWVXdYbWkwQmFjSXowVzJKMXhmOEp0aDdKR1l2cjhfeEsxaGdEYXRBWHN4aVpwQWlyRWN5VGQtd1AzX3ZBQ29aZXVnR05fcTB4T2I4WjNGSHI1NVQxa2ZPd2xhNFZuclVOcVUxZ3J4M3l0dkUxWHg1R0N5bUlFcDNtWXUwVUZ3bHdtWnlDS3pVaDc4R1I1WjFvdkxhZHcwSlNyMU51QzhER0VxNlBaak4zV0U0Zw?oc=5",
+   "source": "The Financial Express",
+   "published": "2026-12-19T06:21:12+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "India\u2019s",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "98bbb9038db2",
+   "title": "SaaS firm Savitar raises $45 million for energy and utilities AI platform",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVm50dFR2dVZLZHA2aVlYQTdmTWhwMlM2VmZNbVlSYWlQQklBVHJRcmRpRkhXWUlmMmp0d1lwNUdfY0pjZVQ0dlJGTF9uVmFxbFFJQnh4dHotYzRpSC12cnpsa2d5QldMWWVNNk93MDQ4U2pic0k4U3hScnJOX2RkOFZYdnhGbWxOZmgxMjBfZzFBWjdKQ1BESTZ4RXNKMWlxNWxhTg?oc=5",
+   "source": "YourStory.com",
+   "published": "2026-12-19T06:17:45+00:00",
+   "score": 83,
+   "category": "funding",
+   "company": "Savitar",
+   "amount": "$45 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$45 million"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "fd41f635bd7a",
+   "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
+   "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
+   "source": "YourStory",
+   "published": "2026-12-19T06:12:06+00:00",
+   "score": 87,
+   "category": "funding",
+   "company": "Savitar",
+   "amount": "$45 M",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$45 M"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "94ab15d0841e",
+   "title": "Battery Smart files draft papers for Rs 1,650-Cr IPO",
+   "url": "https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo",
+   "source": "YourStory",
+   "published": "2026-12-19T05:57:57+00:00",
+   "score": 45,
+   "category": "other",
+   "company": "Battery Smart",
+   "amount": "Rs1,500 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs1,500 crore"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "1f3181601a6d",
+   "title": "Cow Group seeks Rs 3,000 Cr govt equity infusion to revive SpiceJet",
+   "url": "https://yourstory.com/2026/12/cow-group-govt-equity-infusion-spicejet",
+   "source": "YourStory",
+   "published": "2026-12-19T05:51:57+00:00",
+   "score": 79,
+   "category": "funding",
+   "company": "Cow Group",
+   "amount": "3 billion",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding",
+    "3 billion"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "b1d65b80abd5",
+   "title": "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse launch: Vaishnaw",
+   "url": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
+   "source": "YourStory",
+   "published": "2026-12-19T05:45:24+00:00",
+   "score": 67,
+   "category": "launch",
+   "company": "Govt",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "ed6d0a528c04",
+   "title": "WhatsApp rolls out SIM binding in India, warns users about service deactivation",
+   "url": "https://yourstory.com/2026/12/whatsapp-rolls-out-sim-binding-in-india-warns-users-about-service-deactivation",
+   "source": "YourStory",
+   "published": "2026-12-19T05:41:11+00:00",
+   "score": 67,
+   "category": "launch",
+   "company": "WhatsApp",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "c88222e151b5",
+   "title": "Tiger Global-Backed Battery Smart Files DRHP For \u20b91,650 Cr IPO",
+   "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
+   "source": "Inc42",
+   "published": "2026-12-19T05:40:04+00:00",
+   "score": 42,
+   "category": "other",
+   "company": "Tiger Global-Backed Battery Smart Files",
+   "amount": "\u20b91,650 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b91,650 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "49bfd263fdbe",
+   "title": "Nike plans to freeze hiring, cut back on travel",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVTZRMmwwS0s4ZXJMUU1hcm1KSk1YSnExQVhiNExaSG1BRFJ0bTdKUmpyWnM0N1V0VlhLeUFZSWFqR2V4dF9XdDdaa1FyMElEOTNPRHQwVUd4Y3dLdHFvSVhzeGFLdURET2c0R25VMjJmVU1LME9nd2JrcmpRSUlsLXB2T3lCMzFKYXowdGNlRklPaDE2UmRrZUgzYm03UlBka0ZFRUJGeU12RzFRTkdFX1YwNXo0ZkFwSlNEZS1OZnJPR1hnQ1d2VmNDTExwdXpUMHfSAdcBQVVfeXFMTVpoZFczbnljRWFHTkhOWDFFMGNlUUN6N21jVUxXTFZRdXhRanJQN09nWWJSSHhXWnR5ZHV0bDJkUFl4ajBUTDhiVUJMR2o0NV9zVk0wek5rTl9aZUhKTUlldzhZWEdJV01RV0lXOWppMkVlVDF2dnVPZEFUdmhIMlRCeW0tdk1tMlpVRFVlUUt5ZTlCeHdoeVJ3TmhhNC1KOGFtanluMmJ5eC1pOVZPYzFqQ3JaektyOGhnalN2OUx3ZjZHUmJ2ZXpVbGgwQnZPUG5vSi1sVFk?oc=5",
+   "source": "ET Retail",
+   "published": "2026-12-19T05:09:43+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Nike",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "5e3737581dee",
+   "title": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip development",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaG93VFo4Zi16UVg2WTgtOXN3enc4cU9GREtLNkFFdFFKX3FlNjdNdG5WdWswdmFpR1Jwby1hcGhLZEUyb2MyYUI5X2ZRdlVUenFSN0RQOEhSVFVJX2ZqQXpfYW9ZeW9jLV9Kc1BlMUdmUVdpR0VPdHJ0MmNlbW14TzdJUnA1N1B2VmFZMF9Kd3ROYjZMbG5BS3hSdlNVLVRLa1RvZzNhamtIQVZEZzZHZWpNdE5uWU5jVm85OUV3a3ZERDQ?oc=5",
+   "source": "DD India",
+   "published": "2026-12-19T05:02:00+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Ashwini Vaishnaw",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "e531dd167a47",
+   "title": "Indian AI Funding: $399M in 9 Rounds, 87% to Sarvam",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMXU1ZTFKcFI3OFJrOXdHOHlfUGlaS2JDb3VQaFZ0ZmJ2cmNZbFBnYXRnWm5nWmEySFcwb2g4S1Q1aFBvSTZsT1hUeWt6LWNUTFlTNW04R2VlbjFjZ2pDa0ZnNDRGck9XVC1kOHJiNGlSd3NYNnlfU3MxOVFzdTdaMGwwc0xHUzBRWldtbWJzSEpaSmdONll2Rw?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-19T04:48:12+00:00",
+   "score": 66,
+   "category": "funding",
+   "company": "",
+   "amount": "$399 M",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$399 M",
+    "no company named"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "49064f389592",
+   "title": "US data center power capacity likely to rise by 28 GW in 2027: Goldman Sachs",
+   "url": "https://economictimes.indiatimes.com/tech/technology/us-data-center-power-capacity-likely-to-rise-by-28-gw-in-2027-goldman-sachs/articleshow/136868895.cms",
+   "source": "ET Tech",
+   "published": "2026-12-19T04:44:59+00:00",
+   "score": 20,
+   "category": "other",
+   "company": "US",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "e623a2376eab",
+   "title": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnZDYlAwY3Bvdm43UDF0QUxnNjZjUG8xcWNqSUpxOVRNUm5TX2h5dnFWT3d4LWhLQXRKMUtVX0poaTRTeFpubkVoYTB1OTJXdVF0bnVOV0NDWDY1aUIwc2Y2Sm1pdEp0ZlozdGJxQWZ4RkpINGdPb0s3WDlnc1VlRzhVMXRCNlpWTjlsWGN3VQ?oc=5",
+   "source": "Analytics India Magazine",
+   "published": "2026-12-19T04:30:00+00:00",
+   "score": 72,
+   "category": "funding",
+   "company": "Every Indian AI",
+   "amount": "",
+   "stage": "Seed",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "Seed"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "e2b4395e20a9",
+   "title": "Government launches design guidelines under Semicon India 2.0",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnVybHNOcDg4SzdkRkh5M3FNbzdFUTNnOTBtNkVzXzI1TThUcURYSXJNcmR3ZEhSNnptUFljYkpyUnFqSTBxTkdCMlkwZW81aXVBa3hkejBibU05M0NjVWZiYXlKZXVMWVpVOUtJUDVuSG5qdlFxWktwYkVLSkxoRzhyZENMMnVyZ0NkWTRETnV4Zw?oc=5",
+   "source": "Telangana Today",
+   "published": "2026-12-19T04:02:55+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Government",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "15a2a48c135f",
+   "title": "From Skillmatics To Country Delight \u2014 Indian Startups Raised Over $253 Mn This Week",
+   "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "source": "Inc42",
+   "published": "2026-12-19T03:30:39+00:00",
+   "score": 84,
+   "category": "funding",
+   "company": "From Skillmatics To Country Delight",
+   "amount": "$253 Mn",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$253 Mn"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "edb1f2c459ee",
+   "title": "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind",
+   "url": "https://economictimes.indiatimes.com/tech/startups/second-google-engineer-resigns-publicly-amid-ai-concerns/articleshow/136867919.cms",
+   "source": "ET Tech",
+   "published": "2026-12-19T03:30:22+00:00",
+   "score": 8,
+   "category": "other",
+   "company": "Google DeepMind",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "people move"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "0077b903b149",
+   "title": "Why deep work is becoming more important in the age of AI",
+   "url": "https://yourstory.com/2026/12/deepwork-times-ai",
+   "source": "YourStory",
+   "published": "2026-12-19T03:30:00+00:00",
+   "score": 22,
+   "category": "other",
+   "company": "Why",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "cd38cea79bd6",
+   "title": "Chuck Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chuck-schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/articleshow/136867818.cms",
+   "source": "ET Tech",
+   "published": "2026-12-19T03:27:19+00:00",
+   "score": 20,
+   "category": "other",
+   "company": "Chuck Schumer",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "75f708fedc27",
+   "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
+   "source": "ET Tech",
+   "published": "2026-12-19T03:19:18+00:00",
+   "score": 20,
+   "category": "other",
+   "company": "OpenAI",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "8c1b045c4da4",
+   "title": "Semicon 2.0: India turns state investor to build domestic chip design and intellectual property",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVTNmTEllbVBSWkRIcjJyY3JHdk1KZXBMUlZOSlRrYjJVME1Vbmh3ZHVjZnlUdUU0MzcwMTZUdUtUWWZrbEZ2RGVOVTVFQTgtNTVWRzJpbG9ZYmpyZUtPS2ozWTVEUjFQQWtsUnA1SE9EakZRdU1jSEsyazR2QXhhRWYwY0pxYktyZHNIdjZfaUxXZVQ3RjltVmEzRXFlYjNOVHo3S1Y5ZDNyRFFUNnp4S2UwS0FDNF9Xc3Etek10UTRFaU5YdUN4WkVLQ2I2UjRQRjlxaV9WRlYxYjRRZm9MSC1VcndTOFVwcWZxcDNPUUpFX2szZkVON2tES0FHS2400gGGAkFVX3lxTE14UklRQ1RlSkc5bXc5aGgtZ0UybnE2SlpxT0U2WGdTM0YzSkxQSW5xUVJLWjZ1NGZCR0drc0prSUhXMGd1OHlYNi1qbm50VFhLZDh5X2lmeHJkdG1QOVd3R2praXZjVGg2R3NLdGdYajRNVk5JY2Z4V2w5dkxtWmVCcm1EZ1BWTHl3dFFHRDF3TDd3Y3c0WkxOVHdqX0xtS01Hb3dYTFZJa2htT1pFTXlhWExqTW03MTNrQUdLV3A2SXJJX2Y4VmE3MkpxRmp6dkxrWnZnaV81SU9mRUtqZUhFUkNwUTZVU2M2U05hV2NLSHRtZU9CNDJ2c0R1WGxzMW92Umhwb2c?oc=5",
+   "source": "ET Government",
+   "published": "2026-12-19T02:57:58+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Semicon",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "aa860aac9294",
+   "title": "Brands look beyond the beard for men's grooming",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU1jR01Cd1JYMmVTMHgzN3dnS0VOLUx0Wjk2RzJyVFJ3UGVmUTh5cmNrVHdSQlhZeXNZS2pKdVh4WE1PdmNkYl9qRVgxOThqMlRid1VaUGp2YnM3Q3hJMVJMU1EyZnlueUlzMkdQUWlVdDZydVoxcHRFQldPRWNhYWl5Wi1RTkUwOWEtUURaYXY3WXUxS1FvNkJNZGE3cHpTdGfSAa8BQVVfeXFMTUp0UDdEUldRVlpSM01sY0FHZDRheWZhLW1UaENXQTlSZi1tU3lLSlh0ck41WlBWZk9JbTBYcnhRVTVoLUZjQnBreEdpOUphMlNPS1Q0YjgwejNLX1hRVEtiYkVGcnQ0SzEzQlktTjliMWpXU2lTSmZiTkVOSFRuYnYyOXNCbnFuTkhkQWFTZng2Nm1oQjV2NUtqSEtLVWhkMmh5bzg3QUNfTTFSRFFYZw?oc=5",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T02:38:25+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Brands",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "28795585a9e1",
    "title": "Indian stockbroking billionaire Nithin Kamath's fund backs $11.5 million GPS rival",

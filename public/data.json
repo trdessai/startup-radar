@@ -1,12 +1,48 @@
 {
- "generated_at": "2026-12-20T20:47:03.921806+00:00",
+ "generated_at": "2026-12-20T23:54:37.058300+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 11,
-  "fresh": 8,
-  "alerted": 1
+  "fetched": 4,
+  "fresh": 3,
+  "alerted": 0
  },
  "items": [
+  {
+   "id": "7735351c0610",
+   "title": "17",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01cGwtTWs0UTZQa3JONm1tSG9tUmZ2SWZHd3dRUUllc3pDT3dROEt5dXROQ2EzVnJaZ011V0ZyN095VGFIUUFzWVJLTWRTVjhfdkhMaERQY0JBX2pvQ0dwU2hQSkcxSmZpQ01uMmJOTQ?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-20T22:08:23+00:00",
+   "score": 6,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "6e28f99266ca",
+   "title": "250",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42Mlc3NTBJc2FUTW94OFowV1ZBM1RDUFhrMW8wTVFpMVZYMUZCTlB4M25Cd0Q1MlM5ZW9PTVlpYk15WUNmY1VWSWFFVndVMjN2bUdvS2RSbTRfdHRw?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-20T20:24:03+00:00",
+   "score": 6,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
   {
    "id": "573d588ec332",
    "title": "India's Deeptech Funding Pool Expands, But Capital Flows To Fewer Startups",
@@ -6677,41 +6713,6 @@
     "\u20b91,000 Cr"
    ],
    "alerted": true
-  },
-  {
-   "id": "07dca4b8c536",
-   "title": "Kello",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5jM3pWanFzbVdpeVpvTl9jUk5VYk8zMC1SNEtqbVdxOGhNR2JxWWgxdjl1b01lQlBKbGtCNFlWQ2NBb2JFb0E?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-16T05:36:02+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Kello",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "34e17c2965e1",
-   "title": "GrowthCap Ventures floats $109 mn second fund",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hYW5TcVd2Wkh5MTU3eHViMmNGWmNXcklyM3VrUXNTbWllcThKMk9rclQ3Q1dYNWN5NWZaR1RZVkE2VUdzV2VvaU9PaE5UYV81YXEyZ3J2bEplVEZGc0k2MjMzc1VEeUlpSk5GLUNaM1ZVRndWS0Q40gF_QVVfeXFMT0YzUEtUNHhCSC1XTkRjcUxXdkdSSmJOT01UTW4xNV9vVjFnV0cxbWRxTTc3UEE2cVJmSENGY2doUktXZ3QyUHpwbF9TYVI0Yjd4N2ZRVXBGWjdTN3dBUmZNQmZNSUM0ZkwyeEZaenVEajJwQ3VMdW5fdjFmcWp1MA?oc=5",
-   "source": "VCCircle",
-   "published": "2026-12-16T05:30:25+00:00",
-   "score": 36,
-   "category": "other",
-   "company": "GrowthCap Ventures",
-   "amount": "$109 mn",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "$109 mn"
-   ],
-   "alerted": false
   },
   {
    "id": "c2b15b859c99",

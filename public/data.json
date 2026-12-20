@@ -1,12 +1,221 @@
 {
- "generated_at": "2026-12-19T23:07:21.619647+00:00",
+ "generated_at": "2026-12-20T01:49:38.018993+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 8,
-  "fresh": 3,
-  "alerted": 1
+  "fetched": 15,
+  "fresh": 13,
+  "alerted": 4
  },
  "items": [
+  {
+   "id": "a5faf5d327a3",
+   "title": "Chinese AI Hacking Tool Artex Linked to 81 US Government Server Breaches",
+   "url": "https://trak.in/stories/chinese-ai-hacking-tool-artex-us-government-server-breaches/",
+   "source": "Trak.in",
+   "published": "2026-12-20T01:46:18+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "Chinese AI Hacking Tool Artex",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "8a8eefc4f361",
+   "title": "Lore Space Emerges From Stealth With $10M to Fly Science Missions to Mars, No Defense Work",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83TFp4aElVNmYyOFBfLWdFaWpWVjJEckhSY3ZfZGJFbVZtWmRTYTltU29IUmhWX2JOYWd6dlJjNWVFTjlxWm1XQ25BZENiOXpPX2VZ?oc=5",
+   "source": "Wowtale",
+   "published": "2026-12-20T01:44:44+00:00",
+   "score": 37,
+   "category": "other",
+   "company": "Lore Space Emerges From Stealth",
+   "amount": "$10 M",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "$10 M"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "d24c7970eaa8",
+   "title": "Mahindra Names Flagship Electric SUV Beacon Ahead of January 11, 2027 Debut",
+   "url": "https://trak.in/stories/mahindra-beacon-be07-electric-suv-january-11-2027-debut/",
+   "source": "Trak.in",
+   "published": "2026-12-20T01:41:07+00:00",
+   "score": 68,
+   "category": "launch",
+   "company": "Mahindra Names Flagship Electric SUV",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "c561a8be228e",
+   "title": "India Sets 2032 Goal for 200 Chip Design Firms Under Semicon 2.0",
+   "url": "https://trak.in/stories/india-targets-200-semiconductor-design-firms-2032-semicon-2/",
+   "source": "Trak.in",
+   "published": "2026-12-20T01:38:38+00:00",
+   "score": 66,
+   "category": "launch",
+   "company": "India Sets",
+   "amount": "\u20b91.28 lakh",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch",
+    "\u20b91.28 lakh"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "be295083413a",
+   "title": "OYO-parent PRISM plans to revive large-scale shareholders' gathering with first meeting on May 21, 2027 | Details",
+   "url": "https://www.livemint.com/companies/news/oyoparent-prism-plans-to-revive-large-scale-shareholders-gathering-with-first-meeting-on-may-21-2027-details-11797729987094.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-20T01:35:49+00:00",
+   "score": 45,
+   "category": "product",
+   "company": "OYO-parent PRISM",
+   "amount": "",
+   "stage": "",
+   "founders": [
+    {
+     "name": "Ritesh Agarwal",
+     "handle": null
+    },
+    {
+     "name": "Dhirubhai Ambani",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "India only in body",
+    "product"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "877d7d0e0fc5",
+   "title": "Bank Of Maharashtra\u2019s OTP System Hacked, Rs 92 Crore Stolen",
+   "url": "https://trak.in/stories/bank-of-maharashtra-otp-hack-92-5-crore-bcci-cyber-attack/",
+   "source": "Trak.in",
+   "published": "2026-12-20T01:35:44+00:00",
+   "score": 37,
+   "category": "other",
+   "company": "Bank Of Maharashtra\u2019s OTP System",
+   "amount": "Rs92.5 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs92.5 crore"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "c853d8bd44e5",
+   "title": "Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet",
+   "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-20T01:35:07+00:00",
+   "score": 69,
+   "category": "acquisition",
+   "company": "Cow Group: All",
+   "amount": "\u20b929,565.52 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "India only in body",
+    "acquisition in headline",
+    "\u20b929,565.52 crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "efd4ba524a9c",
+   "title": "US biosimilars law could boost Indian drugmakers, but access remains a challenge",
+   "url": "https://www.livemint.com/companies/news/us-biosimilars-law-indian-pharma-market-access-challenge-11797588766486.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-20T01:35:02+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "US",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "3af165114c50",
+   "title": "Indian Startup IPO Tracker 2026",
+   "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+   "source": "Inc42",
+   "published": "2026-12-19T23:41:54+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "IPO Tracker",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "596d604d18fc",
+   "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For \u20b960 Cr",
+   "url": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
+   "source": "Inc42",
+   "published": "2026-12-19T23:31:07+00:00",
+   "score": 56,
+   "category": "acquisition",
+   "company": "",
+   "amount": "\u20b960 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "acquisition",
+    "\u20b960 Cr",
+    "no company named"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "c3657a15d690",
+   "title": "Sreekanth Sasidharan \u2013 Founder, LIFTING ENGINEERS ORGANIZATION | Entrepreneur 2026",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMTh6RXctRThDeWJBOGxQbm9ZZXBRT18yeHMzd0k4RGk4TFFHOWFjb0FNOEo3V05tVlBzbTltQmdlY2lRUUptN3FWRnhtV2lobEdmR3pGZ2pjcG83bW5LLUJtUmJ0LXZ0YW5fbDdnSVJ2VGNEcXNKTGtWN3BiYmI5QU5OaEhDQ1FBdHZ2akpTQXJYOFBGcjRpM0xsNHphWUZLR0ZHSEtLclZTR3FYcUgtaWl2RGc2SFJGN3pHRHpWX29GczVReU50bzVkZjhnYzhjUHRfMXI4SzZNZC1NdVFueGdScXBJQVBnajUyOVFJVEN4QWd3ZTAtSHFB?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-19T23:15:13+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "Sreekanth Sasidharan",
+   "amount": "",
+   "stage": "",
+   "founders": [
+    {
+     "name": "LIFTING ENGINEERS ORGANIZATION",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "ab24fecb0d4e",
    "title": "Meet the Indian Startup Ecosystem",
@@ -6809,40 +7018,6 @@
    "alerted": false
   },
   {
-   "id": "f537a08e87f3",
-   "title": "Apple Plans Six iPhones and First Smart Glasses for 2027, Report Says",
-   "url": "https://trak.in/stories/apple-plans-six-iphones-first-smart-glasses-2027/",
-   "source": "Trak.in",
-   "published": "2026-12-14T03:46:54+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Apple Plans Six",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "d2e9cba8c821",
-   "title": "Noida International Airport at Jewar Renamed After PM Narendra Modi",
-   "url": "https://trak.in/stories/noida-international-airport-jewar-renamed-pm-narendra-modi/",
-   "source": "Trak.in",
-   "published": "2026-12-14T03:43:34+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Noida International Airport",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "e98704b6e178",
    "title": "India Unveils 100% Indigenous AK-203 Rifle SHER Powered by Nearly 100 MSMEs",
    "url": "https://trak.in/stories/india-unveils-indigenous-ak-203-rifle-sher-msmes/",
@@ -6858,40 +7033,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "35933065b2a6",
-   "title": "Australia PM to tell AI leaders humans must stay in control",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-pm-to-tell-ai-leaders-humans-must-stay-in-control/articleshow/136714817.cms",
-   "source": "ET Tech",
-   "published": "2026-12-14T03:39:00+00:00",
-   "score": 47,
-   "category": "product",
-   "company": "Australia PM",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "product"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "e0afee8ad7e9",
-   "title": "IndiGo Cancels 281 Flights After Microsoft Azure Outage, Delhi Worst Hit",
-   "url": "https://trak.in/stories/indigo-cancels-281-flights-microsoft-azure-outage-delhi/",
-   "source": "Trak.in",
-   "published": "2026-12-14T03:37:23+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "IndiGo Cancels",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "3c5af8afb301",
@@ -6911,98 +7052,6 @@
     "people move"
    ],
    "alerted": true
-  },
-  {
-   "id": "0a66d78f09d4",
-   "title": "Sea\u2019s cloud computing move will cost $929 million but isn\u2019t AWS",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzblQwQXhuX1JmbndVOEZpZUZYRFVaejUxbUljekFLNS1vdjNQQWRnaFRmWi1NUWdoQnNMTkN5MGlhQ3FjYURtcXB5Z2h6V0JlMEZKODRUV0NJWFFtSGYtUDlPejdPdndjZHcyelEzRllpem5MMzNB?oc=5",
-   "source": "Asia Tech Review",
-   "published": "2026-12-14T03:14:54+00:00",
-   "score": 36,
-   "category": "other",
-   "company": "Sea\u2019s",
-   "amount": "$929 million",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "$929 million"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "2c01fc4e838a",
-   "title": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms",
-   "source": "ET Tech",
-   "published": "2026-12-14T02:57:35+00:00",
-   "score": 25,
-   "category": "other",
-   "company": "Anthropic CEO Dario Amodei",
-   "amount": "",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Dario Amodei",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "2ea2a5a4c64c",
-   "title": "Microsoft Azure outage disrupts cloud services across multiple regions; 80% of affected VMs restored",
-   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored/articleshow/136714130.cms",
-   "source": "ET Tech",
-   "published": "2026-12-14T02:48:10+00:00",
-   "score": 20,
-   "category": "other",
-   "company": "Microsoft Azure",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "4aaebc13df0f",
-   "title": "How Meesho Got Going, Feuds And Fallouts Of 2026 & More",
-   "url": "https://inc42.com/buzz/how-meesho-got-going-feuds-and-fallouts-of-2026-more/",
-   "source": "Inc42",
-   "published": "2026-12-14T02:30:51+00:00",
-   "score": 54,
-   "category": "acquisition",
-   "company": "How Meesho Got Going Feuds",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "acquisition"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "87b51069b562",
-   "title": "What December lull? Startups raise $403M; Empowering 5,000 women artisans in Kashmir",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LUTJTek9ld25SRW9iUHhUcXZibDhHM0NVTDROZ3Q2S2MtdUYtandyWTYzN1RmRk1rbS1rNjNIN2d2RGhUcXUyLVRDNDFtYkh0UmVxNWQ4YWxFOWVTX2JPTC1Wb1JtNHVGc1V2QVZfS045aUZVb2Uw?oc=5",
-   "source": "YourStory.com",
-   "published": "2026-12-14T02:23:13+00:00",
-   "score": 36,
-   "category": "other",
-   "company": "What December",
-   "amount": "$403 M",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "$403 M"
-   ],
-   "alerted": false
   },
   {
    "id": "51f29770ec17",
@@ -7038,40 +7087,6 @@
     "$645 m"
    ],
    "alerted": true
-  },
-  {
-   "id": "b9f21116d7a3",
-   "title": "Overhauled AN-32 aircraft formally handed over to IAF",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHBkTE94STczSGxyVmNNeGhuT3AyMktLcl80WVBKQTlFLWVEY3RKWXhhSi1RcTg3MTh2QTN1TlU4OHgzN1R3NDZZLUN4Rjc3SzB3YkV1U2ppSmN2ci1WRmZtQkI5LWxBVk9OYmpWQmJGWVJGUmhyRFlqRGxpeWE1TlhkMEVhYmV2V1Fxc1JJSVlMeXRyaG5KSXRyNG80Mjhjbk9VZk1xb3ZHV0s4Tjd3R0NtRHJoTURXZFhFdNIBwgFBVV95cUxQanpwTmpMVUZQQWRJcmxEeTJ1Sk1wNmEyYmZlaGxzaGZ0elJBeTBuRlN5bS0wQ2M5SkRmbk1fUDNJaGtoT0k1MkZubWY3ckFCSHVGTXhEeGc4aXBxUTRCclgzSHdEQ0VsWF9wSkx1MzRsdUJpN3RtQ0JLOW11X2pYa1J4bjJ0c1hUZC10VVBTNnFldE9fZ0pEamxfdGF5ZU1KZFBOX2FsVjgxcGx4T0ZZRmZiWkRNYmtUWkZ4R3hHUWFqdw?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-13T15:30:07+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "Overhauled AN-32",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "c041220819af",
-   "title": "CCAvenue parent AvenuesAI lands \u20b990-crore Middle East deal to power AI-led fraud and credit scoring",
-   "url": "https://www.livemint.com/companies/news/ccavenue-parent-avenuesai-lands-90-crore-middle-east-deal-to-power-ai-led-fraud-and-credit-scoring-11797173345853.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-13T15:27:41+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "CCAvenue",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "b4a6b776963e",

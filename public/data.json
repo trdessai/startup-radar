@@ -1,12 +1,122 @@
 {
- "generated_at": "2026-12-20T17:46:22.660518+00:00",
+ "generated_at": "2026-12-20T20:47:03.921806+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 15,
-  "fresh": 13,
-  "alerted": 3
+  "fetched": 11,
+  "fresh": 8,
+  "alerted": 1
  },
  "items": [
+  {
+   "id": "573d588ec332",
+   "title": "India's Deeptech Funding Pool Expands, But Capital Flows To Fewer Startups",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeExtaFlHZTllU1hXa1lzbEZJeEZsdlpjWDBuRVFmLWNmQXA0LXpfWklVaVBMYVl3dXp6bm0tejZ2dTF5eS1XOElvRFEwcFJ2aUxST09QM05Oa0N6aHpQbVlDMENCcGVEV1Y0VUhLVGRtNkpCWGFZdVBRQWFmNThFc2JDTlVtVkNwOGN6WGgzbWhNSFhNTmdkdVVURTFpQzFra2I4NHR6Y0NDWXNXekhNUWpVSUI?oc=5",
+   "source": "BW Disrupt",
+   "published": "2026-12-20T18:41:44+00:00",
+   "score": 48,
+   "category": "funding",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "2c85401270ec",
+   "title": "Rashmi Shah \u2013 CEO, Simplicity Investing India Private Limited | Leadership 2026",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KcnZjWVY3T3RUeGZocjl5NUVPeW5aUHBLWV8tTTVfM0NqLWptNDhoYTFjT180Z0lxc3Y4ZzdhUnJJM1N0Vkk2Z3M1U0REZw?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-20T18:27:40+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "Rashmi Shah",
+   "amount": "",
+   "stage": "",
+   "founders": [
+    {
+     "name": "Simplicity Investing India",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "c4bded0fd56b",
+   "title": "India Opens Semicon 2.0 Design Pillar And Unveils Ten Chips Designed At Home",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWC1nSTIzNC1qRUZGNEY1T3JoT3FQdDV5R3RHamd3OHQxYWhqQ2ZQY2pleklXN1NoZldZcFpDU1FhYm9QUm1idW1BcTV1MU1IYk5XejJpQnBRN1VERW5JV3hfbE1jODNnb3pOTHdtQmVzYWdmMXpuZ3JRdHkxLUNlZUY5cDBYaENGUWRTTGY0dnlNdVNBa3I5Ql9GaWFCVGRhNUh5bXB1ZDhjc2Foc0lnbA?oc=5",
+   "source": "The Daily Scrum News",
+   "published": "2026-12-20T18:04:28+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "India Opens Semicon",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "9082928bc093",
+   "title": "26",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aWTRpMU1VRkFONzBDRlRWcUxmU1JjeHluNkZ3emxaa2hZS2hMeFNDQnRNVXhZcmdGdlhlSk1wbWo2MDRlZHV1ZnBPNHdrZE5SZi1HTnAxLUQ?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-20T17:59:39+00:00",
+   "score": 6,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "ec8ab0fe97c0",
+   "title": "India's Robotics Army Era Starts with TAARA Humanoid Robot, Know It's Advanced Capabilities",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbGNudmg2TDF2bUZMdXE4VHpxVXdSakhPM3JMbG00am1Jam8xOHQ5TFBoWFJDNnNMdWZNeEJTa054M1dWSUZKS1pKbFVOQzdXSXUzaV9IUmx4azF6ZlNEb2VoTzVVU0xZUHZNXzNNNlZQVWtlNDB6dXlxSG13dkVVTW9zejBQYnZ5VVpiQzdjb3EzRkFkNGUtVWVOZG9LMzZuQXg0V0xVTDJZb1hUZ3dNZ2ZLZjhqVTRTRElzNlRlQnFjcTQ5TXg1ODlDcTBHV0pXYVFHdkVR?oc=5",
+   "source": "Indian Masterminds",
+   "published": "2026-12-20T17:53:11+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Robotics Army Era Starts",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "671c145bedd6",
+   "title": "Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report",
+   "url": "https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-20T17:44:54+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "Lockheed Martin Embraer",
+   "amount": "\u20b91 lakh",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b91 lakh"
+   ],
+   "alerted": false
+  },
   {
    "id": "4d736b281492",
    "title": "Union Minister Ashwini Vaishnaw says, 40% chip making global workforce should be from India by 2032",
@@ -39,6 +149,40 @@
    "reasons": [
     "funding in headline",
     "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "893cecc08443",
+   "title": "Flipkart\u2019s food delivery plans hit a pause",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT1B1NzJxUXdDaE5VU1dJU2RFbzVQdU9XQUo2Q2M1R2FBaEpBZUx3ZnZicUg2TmZ5MGU0cVo4cGhOR0h6Y0ZYVHlEbkZmcHZfSHZEQ1dzbEhvQzNKaW1nQlVjMHRfTUtGTW5FLV9wN0Vib3RIakN3WXhIMzU2Zlk3UUlJX2dST2hVTHBOd1k0bUlFckhkZ1VOdG10YmxkZ9IBpAFBVV95cUxPbkxZQmp3M0xqM2s5cEo2cjM5NnBzbmdXcmNPaUZkc01BcXF3RlB0ZkRqNnhpTWs5V0xVclp6MGc5aUdjek00Y3dkWnY0Sl9pdnVXUVkwOWE3aV9LOWRiOERReEVWZ3l5bVFkOGhvRHZZaGx5c202eFk5RXRHSWlHcWVtREJMd2pWLUVTTlpCTWp2bUxwRzNSZ1MxdTVDMFUteHlCSw?oc=5",
+   "source": "The Financial Express",
+   "published": "2026-12-20T17:03:53+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Flipkart\u2019s",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "15a6c6e78f9c",
+   "title": "Swati Sinha \u2013 Startup Ecosystem Profile 2026",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xa19OVjhzTDdpWUNUTUE0S0c1VDJ1RUExLTcxNWh4WUJLQzhBcE5STFVTR2kyeDM3TVVCNC10eUh2d1lMSlFKMUt2bTJJUQ?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-20T16:57:26+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Swati Sinha",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
    ],
    "alerted": false
   },
@@ -6570,23 +6714,6 @@
    "alerted": false
   },
   {
-   "id": "deec3109e6c8",
-   "title": "AI Startups Bet Beyond The Core",
-   "url": "https://inc42.com/features/ai-startups-bet-beyond-the-core/",
-   "source": "Inc42",
-   "published": "2026-12-16T05:30:22+00:00",
-   "score": 46,
-   "category": "expansion",
-   "company": "Bet Beyond The Core",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "expansion"
-   ],
-   "alerted": false
-  },
-  {
    "id": "c2b15b859c99",
    "title": "GenWorks Health raises Rs 65 Cr in funding round led by Somerset Indus Capital Partners, Evolvence Equity Partners",
    "url": "https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity",
@@ -6603,25 +6730,6 @@
     "Rs65 Cr"
    ],
    "alerted": true
-  },
-  {
-   "id": "9649e1acc911",
-   "title": "Peak XV leads $3.71 Mn seed round in AI recruiting startup Kello",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOelpxcEFZRG5Db1k0TFNubG4tX2pSSUM3SHo2NWFmdDZVeDlubHBLVWJ6WUdaR1Vyd241UTA3RDliajd1eHVCMmJQRDk4WkZxRnhMU0lvdlFVbGw2ZHBDVElmMDFfeEVyRVQ4NWFNcWhKVnpEcmI0ZXRNNGJGWXdWWEc1NXZjODZuNGF0ZXJsdk05eWZlOURsU1A1NGRpcmNXTXQ40gGjAUFVX3lxTE56WnFwQVlEbkNvWTRMU25sbi1falJJQzdIejY1YWZ0NlV4OW5scEtVYnpZR1pHVXJ3bjVRMDdEOWJqN3V4dUIyYlBEOThaRnFGeExTSW92UVVsbDZkcENUSWYwMV94RXJFVDg1YU1xaEpWekRyYjRldE00YkZZd1ZYRzU1dmM4Nm40YXRlcmx2TTl5ZmU5RGxTUDU0ZGlyY1dNdDg?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-16T05:20:33+00:00",
-   "score": 40,
-   "category": "other",
-   "company": "Peak XV",
-   "amount": "$3.71 Mn",
-   "stage": "Seed",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "$3.71 Mn",
-    "Seed"
-   ],
-   "alerted": false
   },
   {
    "id": "a82d529c8dc3",
@@ -6693,23 +6801,6 @@
    "alerted": true
   },
   {
-   "id": "8fcf4cc32f87",
-   "title": "Strengthening India\u2019s Space Sovereignty",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HekFocy1TVjNIaHhMUFR6bWc5ZE9rc2huWmxLSFhTVkVWa0x1WnBmRFdkZWlWb1JlV0lDNEdkQ0NHQ0NCblNxN2hPaWt6R09oU0VpazVabVpsdzEyOEJ1ajRYNmsyYTRxOXRtOE1uUTU5Z3VYRjJ4Rg?oc=5",
-   "source": "Press Information Bureau",
-   "published": "2026-12-15T17:50:06+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Strengthening India\u2019s Space Sovereignty",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "e4c3bcdc9bd6",
    "title": "Nykaa parent buys Deepika Padukone\u2019s skincare brand 82\u00b0E for \u20b940.4 crore",
    "url": "https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html",
@@ -6726,40 +6817,6 @@
     "\u20b940.4 crore"
    ],
    "alerted": true
-  },
-  {
-   "id": "3c7594af3309",
-   "title": "Delhi HC sends Red Bull\u2019s FSSAI challenge to Maharashtra",
-   "url": "https://www.livemint.com/companies/delhi-hc-sends-red-bull-s-fssai-challenge-to-maharashtra-11797348995224.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-15T16:47:59+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Delhi HC",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "3da15fb9c964",
-   "title": "Flipkart Weighs Shopsy Shutdown Amid Profitability Push",
-   "url": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/",
-   "source": "Inc42",
-   "published": "2026-12-15T16:45:50+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Flipkart Weighs Shopsy Shutdown Amid",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "b2753b83b404",
@@ -6835,57 +6892,6 @@
     "Seed"
    ],
    "alerted": true
-  },
-  {
-   "id": "b6f50084be8d",
-   "title": "\u2018A new chapter\u2019: PM Modi says India-US trade deal opens doors for farmers, MSMEs and start-ups",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFJkRHBCUmZRQi1ra1dnYXI2aWwtSzZndVQzN2lrNUg1bzFDMl9WemFqY0JHR2lmbzBFSDhSNGxCc0pzQUVHV0FPTVVTaXVERUUzWnJMRVA3alNMMzFzckxPSGVKWUcxNkJsQmkzU245TUdsQzVDLUphSWlDcEVnRnZtU1BVWFU0UDU2UllReE1IMF9TNGdSVExTS0R0d1pMUHZ2THktOUhVWUhYT2Q5QjRYQkw4aVnSAb4BQVVfeXFMTlFJZWVRYmt0XzNZWjBWNGxXaGtEZXpoSHloc3V5bzh1bGNNT3ZSMHRTZ29ZazFJOUVuZXlJSm1kc2QydHhQNzM2Y2toVkRLMGpLbEZaQWF2VHRCT2RaWkE2WFM5RlVHUFJpb21ZdWFpZGZuZVdrcEd4RTN5U1kwQjNFaWdoME9uaDhVNnZUcFB1R2padUh6dG1XcUdJWHBYVXVTbERvWUtsNy1HbzhHMHRxTTUzS2gzcDRPOFRZQQ?oc=5",
-   "source": "The Indian Express",
-   "published": "2026-12-14T23:56:05+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "A",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "26e5c11488af",
-   "title": "Singapore to test shared safety and data rules for robots in Punggol precinct",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3M2MEdHU2F6eUpMTFNwSGc3b19kMFhmS0ZwaGZVcG8tVFFEcDJSZ01fWGRoa19vXzFTMTlST2doQ3ZLQ2dkX3hQRW1NX09yOW95TWdUWmpsMl9tTVRnU1J4OV85OTczVk4teWFYZXVIT0dQaUp2ZUJxVnN6eVJWdkFWQlBueHFick1ZalBWMERaSVlYRkViNkR6TEFCOFpNUWRXQUJ3X1o0QQ?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-14T22:09:15+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Singapore",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "2794d16eaf74",
-   "title": "Thai securities regulator orders Coins TH to suspend digital-asset business, keep withdrawals open",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHVZLTQ1bjFVMThvUkc1Mm1qZUdIV2l6VldaNURzRENYQks1UlNTajA0RlhVeVYxZ3M1aEZTSjNSTlpMdzBYWmFnTzd6WTR0WGhGcHE3LWJaWGlDWUxWbDFOVjRtY0VRcDNjTmZmX1FXei1pODNuWGFxSHBLYzhGYWlKaE1kdTEzdGFCMjZFU1pmbEpITFNKcnJNZXJWUDkzTE5VaUh1cFdNRXcyR0RzNERnck92UWxVRFV0cU1nRGFVVkFi?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-14T22:09:12+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Thai",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "6c03e2d53062",

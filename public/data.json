@@ -1,12 +1,133 @@
 {
- "generated_at": "2026-12-20T01:49:38.018993+00:00",
+ "generated_at": "2026-12-20T07:08:50.245210+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 15,
-  "fresh": 13,
-  "alerted": 4
+  "fetched": 14,
+  "fresh": 10,
+  "alerted": 3
  },
  "items": [
+  {
+   "id": "178b83f18404",
+   "title": "Air India flags theft of aircraft components from Delhi stores; FIR registered against 15 people",
+   "url": "https://www.livemint.com/companies/news/air-india-flags-theft-of-aircraft-components-from-delhi-stores-fir-registered-against-15-people-11797743270408.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-20T05:38:48+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Air India",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "90625504b5c5",
+   "title": "Why Atomberg Needs More Than Fans After Dream Debut",
+   "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
+   "source": "Inc42",
+   "published": "2026-12-20T05:30:35+00:00",
+   "score": 69,
+   "category": "launch",
+   "company": "Why Atomberg Needs More Than",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "d2d0efa9215a",
+   "title": "Delhivery opens new facility in Maharashtra to expand operations in central India",
+   "url": "https://yourstory.com/2026/12/delhivery-opens-new-facility-in-maharashtra-to-expand-operations-in-central-india",
+   "source": "YourStory",
+   "published": "2026-12-20T05:20:00+00:00",
+   "score": 52,
+   "category": "expansion",
+   "company": "Delhivery",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "expansion in headline"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "3b6cafc54a05",
+   "title": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
+   "url": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals",
+   "source": "YourStory",
+   "published": "2026-12-20T05:13:22+00:00",
+   "score": 36,
+   "category": "other",
+   "company": "Cybercriminals",
+   "amount": "Rs92 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs92 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "3f00db14f929",
+   "title": "VyomIC Raises $11.5M for LEO Satellite Navigation Network",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjRheWdvaWJ3NmVuUERVekhVRlM2QnJsc3Y0ZF9WaGxCQkgwV05sNWc2bWl1V2dBYVQzRkFvYkJXaEJGc25kcV96bXdBaGJCVEhRd1FxWGRnOTlNSUNfbXVUazdCWjR2VS16N3gwejJxb1ZVOEpjS0UtdjM0WUR3NlFn?oc=5",
+   "source": "Manufactur3D",
+   "published": "2026-12-20T03:30:59+00:00",
+   "score": 74,
+   "category": "funding",
+   "company": "VyomIC",
+   "amount": "$11.5 M",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$11.5 M"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "7796d6cc92da",
+   "title": "Rockets, Drones, And AI: Inside India\u2019s 2026 Unicorn Class",
+   "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
+   "source": "Inc42",
+   "published": "2026-12-20T03:30:37+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "Rockets Drones And AI: Inside",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "17140bc15f8f",
+   "title": "AI Will Bring Another Golden Age Of Entrepreneurship For India: Kanwal Rekhi",
+   "url": "https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/",
+   "source": "Inc42",
+   "published": "2026-12-20T03:30:22+00:00",
+   "score": 61,
+   "category": "launch",
+   "company": "Will Bring Another Golden Age",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch"
+   ],
+   "alerted": true
+  },
   {
    "id": "a5faf5d327a3",
    "title": "Chinese AI Hacking Tool Artex Linked to 81 US Government Server Breaches",
@@ -6896,126 +7017,6 @@
     "$500 Million"
    ],
    "alerted": true
-  },
-  {
-   "id": "258e8668c1be",
-   "title": "Microsoft says Azure outage contained, customer data not at risk as recovery continues",
-   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-says-azure-outage-contained-customer-data-not-at-risk-as-recovery-continues/articleshow/136715251.cms",
-   "source": "ET Tech",
-   "published": "2026-12-14T04:10:59+00:00",
-   "score": 20,
-   "category": "other",
-   "company": "Microsoft",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "8e8138cfe0c1",
-   "title": "Budget 2027-28 May Scrap LTCG Tax on Equities and Hike Options STT",
-   "url": "https://trak.in/stories/budget-2027-28-may-scrap-ltcg-tax-raise-options-stt/",
-   "source": "Trak.in",
-   "published": "2026-12-14T03:54:48+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Budget",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "af63d1e8243d",
-   "title": "Rajnath Singh, CM Yogi launches India's first military drone tech hub in Kanpur. What will it do?",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUXRpNV80aDhqVTJKYThkLWNjNjZwSnVjcTBfbkFxcTdBNnV4ZXpGcWpralhfaktUQTNheERxdXNxRXV2bnZCZTY4VFRiWkszTTMyV1ZKRjVTbkk5MGZucURtQ19lWlYtZzFmQ1gxVGNfc0NRYTdqWWFOT0hWRnZvRmVMX2pyM0UwRmZaTDg4UE9SQWEyUTdnT2JvZFhKLUFNM3NWLThMWWFCaHNqcHhLN0QyMk9qY3M3NmJnVC03S3QydWpTNHR4a3VZOTQ1OG5pZl9Va0w2alFES0RCcEJtdUo0TVF6eWM?oc=5",
-   "source": "Business Today",
-   "published": "2026-12-14T03:53:12+00:00",
-   "score": 51,
-   "category": "launch",
-   "company": "Rajnath Singh CM Yogi",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "question headline"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "e189f180218a",
-   "title": "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash",
-   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNWUM2Mi1DU2U2TDNfU1JfbElpaFJ4MTFuTXg1NWJJMmVHRGRlZmtIb3dqX1hKd3ROVHBjRW9JSU1aaXdYa0kzd1RiZE4zeHlwWlRtOElxM3V2ZHdYSU8zMUpCaUlvREh3X3NxaXdvaUZIWFpBMVBLckVhbWJ5djZDOU9OMWMxUlVsSVZFbFM2WXNEMGlWc21EaUxIT1drVHhWbGVXdHZxLXNNMFFoR2VnbHNiTlRET09sSHFqSzk4MmQ3R09vMHl0SUY2S01MNlFFNV9vNnMwUDRfbS1WOE9kVGthRjhNeWJVVjN5REprMjJrTmxEVlJibHFhdUpDYXZyTTEzU2dGSjl5cHktUWVVSmhwRURKR3lfLUQtVG5RRDFsbF9WNXkxZHJJZ2lOa2ZYVUpveNIB8gFBVV95cUxONG9RdnB4Z3BnRU5zdF9OWXhrQUVBYnRUYVZiQUJadTFmOUdKcnRUeTdERk1RT0V2QWswZC14TllCZHlnRlRnOXVjbTFFaFQ2b0FaanhMNU40UHhfS1ZFdlowWGdwck81NTc5UDNlS0JJZlYySnZ0SnpERGdwWVB4SzZfV1FBZ3hpZmJ0bVV5bk1McUV0QnNJUnZuVVdDNVB3elZzQ3RTUDFLSnVjUktGbW91UGZpcDh4Q3M4Si1QQTRIZHBMWUpKdERVSU5sbExvVHpJMHdXal9OY2ZybkJpcDUxRmVtQlk1NUZmbjgtdDVydw?oc=5",
-   "source": "ETCFO.com",
-   "published": "2026-12-14T03:52:15+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "SpiceJet",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "67e379cfd239",
-   "title": "Indian Railways Plans 1,000 New Trains Across 7 High-Speed Corridors",
-   "url": "https://trak.in/stories/indian-railways-1000-new-trains-7-four-track-corridors/",
-   "source": "Trak.in",
-   "published": "2026-12-14T03:52:03+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Railways Plans",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "b02c95d598bc",
-   "title": "A Scottish mental health campaigner walked more than 3,200 miles across America in 100 days; his journey",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQdFprR1pLUUE3QlFUSDNIS0J2M2NGWDBuUkk0dWRXSmVsUW9xQ2Q3bkMwX0pZdzhQNVlOdGVGNGpRLWZMOU1NLUczTDBDSmhadkRwblpDVU9pRW9FSFRpRmkxLTVYbWFkbWRIel8wanh6U0JuQndkamRaZFY0QktQa2JYOW43N1ZnVWtKdDQ2elBLWVBPZ2VJU3VrUXFVLU9KOVBzLUs3SGJVdG5JRU8wN1pMZXVGSHFkUEh2QTlxZjRlMXIwYmMwWHZwNE9QTW5XYmY1eDJoOXk5Rk5lNDR5MW1FS1QyTGFISE9KYTcyMmdUdHJraUZsUm5TdERIQnJpcHdfUGRFeU5WR3AzX2R6Qk9GSVNoVkRYLVJucTU2YTRGdzFlSkRsbzg2ckFlTFhLajFF0gG4AkFVX3lxTE45a3FzaDZiZG5LZXdtMjFiOERfYVhoTVhIRVBXSVNRUEpON3hidnNEQXZHTXZqZFhuOGplN2FPRGZKUEJCZG9jY1drUWdKSDJvR3R5UzI5ZVQtQ1dpME1zS3QyQzV0SktXOFBkRWlzWWpoTUpkNVdjRWxKWnpYMmUxUnZ4dTRQMHlaMDZDWW45eUZSai1pUGxENTllbjNjNDhpc3Z5NlhGU0R1MGx1Zi1zYkxTN0lCTlB3SGJhRXVEU1ZZMU5QUm5la0FhR21LcTVZTHZyYk1vX3h0ZG1FV1FZTG1ZVXlqWWZUUVNGa3JGaVU0cG03bDNDcnUyMmxOQ21iN1N3RFNSMGR3ZHVoYXkxRnBteFZ0MG9ZaG1OUHFoa3JNT2xINnYtUGRYUnNINGVwZ0MxYnNOVw?oc=5",
-   "source": "The Times of India",
-   "published": "2026-12-14T03:50:00+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "A Scottish",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "e35f8b331f3b",
-   "title": "US Judge Orders State Department to Process 38,168 Visas by March 2027",
-   "url": "https://trak.in/stories/us-judge-orders-state-department-process-38168-visas-march-2027/",
-   "source": "Trak.in",
-   "published": "2026-12-14T03:48:46+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "US Judge Orders State Department",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "e98704b6e178",

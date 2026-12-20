@@ -1,12 +1,229 @@
 {
- "generated_at": "2026-12-20T07:08:50.245210+00:00",
+ "generated_at": "2026-12-20T13:12:42.884506+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 14,
-  "fresh": 10,
-  "alerted": 3
+  "fetched": 23,
+  "fresh": 16,
+  "alerted": 4
  },
  "items": [
+  {
+   "id": "d4238c351034",
+   "title": "10 Big developments in India's deep-tech and defence sectors",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmkxSTk3QnJsR1lPUjJacUFGVkdvT2t3ZjkzSHM5TXpXazhwWXQ2NURWTk9SOHNGaTRTRU5yZVZTZmExWjQ1RWNNeFZuUzUwdkp4OHJfaGpJSFh1X1QtRm5aZE1Rb1Z5alZqMWhtNFJ6WUREcVRrRTdpdWFhTWFvTkgyYWg1NEotUjZ1TUdpZ1dFTjA?oc=5",
+   "source": "YourStory.com",
+   "published": "2026-12-20T12:56:15+00:00",
+   "score": 11,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "83f2c6508605",
+   "title": "Savitar Raises $45M, Eyes 1,000 India Hires for Utility AI",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQTg4TTJJUXpzNWtMd2t0ZXIwTWx6MVkxVFVCQndUU1dVWEV2V0hRbFBhaDBkbThFZHR4aU12ejJxZU9HS2Z3QUkwel82Y0I1ODVBN1BsUkUzcFd2TmsxRjZ0aHFabVJHTEg5OGVSbVBZT3hLWU4yc21lRkFETGFmeQ?oc=5",
+   "source": "TechnoSports Media Group",
+   "published": "2026-12-20T12:05:16+00:00",
+   "score": 66,
+   "category": "funding",
+   "company": "Savitar",
+   "amount": "$45 M",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$45 M",
+    "people move"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "0f79dfe1c811",
+   "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+   "url": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
+   "source": "YourStory",
+   "published": "2026-12-20T12:00:37+00:00",
+   "score": 66,
+   "category": "funding",
+   "company": "DPIIT",
+   "amount": "Rs20 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding",
+    "Rs20 crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "9d6dc29ce8a6",
+   "title": "Missed the garbage truck? Bengaluru startup offers 30-minute pickups, fuels debate",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORk1SelpyREhIeHJEY1NfMDM5bi1hV3JiUENJUlJQb0VzcGZ3VGptLVN5ODlQRDZHbTZvcWlMLV9XSVNnUnA2ektMT2VCYmlUaFRfYm9QbnF0MTRzcnRvdkpZRmNyWlJ0RC1rLXRndzZfREVBa0ltYW1wblBEb3FrVVM5TG5rYnFtNVI3LUtJVmVRUU5tQUI3S1ZrQk5xcHpmdE1nTGxWcXN4Sm51V004aTVGQm1SdFVsSmlKY1I2bTJycnVSMnRkNGE3SV9USWFXaVNyZHBGd1dfS3A4QU1lR29yZzB4cGFHU1Jud3BOONIB9AFBVV95cUxPTkR4eC1hN0gtR3BKbUstZU92cThNUXp3c3p1NEJIMHJJZnl5aGp5c0cwazNsajNtUlRwWHh5SEwyc3BxOWE5dllScDVxd3l5MGZldGx6V1RKSXZFc2pPRFVuNVl4R3N5R3pGV3hvcUlXLXNUVzM1VlF0WjJlcVFyOXZLaXF5WGhPOWNIbk94dFNvMVZiTmliOGhOWlBranZXWEVuTzg2RGQydFlrNW5kcnpyM08yd28tejNxT3cxZ19yeG9yYW5pbHZBUUE2Z3d4S3lCcF95aDN3dFpVbkpQNktIYWFOY08tUlFJNlZIU1ZrWEJp?oc=5",
+   "source": "India Today",
+   "published": "2026-12-20T11:47:32+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Missed",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "46da0b06acf2",
+   "title": "Vikram Venkatesan \u2013 Founder, Boxs | Startup Profile 2026",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX3Nrd1htQVA0TlF3MXNJWUNxXzVCblhYTXhYV2JzejZ0WTF4dTM1Rlg4UmNDd0xiaURYRU02RGJPUUxNWmE5cHZjQkV2dUphdUtNNWxIX0JWcm51SndCWnhpMm9mTk5QSGxwVzJaR2REdV8zVHZLcW1GYnRJNXlTSTM5ZkszdDRGU1hmb3lQOEt0THBHaFFmZXYtRHN6VXN4cUVBWnFMR2ltOFBTUnBMZDRvNkxDR3pZT1NqeG9yem1BU296UHdEeWxWTTBiY2RnOUJzZy1xWW1yUEcxeS1UbWhnSHc?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-20T11:17:08+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Vikram Venkatesan",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "778efa280dce",
+   "title": "SOLARA Raises \u20b9250 Crore From Faering Capital in First Round",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9na05WMlpUTGQzZ1BCZTREQzZjSFBWc3VSMFBFQ1JVbmJzN2RYMlI1QWI3Unpvd0NZTzdxQUNDNTE1bTJlcXd4YXpVdlZsUUlXTTBvZngxeFlhbHZUWVNST2VoNjVqdHB6SHZDY1hteVJESnBZSmc?oc=5",
+   "source": "TechnoSports Media Group",
+   "published": "2026-12-20T11:01:21+00:00",
+   "score": 78,
+   "category": "funding",
+   "company": "SOLARA",
+   "amount": "\u20b9250 Crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b9250 Crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "62dc0599a052",
+   "title": "CAIT announces 100 nationwide conferences on India-US, EU and Canada trade deals",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04bE16TzJKVGhpSk55SjNnbTB2RlYzRXFQb2d2RjR3UklBVXJTcGNlZU1YZWN0QXdVMG5QdldHU2dKMmFjS25KZ2E0QXBTcjlFbEw3Qnp5ZEhDQUtwQjNVckFjYVVmZTNZX0wtRzhLUFljUQ?oc=5",
+   "source": "Telangana Today",
+   "published": "2026-12-20T10:44:33+00:00",
+   "score": 53,
+   "category": "product",
+   "company": "CAIT",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "product in headline"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "8d5b67e61778",
+   "title": "Andhra Pradesh to build India's largest electronics components plant",
+   "url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant",
+   "source": "YourStory",
+   "published": "2026-12-20T10:09:17+00:00",
+   "score": 40,
+   "category": "other",
+   "company": "Andhra Pradesh",
+   "amount": "Rs1,076 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs1,076 crore"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "2c15a738dd55",
+   "title": "Janhvi Kapoor partners with Purplle to launch beauty brand Jahn",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVFlyYTlMQ2FHN1lkRi1JT1lNNGs4WVRoWjVzUWNjdWVnQUZ0cVdOSHVuQW1WUGxUODhpM0dFd2JqZjhDZGcyNGF1dlhCU1VnMDU3X1Q4UFU0aURaLU1uN0dtbVhOczJrQVVUNHkyU1lITjBBNlpEcFhnMkJKVkxIX0tUVW0yaGJvWUhqbEowV1RwYlNRVURqRmM4c0Iyd9IBqwFBVV95cUxPeG1WN25rNWs4N1ZlRlpNdEtYeDd4aWxuVXk5dlpzUXhVOWtKdHpzT1AwOGg3Um55OWdMWHlpQWV0U3kxSnVtQXVrNVJrbkpLUlNxZk4tMHhpYlBfeF93VFU5cDhVc0NOcENpdlVtUUVXaGZjVndjWlhLeUMzTkUxNi13dW9YaXdQX0F4ek1BMkpISkJwaURUWXpJVllhb0ZkMU1FQUp1ZzhqWTQ?oc=5",
+   "source": "The Pioneer",
+   "published": "2026-12-20T09:52:24+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Janhvi Kapoor",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "a74490b6f5ce",
+   "title": "FTAs could boost India\u2019s exports by $162B, support 90M jobs: CII",
+   "url": "https://yourstory.com/2026/12/ftas-could-boost-indias-exports-by-162b-support-90m-jobs-cii",
+   "source": "YourStory",
+   "published": "2026-12-20T09:35:50+00:00",
+   "score": 40,
+   "category": "other",
+   "company": "FTAs",
+   "amount": "90 M",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "90 M"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "5d709f9d2d34",
+   "title": "Ownership concerns major hurdle for faster EV adoption: Honda Cars India",
+   "url": "https://yourstory.com/2026/12/ownership-concerns-major-hurdle-for-faster-ev-adoption-honda-cars-india",
+   "source": "YourStory",
+   "published": "2026-12-20T09:28:14+00:00",
+   "score": 27,
+   "category": "other",
+   "company": "Ownership",
+   "amount": "",
+   "stage": "",
+   "founders": [
+    {
+     "name": "Toshiyuki Yanagisawa",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "9b81d39a013b",
+   "title": "Can Bikanervala stop rivals from using 'Bikaner' and 'Vala'? What Delhi court's ruling means",
+   "url": "https://www.livemint.com/companies/news/can-bikanervala-stop-rivals-from-using-bikaner-and-vala-what-delhi-courts-ruling-means-11797758052102.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-20T09:26:02+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "Can Bikanervala",
+   "amount": "\u20b93 lakh",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b93 lakh"
+   ],
+   "alerted": false
+  },
   {
    "id": "178b83f18404",
    "title": "Air India flags theft of aircraft components from Delhi stores; FIR registered against 15 people",
@@ -6651,94 +6868,6 @@
    "alerted": false
   },
   {
-   "id": "0368d55c8384",
-   "title": "'I have to give back to India': Swedish duo run 2,431 km to repay an Indian Sherpa's act of...",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPaElnM3dENUNsVXhVWWFscjRwZmNINFlyQ2ROLUFEeE1xbE5tNGttR1QzazJiTXZabGtRWTdaRDVfc3VOZ2VwNVlVeTAtcjllblg2dnFyYnlzb1UtNEpFVnJDeVpSbzVtUXNMTUQyMnZfdFFWdVh6WTliVzQwbkNqWW9XS0I4a2s4TFF4bnlEdnoxV09MRmhZYXdZN2hNeElTTHdxU1BUSzFxZThINHFsZGhyODhfOTFQSVpndjAtcDJPSUYzWkNOTVFOVXh0UkszMFI2WTZubXJCRnNEV2ptbXAzZUJKN241RXF6dXJVc2xfaVBNM1dQT3FNeWltYUQySTVQS2dCTGV4aW0tOVJZdDE1THhRMWlFVlU1Ty1kZG5iaGljRXRuRzRR0gGvAkFVX3lxTE45Unl4S0o0Vm9ZalFzYS1PeDZYeEFVRi1ubWZXQmU1ZE9PUmVzMWkwLUtSNkNuSlcxaEo4Qm5oa2lkeTlwOElGbERKbENfeHpZclBzNFlYQ2o3SVpTYnpsSWhla0pSbTNUNG5JLTJ0VE5WTy14STFubzd4MEIzaVdabzVVQnljV203Qkh1R29lVTFjSzFkbXloQ0F5RzBJdko3YURybXJqbzJ2YzFOTUdTWUVoMlFyclpWNTFVQWJDRjdFdXdUZkdfd2RwaGNBYmFqdnRCT2N0b2lFQVFHdl9Kb2o3SEh2T0hSM3NYNG9iQm1ZS21Fa01icG0tVENRelg3RGkweDJpQWJ3dEVEemRTNmY0TExpbEMzNUQ2ZEJ0SmE3OUoyMmpoM2FRNGV3TQ?oc=5",
-   "source": "Moneycontrol.com",
-   "published": "2026-12-14T05:38:09+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "I",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "f5d9bebfd3c5",
-   "title": "CORD Arbitration Rules for the Lending Sector, 2026 | SCC Times",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWFZT0tWbV8yYzNZemM5dzI2Znc0YlpjQ3BUMjMwUzRBZkUwRTVScHR1T0dUY1kybFV1TjNOWlNYZmd1ZHJoaER4Q1FCX3RIcWxDX05YUTZIWTRzYnh4ZFJXcDZfaUQ0VlNodWNjaTY3ZTY1LUFPaEJuTllkWTNJR2N6WnhvaHVKTHhocnhGUHlKaUhpa1VEaFVMcmg2aEo2ZjZYc0xPY3gyR1lDcUJJ?oc=5",
-   "source": "SCC Online",
-   "published": "2026-12-14T05:30:33+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "CORD Arbitration Rules",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "da075f6dcadf",
-   "title": "PM Modi Canada Visit 2026 Opens \u20b94.65 Lakh Crore Trade Opportunity",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPalFYckZTSXdSTFRBVjM3b3R5LVZkUGJlckRZVVpGZWdmQ1AzaThxSFZmQXhiSXNPYV8yS2hLNjRvUEFzV2NtNFBMeFhwTm9IQmo5SnBiUVJXUWdhWE5jdGJtT1dqMDIwbGNpeU1nM2g1ZENYYmdfR0ZjQ3dNTDI5dzlYMEFxeWFwSVJBaDVRRVdoLUhaYVZuTnhzM0o0SUpoOWRMVUdhVU1ZQ1JncHfSAa4BQVVfeXFMT2pRWHJGU0l3UkxUQVYzN290eS1WZFBiZXJEWVVaRmVnZkNQM2k4cUhWZkF4YklzT2FfMktoSzY0b1BBc1djbTRQTHhYcE5vSEJqOUpwYlFSV1FnYVhOY3RibU9XajAyMGxjaXlNZzNoNWRDWGJnX0dGY0N3TUwyOXc5WDBBcXlhcElSQWg1UUVXaC1IWmFWbk54czNKNElKaDlkTFVHYVVNWUNSZ3B3?oc=5",
-   "source": "SMEStreet",
-   "published": "2026-12-14T05:23:46+00:00",
-   "score": 29,
-   "category": "other",
-   "company": "PM Modi Canada Visit",
-   "amount": "\u20b94.65 Lakh",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "\u20b94.65 Lakh"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "2bbf39c0fbee",
-   "title": "94% of digital payment users surveyed want to block transactions within minutes of suspected fraud",
-   "url": "https://yourstory.com/2026/12/94-of-digital-payment-users-surveyed-block-transactions-minutes-suspected-fraud",
-   "source": "YourStory",
-   "published": "2026-12-14T05:18:52+00:00",
-   "score": 10,
-   "category": "other",
-   "company": "",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "no company named"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "75754511fb0e",
-   "title": "Meta Apps Face Disruptions, WhatsApp Draws Over 11K Outage Reports",
-   "url": "https://inc42.com/buzz/meta-apps-face-disruptions-whatsapp-draws-over-11k-outage-reports/",
-   "source": "Inc42",
-   "published": "2026-12-14T05:13:44+00:00",
-   "score": 30,
-   "category": "other",
-   "company": "Meta Apps Face Disruptions WhatsApp",
-   "amount": "11 K",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "11 K"
-   ],
-   "alerted": false
-  },
-  {
    "id": "555a5b683022",
    "title": "Galgotias University Launches Frugal AI Centre With Cambridge",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYUp0WGRwRFpuTUxrd2ZfSHVTRXFsaGlpQ0VKc1hiSEQwTjYzMzJzZm9tQ2dMV01ieFdaRWZHWFhrZ0V4Q2VFZ1JKeGhiNzYxWWQwUnF6Q1pOOG9BWmNWX2RhWUN1Z0E0ejhXLS1hbGpwR3QwSllGYlh6VXZmTG12bGVwM1Z2cXJFemNheDFsdlg5bUo1d0syQTNhdGxfNHoySVNubTVPTDN5N1MteldVZnFKc2JGQklCeFVxcVYzbWJrS1c1X3l3LQ?oc=5",
@@ -6773,76 +6902,6 @@
     "Series B"
    ],
    "alerted": true
-  },
-  {
-   "id": "d5d7855a8f8f",
-   "title": "Decoding: EloElo founder retains 16.07% stake as valuation jumps 4.4X to $490 Mn in Series C",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZDlTUjVUOWNVRFVjQjZjbTRfR2pxV3RVU0RIWWtzbFI0Sy1JX25uemN2empXd3QtSUNXVlNBTWlSZE1RZ3NsRml1WkdXVHNTLXdTMEs3eUp6ZTFJLWtjc1ZpbFp1U3V2MGRSRHRrRzN2R3AtQmtSMnNtTVFYellIYkZ5MGdrWTBmVEZMRkZLN2I5VnhoYTNoSkVra1dTc2huNEt6cnU0aU13dHAxdVVxZ1hJWC1nSW1QVTNzMVQyMUVMMEtL0gHEAUFVX3lxTE9kOVNSNVQ5Y1VEVWNCNmNtNF9HanFXdFVTREhZa3NsUjRLLUlfbm56Y3Z6ald3dC1JQ1dWU0FNaVJkTVFnc2xGaXVaR1dUc1Mtd1MwSzd5SnplMUkta2NzVmlsWnVTdXYwZFJEdGtHM3ZHcC1Ca1Iyc21NUVh6WUhiRnkwZ2tZMGZURkxGRks3YjlWeGhhM2hKRWtrV1NzaG40S3pydTRpTXd0cDF1VXFnWElYLWdJbVBVM3MxVDIxRUwwS0s?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-14T05:10:37+00:00",
-   "score": 40,
-   "category": "other",
-   "company": "Decoding: EloElo",
-   "amount": "$490 Mn",
-   "stage": "Series C",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "$490 Mn",
-    "Series C"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "5a8222f4cef9",
-   "title": "How Nvidia\u2019s Secret China Deal Helped Chinese AI Labs Catch Up",
-   "url": "https://trak.in/stories/nvidia-2019-beijing-mellanox-deal-chinese-ai-labs/",
-   "source": "Trak.in",
-   "published": "2026-12-14T05:07:44+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "How Nvidia\u2019s Secret China Deal",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "df929812701f",
-   "title": "Kotak Mahindra Bank Outage Hits UPI Payments, Digital Banking",
-   "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/",
-   "source": "Inc42",
-   "published": "2026-12-14T04:54:33+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Kotak Mahindra Bank Outage Hits",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "2363d4f31a07",
-   "title": "From First Cheque To Lasting Company: Closing India's Scale-up Gap",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHBDaURYOVVCWE91Nm5Ya2I1dUlZNURaWUduNTRXR0J2SWp4SnBKUGJXOWVaNVc1dmUzLW9GVnltQmVkS0VIdmhUaGNjVHhvcG9USzI5Y202bF92S3o2eTBOcnEyNWlLVEZRQ1FwNGlCd2owWVpsVUhQczRrY1ZIdEFjUkViS3BYN2lNSEVWU1YzbnZlUDZVOUlXZENraUlITXUtUGFzTzN3UQ?oc=5",
-   "source": "BWDisrupt",
-   "published": "2026-12-14T04:46:31+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "From First Cheque To Lasting",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "9abcf7900804",
@@ -6881,23 +6940,6 @@
    "alerted": true
   },
   {
-   "id": "2a6980271054",
-   "title": "Ayancheri-Bengaluru bus service begins on KSRTC route",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14QTJnSHp4SHkwMHZjX1JYX3cwM3N2SGxSNEMxdU9YZkZZdWFQUEtxeXMxUGJhSTZIbjV4ZnBPWm9tQ3Jlam1odW1odFRVVWNvTHBSOVZuekZvclVpV19iMFZmYWxkcjZ0cTJ4b3ljZ2lpU1VfOE5SYkhn?oc=5",
-   "source": "Urban Acres",
-   "published": "2026-12-14T04:42:13+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Ayancheri-Bengaluru",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "0b0a1198b1d5",
    "title": "Nabhdrishti Aerospace Raises Rs 77 Crore To Build Jet Engines",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZll6bmlFbzFOS3RnZDhoeG1jN1EtbmZERDB1MW5jR3Z6eERFaXE3ZHNibkJONXhFWkVncTBqR2xDUjFPa3ptYy1LSFRxNll6T3FwbS1jNWxYZXRmNzREZFdJSElFZFM2VWxkRG5VUG5WVDc1bEhvQ1NRbFVwM1RzcFp2WHVCY3RzOUNWdTFPaU5hQ0FSY2tZ?oc=5",
@@ -6916,23 +6958,6 @@
    "alerted": true
   },
   {
-   "id": "e86a8fd108cc",
-   "title": "Inside Uber\u2019s plan to turn every ride into prime time for brands",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ2FVQzhKZFc0c3VxLVRHU3JtRmkzcnUyT1hCMkNkS0hVSkNESERJZk56MWhMODlrdkNHdkMyTjRFejBubWx6eEd0TmRYa014bURNdmlCS0lFTzlKY2I3V0xNa2ZWekVZNkxENHEtT1ZWRTN2NmIwQk9xSjFQZk00endtOWt1dw?oc=5",
-   "source": "MediaBrief",
-   "published": "2026-12-14T04:35:39+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Inside Uber\u2019s",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "6184c3279df3",
    "title": "Swish to launch logistics service Go to offer last-mile delivery to restaurants",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbzNnWV9ndS1TYnBfSW9sZEotLWVHWWxHWmlFMlRQYjJyQzNsLTRBSkFWelVTcksyS1BzNk9zenNPR1YwX0l2WmFuN3k1aWFCSkJwUU42X21lQzl1QkNfZlBEdU5VUUpoeEJEVUxmMnZrMFo3SmQ5SmM4bkJxU0kxMnlZUGFTMWI4WUZ1cXVfc1F2Vk96dF83LUFhaExfcmJWRUtrRzlNc3R1SzRoUG1rdG5HdHNOZFJVOW1EWWJlSWloc2MyVzE1bDlTY20wYVZjN3BPRVJ6bW0xNlF00gHiAUFVX3lxTFBrVDQwX05abkdmRmowUjBSMDBBYjJXeGIyUVhNbmFramotT0RKZkV6aF9wS3BrcmpzRWxJNEJBb0dGeWZ1Y19BTFlLWklnTHpoSEV3UmdCQ2F1YklHQWNWZk1lV00zUlVCQjQxdm1hXzlic1lFeEYtVjhPME4zcTdfVmppcktoVXZJT0pTMXl6Tk8wWkV4anRWQjBqSWVfaU90aDhpZnJ4NmYzVm5jVkR2eFMzUXRwd1RaWGVZNkVOWElkaENhQ1p0aF9LT0RoREJ4YnZoNTFnSDZmNDlZeVJ0alE?oc=5",
@@ -6948,23 +6973,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "ebc41a372d2f",
-   "title": "Meta Blocks AI Agents on WhatsApp, Faces Regulatory Scrutiny",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfeV9mWWhZM1gxbTlpdm9acHBZY0tDM0JUVkE2cURkeEdwd0VadDF1clVFMnVMakwxN0Y4a3FMQ2FxN2R0bVNkSWlwRmNINV83cUtHRUMxOU1JWHc5LTVjVWIxYWZNQQ?oc=5",
-   "source": "The 420.in",
-   "published": "2026-12-14T04:15:50+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Meta Blocks AI Agents",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "1c97f8f9c75f",

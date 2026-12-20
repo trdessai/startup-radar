@@ -1,12 +1,174 @@
 {
- "generated_at": "2026-12-20T13:12:42.884506+00:00",
+ "generated_at": "2026-12-20T17:46:22.660518+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 23,
-  "fresh": 16,
-  "alerted": 4
+  "fetched": 15,
+  "fresh": 13,
+  "alerted": 3
  },
  "items": [
+  {
+   "id": "4d736b281492",
+   "title": "Union Minister Ashwini Vaishnaw says, 40% chip making global workforce should be from India by 2032",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZlZEN2RneE5IQXRYMldsdEV4OTBkMk45cHBla09QSWIyT2lWekRUendaaUtjejdlQk96THB0SjdyTGMxYkZva1l5ZWxZdXJ1UEc3Uk1XQ2MwNDVQUTVObGl5V1k5V0lsOGY4czE1ckNNN2podlFHa0tJQTNYTWNpaUR2c2J3eHVfcC03eDdRRzdtMFB6cFpaeTlxVVdpdFlMbGNucy1lU3RYMUFGUnZyZUNXdw?oc=5",
+   "source": "News On AIR",
+   "published": "2026-12-20T17:36:17+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "Union Minister Ashwini Vaishnaw",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "759e5b3f1b69",
+   "title": "Startup Funding: The Great Money Squeeze of 2027",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGlZamk3T2ljeWh3bWltNzJEY3pBT2NRSXU5VVI4ekFXX3MyWWFwcjRDdkhtNnNEc2l2OWZLVDd4YnVhbnN6cVRQMlFHU2hZV1l3MkdlbHdPQUF6R2JwQ0pTUWFwOXRLaTJnRnNYbC1pUlVWNDBMRTd1X1UwMjZseEZZNDVyUFNtbE51bUNPOURpS0pLakVJaERYdjJPUUdpNTdLVQ?oc=5",
+   "source": "GreatAndhra",
+   "published": "2026-12-20T17:06:36+00:00",
+   "score": 53,
+   "category": "funding",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "52cb25a12e4d",
+   "title": "India, US Launch Energy Security Partnership to Expand Trade and Investment",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTnhsU29weDFvdTFsNlMwVng0cHRveXlGMUtmRG01MUVGaVVjd0l4STg5Uy02SUVpMWhkdFBXN3J4T1Z4eVNmbjUwSDItQnVCYWFCaG0tNU1SY0NIa2pEUGRUdXhPSGo3ckRLc1FUdlJFWG1iWUFXaHI1aWRzV0lKaFpWelBLeWU0akFZVVNmckFtR25JaDlIdk1aU3FkeS1YUXFuYV9B?oc=5",
+   "source": "INDIA New England News",
+   "published": "2026-12-20T16:25:10+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "India US",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "a76f623d53ab",
+   "title": "JK Tyre's big \u20b96,000 crore bet: Production capacity to rise 25% as EV and export plans take shape",
+   "url": "https://www.livemint.com/companies/news/jk-tyres-big-rs-6-000-crore-bet-production-capacity-to-rise-25-per-cent-as-ev-and-export-plans-take-shape-11797780456562.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-20T15:46:42+00:00",
+   "score": 58,
+   "category": "expansion",
+   "company": "JK Tyre's",
+   "amount": "\u20b96,000 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "expansion",
+    "\u20b96,000 crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "6be1ad19db31",
+   "title": "Vedanta's Anil Agarwal plans \u20b91 lakh crore investment in Bihar, pitches for state's own IPL team",
+   "url": "https://www.livemint.com/companies/news/vedanta-plans-rs-1-lakh-crore-investment-in-bihar-eyes-manufacturing-facility-and-critical-mineral-reserves-11797778553636.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-20T15:31:44+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "Vedanta's Anil Agarwal",
+   "amount": "\u20b91 lakh",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b91 lakh"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "704cf87c9520",
+   "title": "Amravati Eyes Global Quantum Tech Map, Chandrababu Naidu To Flag Off Exports To US, Europe",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd28xWGw1TVNPN0YzclFFOUVHWFo0LTdpNlVGaGlaVi1pcVFJYjVYSlBxcEp6T2daUklhclluNlY2bnlIaHZQbjI2SUR2Q0x3dlo2ZkQwUWhOb1k2Vmd3bWZxa2RDbk1uVElRZlRSTlphaUdualZ5MW5OVTZVZkFvR0ljak9IMDM0MlhCZVdyMU41NmxwVjVsLU55d2IzbEktM3U0Wmt4N0pOOWVXbGplVEdVTGZaNzlmbFAxMElIR2h3WnB6LWo0cNIB0AFBVV95cUxPY0RkOERhVkRaUmlxY3czczZKZGtWS3FjSkQ5V1ZhV1NZblM0Z21UTjhKN21Rb3dBZWNaQnc1Y1hqcmZwRnJUTk5KWTM3UDlCUjFTNjU1TG1hUmJCQWladmEwNEtkcWQzQk9GdnJ5NFpXSHV1WnlsYTE1bmp4VEh6cExfUGRaYm14elVTTXNiOWFvQVBreVYyeVhrdWlTZ0xCbmY2U3c2Vm5CNUlGS1h4YXRFanhzeVNDYWxrM29veHU2M1hLZ2ZzNXJPLXAxbWRZ?oc=5",
+   "source": "NDTV",
+   "published": "2026-12-20T15:24:18+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Amravati Eyes Global Quantum Tech",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "a3e8d02cbedc",
+   "title": "Government raises \u20b960,262 cr through disinvestment in 2026, highest in 8 years; IDBI Bank sale emerges as biggest deal",
+   "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-20T14:39:25+00:00",
+   "score": 78,
+   "category": "funding",
+   "company": "Government",
+   "amount": "\u20b980,000 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b980,000 crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "4b1e8e5ae6b0",
+   "title": "Revathy Unnikrishnan \u2013 CEO, Jugalbandhi | Leadership 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rYjhXVDNfbVVqdmY1TS1NQXFaam1uWV9PcTJfZHJ2bmhzQlRCOUhUMTR3R0d2ME15cGYyQV9kZVlOVjBXaHJKVVBnYlRnQzdFb0ZIaU4weENxQQ?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-20T13:55:22+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Revathy Unnikrishnan",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "1fc07563b7da",
+   "title": "SWATI GAONKAR \u2013 Founder, STEP OneStepAhead | Entrepreneur 2026",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLMklkM0tYWUNYTlB3MTlwVmxQODFvTjJ4bFI4QXJqdWttWmlNeW9xNGY4aEFVUGdnM3IzY3lya3dqNHdtT25lUDd0VTVRc21k?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-20T13:55:02+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "SWATI GAONKAR",
+   "amount": "",
+   "stage": "",
+   "founders": [
+    {
+     "name": "STEP OneStepAhead",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "d4238c351034",
    "title": "10 Big developments in India's deep-tech and defence sectors",
@@ -6726,40 +6888,6 @@
    "alerted": false
   },
   {
-   "id": "ac6f16398789",
-   "title": "Indonesia\u2019s House of Representatives outlines interoperable public-data system in statistics bill",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjVQVUhiWG5VanR6Wnl2M0xKMkdsZlBIZ3ZkRkw4VlhHaHRYTDYyVFNQc3BMRUowZ2EtQ2c0akx3bXg2QkVvRml4NlYtUl95b3Z1Sl9oYUdidFAyN1RRYnRPeWQyWU91bGptUXc3cXEybGYtckdSdUFtUzNCdHlkanc1V2N5RVNqN094b1JJLTU3TWVfWUU0ZUh1a2YzM1VMWjhVQm1ZcTdKeXgyUHgzWldnRUI1U21oR1NVNEE5ZF9rcW8?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-14T22:09:10+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Indonesia\u2019s House",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "20e23822fcdc",
-   "title": "Microsoft Suffers Second Outage In Less Than 24 Hours",
-   "url": "https://inc42.com/buzz/microsoft-suffers-second-outage-in-less-than-24-hours/",
-   "source": "Inc42",
-   "published": "2026-12-14T22:05:37+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Microsoft Suffers Second Outage In",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "6c03e2d53062",
    "title": "True Credits raises $27.1M in debut listed bond issue on BSE",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNekNXX1hDZlN2b1htY3JNRWhNM1hUemFYR0dNTGpoRjR4blRwdmVmRzJleWp3SzRLTG5ONEtyN3pIWEV5OEc4VzNONnVOeUg2MEcxMHlkV2dCVS1oQzZZa25Gank4VzBvY2x3VFJTUGdwRDZVUlBSZGxSUFBkYl9ZaVI0YUtsUTU5VHNaTzhqR0FfYk54YVN4Yg?oc=5",
@@ -6797,41 +6925,6 @@
    "alerted": true
   },
   {
-   "id": "eeb9758af8b0",
-   "title": "Magic Moments crosses 8.6 million cases in nine months, volumes grow 47 pc",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMlZzZS1oZTcwVkJzWjc5UXcyZzBTOXdRd1M3Wm9wQXJKYW5uS19EbjN3VVd0OFM3bGFoWWdtVEJKUm5faFBBelZJTDZlNTdmX0FCRXJYTkxDZ3ZucERLRUptTkFxaVJlbXlYSmRVTjlTaVFsNlRZMXZOZzQ0Q1RmOTAzS2FpZlFveE96M2tJRzVoQnNaVWN1dDc3VGJUOEZfeDR2clBYZmw4bE12MER4c0FWdExJamIzWHUxang0TmpRdlJDOFlNRzRucFdCRnl2WmN5bnVmVjFHenNHSTBUYXA2UGRybXN6SjcyQXdQSUjSAfYBQVVfeXFMT0JISUZGeXE0bDdvOXpiWHg2cjIzUGw5Y1N3TGVuVzBwUmItVjRLVDlJVzNDRUduVDF3Yk1oMGhYU0V2eUN1U0ZpWnBfdEVWRHV0RkNMMXJmSHlNNFY2UjBuTExJci1kSGFlV2FSa0RGTjdJc0VOOUZPeUNYLURBd2FhZXl2OFVja01RS2VreFpWcEthbW1hY29wY0RzSTdCMHpiNHhNNjAwSU82SU1vcTBYUVhzSlZONHR2cmM1VmtxZkVpdnBQeF9jZEhLYTR3aThRUUJhbmhkX01LMDJYQzZwejRxSVZKYk5pc0ZnclNaa3BXLVl3?oc=5",
-   "source": "ET Retail",
-   "published": "2026-12-14T05:56:46+00:00",
-   "score": 37,
-   "category": "other",
-   "company": "Magic Moments",
-   "amount": "8.6 million",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "8.6 million"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "100b1eb6da52",
-   "title": "MeitY Eases CCTV Rules To Address Component Shortages",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdXpOWDhUU1g5M1lYXy1XLXpTQkFQbndTc1NFNWt2ZHdVajA4cmZNejVaLUxPQmVhSmxZSHFDWTVkM05wVzczQXRtSWUwQjZIQW1PQzY3YVRhLVJyZWhabU5DTUV2eDRDVzE1N2pjVWlYWm1JTGFlMVNyNUttd3lVMFZXNA?oc=5",
-   "source": "Inc42",
-   "published": "2026-12-14T05:51:06+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "MeitY Eases CCTV Rules To",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "58f2d88a332f",
    "title": "EarthEn Raises $4.2 Million in Seed Funding for Thermal Energy Storage",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdnZpeWZlTVBWNmxWTFNOSFZfNjZRaWE4S0t4LTRTR2twZVZJbHB6bktpNlN1cEdvNWoxOHMwZUVIOTBpWHoweThhbG1xVEQ2S2pBcU5iQVFxaG03dUIxQVV0RnhscHVjWkFxZGlWazlDOEQ1WVQ4R2lOdm5vblFnUGJvNUZLWVI4UFhISGItVVFoM3RFVEdwMjlfd2ZEdw?oc=5",
@@ -6849,23 +6942,6 @@
     "Seed"
    ],
    "alerted": true
-  },
-  {
-   "id": "98bfe2f08a55",
-   "title": "IndiGo Restores Systems After Microsoft Azure Outage, Around 12% Of Flights Cancelled",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZFZPbFkzRU15RjA2Wkg3eUdRVHFIbEFqYXpLSTk4VUFrUmhLd1JsNXA2TmtFd1JxcXJiQzhla2tETWd6eWRHRlMxM2NCS1dVSEFScUptcmFNdjNCSEhpVTlpS1B6RDdKNUxNSlFIYVJ2ZkhpN3U4NFBLYWRmMU9NOWJiWE4zQ3J0RE5XWU5remR0ZkNlU0hFUE8tVjdlbmZJN3lmM2Y1WjNoWW8?oc=5",
-   "source": "Inc42",
-   "published": "2026-12-14T05:41:58+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "IndiGo Restores Systems After Microsoft",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "555a5b683022",
@@ -7059,75 +7135,6 @@
     "funding in headline",
     "$3.7 billion",
     "people move"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "51f29770ec17",
-   "title": "Three leading IITs launch Rs 1,450-cr funds to support deep-tech startups",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMlc5eTMwZVVTRXNMMHVyUjBQS2JkR2E1a2FqenRoc1FVbGNnMmhtX2wxZ2p4aHBnWG9BVlZ6M3FfUXRkdF9LeUxRTVJ4U3RMTzdlT2R1em8tVURIbnJ6ZXNfQ1NKazVkZlJTUl9lTi1WNERGejVWRkJjaHZjZU4yT3NpaS1OTnBsaDZ5ei1HNTN1NmRuWlR0dnlQdTdzbHFO?oc=5",
-   "source": "FlipItMoney",
-   "published": "2026-12-13T15:48:43+00:00",
-   "score": 68,
-   "category": "launch",
-   "company": "Three",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "311b65bc406d",
-   "title": "Tycoon Irfan Razack's Prestige launches $645m Mumbai project",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmg1Q2JYVWcxcTBjZnl1V3pRNlhlbXpZUV9XTTVpcmh4UFlhMFRHd3NCWnJ2c2c0cm4zRmtFUDh2X2tBbzRIdTcyOURqUHh2VzFHWFF6b1ltYVJRR1dSUjI2NXQzc0pOSjBYX1NydFFfUDNoMkVlQS0zaUFaVGU4NTdpUDExWVM1cEt0ODhiVWNXamFTdHExeFVKYTQ4MGJlcFVOY2tvZXEtU1hMdGJKOWs1UUtsSjhwcnRmMjZkWFRPdHlNRkZPMG1hbVRuUQ?oc=5",
-   "source": "Billionaires.Africa",
-   "published": "2026-12-13T15:35:37+00:00",
-   "score": 86,
-   "category": "launch",
-   "company": "Tycoon Irfan Razack's Prestige",
-   "amount": "$645 m",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "$645 m"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "b4a6b776963e",
-   "title": "Hyderabad-based Skyroot Aerospace gets target of one rocket launch a week from PM Modi",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTdtZTBjYkVUNmhKWkpXR0hTYllJYWpQdm03LU1ad3FnY0ZuaENxYUJULTFvWWFrdFI1MEczUzdXUk45NC11Si15QVFKVGRSTFpFbnczYkhYeG9pYlh5XzZERzNmNFc4VmJUNW5ESzI3aExPNDFyNDVvajRUWWZtTlFHdmhoOEFQS1p2RkYwaUxYX0s2MTF0a2RrU3NWYUZSVDdvMFl6YlBkV2F0cW1WTnZKWQ?oc=5",
-   "source": "Telangana Today",
-   "published": "2026-12-13T14:22:28+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Skyroot Aerospace",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "15f642330bfe",
-   "title": "Rajnath Singh Launches Rs 500-Crore Military Drone Technology Hub at IIT Kanpur",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0VTalFpeV9wajlBTHNZUjJxSGd6TDlYdHNkcGt4Z182ZFdVYTMtcXpmLU9MNjRZdUEyWDE2WXdWRWlTWWxhMXZmUWRJcUt6UHFIb3RwLUtnU3U4aE5uZ3JKRTIyb25ETGJETjZ3d3Z1TW5RS3k1djZRdkd6NW11THFBVWVNaFVONnNENnFDUU1wbkYtbVN6d29OZnNoa2FwY1dQOUhDUQ?oc=5",
-   "source": "Bharat Shakti",
-   "published": "2026-12-13T13:45:38+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Rajnath Singh",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
    ],
    "alerted": true
   }

@@ -1,12 +1,261 @@
 {
- "generated_at": "2026-12-21T09:50:36.163048+00:00",
+ "generated_at": "2026-12-21T19:35:07.865098+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 94,
-  "fresh": 51,
-  "alerted": 14
+  "fetched": 22,
+  "fresh": 19,
+  "alerted": 3
  },
  "items": [
+  {
+   "id": "c72e6985df0a",
+   "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+   "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
+   "source": "ET Tech",
+   "published": "2026-12-21T19:28:19+00:00",
+   "score": 25,
+   "category": "other",
+   "company": "Italy",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "2d6cf948cb75",
+   "title": "106.8 million biryanis, 74.5 lakh gulab jamuns, 350 samosas in one go: Swiggy reveals what India ordered in 2026",
+   "url": "https://www.livemint.com/companies/news/1068-million-biryanis-74-5-lakh-gulab-jamuns-350-samosas-in-one-go-swiggy-reveals-what-india-ordered-in-2026-11797878030492.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-21T18:41:47+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "",
+   "amount": "106.8 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "106.8 million",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "78869407a527",
+   "title": "Nazara founder Nitish Mittersain offloads 2.42% stake worth Rs 350 Cr after exiting board",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZWxkdE9ZUjdHM2JnS0RzTVNOT3hZc3lLeVJGQnVSTzR5dXMtWGozTUlFM1JkQlFTN2JLWGR2bllhajc0NzJOMTUyMHBiV2tGUXEteUxVMHRwV182OVJRdHlyOHVzR01DVVJRZkxDRUpGR0hDMVl6UHExUllabGthU2dZVThYSGNSbkRfOV8zQlJPZHFycWwwdzBBeVc5MW5KQUdqTVhhVmpub1V1Ukd2LVVTR1IxZ3BrZlB0VjRYc9IBvwFBVV95cUxNZWxkdE9ZUjdHM2JnS0RzTVNOT3hZc3lLeVJGQnVSTzR5dXMtWGozTUlFM1JkQlFTN2JLWGR2bllhajc0NzJOMTUyMHBiV2tGUXEteUxVMHRwV182OVJRdHlyOHVzR01DVVJRZkxDRUpGR0hDMVl6UHExUllabGthU2dZVThYSGNSbkRfOV8zQlJPZHFycWwwdzBBeVc5MW5KQUdqTVhhVmpub1V1Ukd2LVVTR1IxZ3BrZlB0VjRYcw?oc=5",
+   "source": "Entrackr",
+   "published": "2026-12-21T18:34:09+00:00",
+   "score": 41,
+   "category": "other",
+   "company": "Nazara",
+   "amount": "Rs350 Cr",
+   "stage": "",
+   "founders": [
+    {
+     "name": "Nitish Mittersain",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event",
+    "Rs350 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "04611a7f4a58",
+   "title": "BW Disrupt WEISA Winners 2026: Meet Women Entrepreneurs & Intrapreneurs Shaping India\u2019s Growth Story",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmtHbWxDajJPX2h6VExrXzR5RUxRMVZxSzRocE4xSklaVXQtSUJrU2RHU0d6bGtjQjhGWUd2QUJxRVplUU9qTTAyT0pITlR5U3JtcXp2Vk1BQTBsYjlQOEEwcXhLa2xLQXc3akR0bFNiUmNzNkFRcnc1Vmd5TWNpLXk2Tlh2TDlDdEM2YUw3NndSYnhFMWg2SWlKTFdESEtwNVM1OVhJczRYOGxYSkgtZWtjRDVUM3BWNDEwZW5UeFdnZ0dvRjg2eV9PYTI3VzB6ZnBNSQ?oc=5",
+   "source": "BW Disrupt",
+   "published": "2026-12-21T18:28:11+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "BW Disrupt WEISA Winners",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "53f6cc0daed8",
+   "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/articleshow/136931666.cms",
+   "source": "ET Tech",
+   "published": "2026-12-21T18:23:06+00:00",
+   "score": 20,
+   "category": "other",
+   "company": "Anthropic",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "d465f3aaee0a",
+   "title": "\u2018Yoga at Doorstep\u2019 pilot launched in Vijayawada",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZzhhZEcwQzBoejU1d0lUR25rYzBWUnR2Nl9LUW9XWUZfWXYwOWJfdXFTY21MRFVTOGRhcDBLa2lRQ01wM3FRVDlabEpNRU9KWEJKSVM2bmNyT1NsZVlua3NWY0NraEFnb0lmMEFLRXQ0SVM4UjRZaUlGWkEwUDFuRnhLQnBoRkoxVTZMRW4yVVFuQkVQQkp1QkVXenlOMWZSWW9vU0dQV2JLUUxkU1NjLXhnQVlNdlBvNXg5STkyWVFoY3E5OFU4MWlPcENxMGlpbDZrUG1ZZ3ZOWXRGYWFZZmVMTE95Rm90alhpQWYxRGpWUHJNYUhEdHFRdVNwOXNrOVNMSkNWVUpyV1JWWnJzV9IBxgFBVV95cUxQUy1ZamZYN2RnZFoweHlNUUMtcFpHanVoc2dEb1ZUVFNId3k4YXZwNnVta1VNLVdkTlhBbVVXdDlENmUxcG5iV3dkNjFZZzZNN1RWeEpRTU5uTXByNVZxVmpjWVpBNTA4TFFjeUhiRjVqbGExekJfM1RodHJfb2hpd19SZVd6X2VHTDZNWFF0OTZ0YS15UkhiUzM1dl90SjNXRDUwMEZVZW5Od2NSYXZhazBVSUFVUWRtbDRzc3ludU9aU0FNbHc?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-21T18:21:00+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Yoga",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "ee07f54a45aa",
+   "title": "DevX Launches RE:FRAME With A \u20b915 Cr Investment Pool For India's Early Stage PropTech Startups | EquityBulls",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DR2tINVVub01KR2pSeGJrbVk2RkxoMTc0VjFwS05JYnlZaERocmg4cmRCZUVuOV9laTBv?oc=5",
+   "source": "Howl.link",
+   "published": "2026-12-21T18:20:13+00:00",
+   "score": 73,
+   "category": "launch",
+   "company": "DevX",
+   "amount": "\u20b915 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline",
+    "\u20b915 Cr"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "4e6b47e34401",
+   "title": "AP startup unveils India's first indigenous, open-source quantum OS",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM3JFSldDa3pXamY3UHFZNFBRZ2I2ZFAyN0JFOV9HNS1pZGtmSnZjbGZMck5sNHNERzRzdkcwcW1tQkdsNUowNzE2N3ZwaVZIajFtd2xrMnFHb0MzYVdld1NlNVRnZ05KcDczQ01JZ3RpYXlydzNoektHVEJPVUhhdDZVWU41aGE0bkkxVk1MWkZ5dkFoYXJWNDlTUzBudmxCMXd0S1dKTXJHa0F0WGZ1WHJzcTNSQ09qWnhLZ3F2LTFHVVFsaldDbG0tcTJuZ1M5ckxHNWxzLW82NTTSAeABQVVfeXFMTzl5NGRpWnMxSDFmbHdhRmdSbHlURU95T2ZVUm12YmdoVDlDLUFoa3lQanpTLUNiQmtVZ0w1N0tuUUJhdkk0d3N1b1ZzRXRZNHBWTkRSR0RYckFZZG1XV0x4SzRncklTSVJDS2hUOWFQNWxuVFRZcXpqNHNienJtdU1FY2xLaUw0ZXRNLXo4aWdqVVNXVkoxdE01OUdKQnlxZzRTazdYZnlzVDRxazVUcTJWU0FmZzY4TnBYNHc1dFdwZlVKRDNsTG10WktYei1Fd1BqX0VRWldrUl85MFRiaGg?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-21T18:02:00+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "AP",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "5c4214158771",
+   "title": "City Of Dreams Or An Illusion? Bengaluru Startup Culture Sparks Debate Over Low Salaries And High Rents",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNWZJUkkzRmJBdkNvcnBHVTBpZEdPWnBfSHBERjc2Sk9hYWVmX1EwRWZFcFdiT3Ric3g1QURaeE11a1I2Qzg2VU5sVDBQYnJsSTBRWFNfNFNCRGVXaWU2elFuRTUxREJYTjhkUTA1Sno0aXZ5X1hxM0hkMG1YUS1ka1hxLTBjclQyaXpSdW5EU0U1MEpmOEtoRjJYam05SEtiek95WktCSXo4QV9KdkxpUi1VeFY0XzdCMXBfQlBtZS04Q0I5ZUduNHdTeTFjV0JIWVlTa0dRUXgzdHJJalBTVzZrZFNBeC1ScUZ0MjJTQVNWWVXSAfgBQVVfeXFMTi1CWWVYeTNfMlZyTW1XZGFubWwxMmZpY2RNMXZZNGE2Qmdsb01FbkdrRlFES3JtRDJpSmlXUkhfMUJoM0U3RUtLSVFZMkR1SmN2LW9rZUpEN0RsWEJIeDVtTFVSU05ZaERld09yUnNmYVF2bVZzWHVZbThLdXc0Y0l3LUNMNzVuNGFlTEpjTXZaR28yYzFyZDBxcGNsblBEQjlqVER1NXM4bDI2Q0dDUklHMG1xRVQ3VHlfb2V0cjd4N3QxeVlSdkh3LUF2NTkxaGo0N0hWREpuejc2b29nYXdmU2N6TVJXYzJxd2xlZnNINVdXWEdKdVk?oc=5",
+   "source": "Asianet Newsable",
+   "published": "2026-12-21T17:33:20+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "City Of Dreams Or An",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "abdf8b90fcce",
+   "title": "2753",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GQkZYZldSeWF4ZUczcFVtNTFXcTZ4R3pSYndITkJwVlB4SFVTTVZnSXRXSTVwVXJjdXhzYktVYy1sdk9BODVvbUJuOVlfU0NGMTEzMjZaemQ4YkQ0cVFR?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-21T17:08:31+00:00",
+   "score": 6,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "9a8419bf198a",
+   "title": "Australia sets advertiser checks and scam disruption deadlines for digital platforms",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0hnUHJLd0FFNnBrbGFxWE5laXo0SWtjN2dHeGNvR1lVYjlmMDVJTVB0VTBINVNNMm5YY2UzdUhhSmlZdnViNEhxaDBtenRobXVMOHlpRjZJQ215aEdMdDhGNDhKOGpleHVwUEJvZGJySFNMZ1VvUVpoX1ZOdTNHWGMxVldHNldDaDk5TlJISDhLcF9xUlBYd18xbHVwXzAxaHZXcXZUWkVjc1ZCREViQzFVWQ?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-21T16:10:37+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Australia",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "4eede5708d76",
+   "title": "Strengthening India\u2019s Space Sovereignty",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5laWJmdVhsbmpkcFByaHRLaE9vU3RPelptT01EZTVzbUQ2MTlJaFFWMU5lbTBmRVRDamxDcjdpX05HSWtjVmU5MDBvQWstTGgzVW9fMDRNWVNENXQwVk5HOWJTNXhXZUdTcWxkZUtMS3V1bW9MZ3c?oc=5",
+   "source": "Press Information Bureau",
+   "published": "2026-12-21T15:55:55+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Strengthening India\u2019s Space Sovereignty",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "24f4daa06451",
+   "title": "IIT Delhi",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MbVZZd29oRjNFZWhaanQ1XzlaOWlnQW9jeDlfTG5Ob3E1MjF3X2owWlVLYWhoZms1bVF0WmlTenNhNTFjUk9hRG96NA?oc=5",
+   "source": "Entrackr",
+   "published": "2026-12-21T15:51:41+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "IIT Delhi",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "ead1261a0f01",
+   "title": "IIT Delhi incubator startups raise over $120 Mn since April 2025",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDd4ZUNoclRnUFdXZDZXU1g1RjhkbDllV3Fjakk0Znl6UkNkdHY1NGZqbWZBTnQ0OXBtdjNLXzJXaTFDenJ5dmdtbFJLN2RmLUY1QkptWmIxaVVjb2RweEs4cVVYZWtNWEhtb3lpTDEwS1lXOWt1TFhQZ1FXRk9Xa1dXNEU5QmlFRVV5dVdscTcya1lNWnk2bHNhR1J2TEljY0VnddIBpAFBVV95cUxOaDd4ZUNoclRnUFdXZDZXU1g1RjhkbDllV3Fjakk0Znl6UkNkdHY1NGZqbWZBTnQ0OXBtdjNLXzJXaTFDenJ5dmdtbFJLN2RmLUY1QkptWmIxaVVjb2RweEs4cVVYZWtNWEhtb3lpTDEwS1lXOWt1TFhQZ1FXRk9Xa1dXNEU5QmlFRVV5dVdscTcya1lNWnk2bHNhR1J2TEljY0VndQ?oc=5",
+   "source": "Entrackr",
+   "published": "2026-12-21T15:37:17+00:00",
+   "score": 36,
+   "category": "other",
+   "company": "IIT Delhi",
+   "amount": "$120 Mn",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "$120 Mn"
+   ],
+   "alerted": false
+  },
   {
    "id": "31362ba70814",
    "title": "Nirmala Sitharaman receives \u20b91,245 crore dividend cheque from IRFC; PSU get Maharatna status",
@@ -5792,23 +6041,6 @@
    "alerted": false
   },
   {
-   "id": "f51e8cdc0a06",
-   "title": "South Korea refers six advertising agencies for investigation over platform impersonation, suspected fraud",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTDFhVy1xSlpHWUpvVU1WbmJPM1BKLVZrR0NsNm1JZU5HSDBpbzFSUUpISWpDbVZOdGF4b1daODgyRjlLYVVjUXZiZkV6MVA4eFVPalMxcVlUMHhwODRaS3hsSnZZaExzTGNrM0Y3VTJwS01zYmhzd1pXaDNrLUhjRW1rR0s1NkhqeXQwNmFyOUNjTzJKYkoxanJoZ2dvRnA3OExlbXhOR0N4MkxFdVNQdmZDZjA3ckVHbFJ4d21Oam9DcVpqYlVNN285bXNHb2s?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-17T12:10:13+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "South Korea",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "72a506f0dfab",
    "title": "Jewelbox Raises $3.9 Million in Series A Round Led by Physis Capital to Expand Retail Network",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlRpei1leTY5bExYdVFkSUZ0WG95RWRuZTdZTENiTnpwZzl3VW9KcktUOThodW9zMW9XSlY2SFR6ZHc1SGUwTFJZV09lNDZTTC1jUmlkc0xOVzNBSmJvWkNzN2lJM25kRW1oRERoYVBMMEkwQXdnUHY4U2dSWTVzcmlFNU5qOVZRblpjQmpHNjFtbjhZVS1LRUhlM042bEhybWtFWHhJcy12dEdJWDNMLUVsMlRUVGFmZHc2M0x5Ukk?oc=5",
@@ -5866,24 +6098,6 @@
    "alerted": true
   },
   {
-   "id": "6d0eb50765db",
-   "title": "AI-powered men\u2019s fashion startup Holy Drip in talks to raise seed round from Peak XV, Cred, Activate- Moneycontrol.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmF1LUdaQTR5UWx0VW91RmtEMjc5aE1nYldyVGtSYjNjSlJfOXFUV2thZE9VRUI2RTdlTm1CalNITjBoQVlsN21STVRBdk8xdE00OFlmWDhkR1RHQk1NM2tRT1VYaVlFQWdwVmFzUl95Wk1YR05Lb05ENVNkd1VYWGpoMWxTTlh0dnRFT1NTMFNPYXd6cWdUOWpkZW16ZHpneER1MVN3XzNUWmdSYklEMkJBT0N4VV9Oa25j?oc=5",
-   "source": "LinkedIn",
-   "published": "2026-12-17T11:56:57+00:00",
-   "score": 30,
-   "category": "other",
-   "company": "AI-powered",
-   "amount": "",
-   "stage": "Seed",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "Seed"
-   ],
-   "alerted": false
-  },
-  {
    "id": "ef6a2fccb3a0",
    "title": "Lab-grown diamond startup Jewelbox raises $3.9 million led by Physis Capital",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWlF3SU1sdExpWnJrS1ViYTZaVWtsWUtnZ3BDWVQxcm1BTjQxWk9NSnhEX3BITVBTcXFYZ1FGUUgwb252ZmFzQUo3S05DWTZzbnFaajM0Tk1JNC1Gc2FJZnFBZjZCWGFZNk9DZzBJR3lIVmxzeDBkUFJNcGxzZUZiVFAzbFpFVHdQcVF1V2xwRHJiV1RaZVRHQzRYeTVoQUpyaEhwbkhwMnZkTWNiWFRreUhnR2xLSnFjMG1hckQyXzNYYzdvaWljNHNvNnJxSU0tQ1k0enRPRzB1NHfSAeABQVVfeXFMTl9RQzVPbXR4eWxvQ2pXY3dWN2ZtTFlvV2JGQ20xb3AzOXpxOFlhSUJwU0JFTElXcUlscEk3a2lXRGJ5RHZmRWNiS25La0RDVTdUZjdkd25sQU1PNGJacHZlclVWU1JjSE5WRVpVSWp6eDBteEFvWm9GNGJ1S041eUlSZlZJazFnbGk1aXRWMnBXaXl0OW1RakE4Y0xrN1dYWjc4OUxOVmk4WmhNa2l3YjJSdEZMbnVDbVNUTUk5N3lPSEgwdGlHMTA4N2g1Q1JMdmx1T3dkNFlsRVpIclFsMHA?oc=5",
@@ -5900,23 +6114,6 @@
     "$3.9 million"
    ],
    "alerted": true
-  },
-  {
-   "id": "6a1936a0834a",
-   "title": "Citigroup names Kaustubh Kulkarni South Asia head, Asia banking co-head",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZi1Cd2o3bHBDSnhSMEctVFQ3NkRqLVI2M1ZMUWRRUTcwNzltRzNQQ1Bxc05xdjl4YnFQMWtBTHlsZk1NWmprajdsNjg3LTFYTGVpNk9hTElLRTlsSklKeXdha0RNY1k0MW5xTnBLbDFkcnR2Qnk0dlZRZG5EZUZZckpCR21MelZtLXpJWWVPOE5ZUXRqeG5ZaFFn0gGiAUFVX3lxTFBzNXBEWmJFM3Z0NHdoekwzcURibVpmWFJaSmJFcFA4ZjlzdlJTd3hpcDNTanRTOGtYOWVhOEV3WkRGdUNqWGFPZU9BejlEbzZ0dVdUS2hjdlZTZ2pHbnp6Q2s3VFJTblNvd2E0YWhMb1lDLTJjV1NCbkVvdWhUdWsyMWpYOWFQZkFWTmR2NW5lQzJmOXNuTjJyVDJQTnViQzU0QQ?oc=5",
-   "source": "VCCircle",
-   "published": "2026-12-17T11:50:30+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Citigroup",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "858ea0c93f5c",
@@ -5955,75 +6152,6 @@
    "alerted": true
   },
   {
-   "id": "a6a99eb93027",
-   "title": "Dockers Enters Indian E-commerce Market with Official Website",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPenVTV1lkOEhvenlkRGRaMGNNbE91Q1RJb3Y3SmdZOUk4X1RKSVZKUXBZNlVFcnNLTzU3OXRMWXZkLUota0lCcnVYZ0dTSmU1c0p1MWV6QUxqNlgxX1RGOG9INFBqX1FvUVBaWjlldU1mOFlneXozUWZ1YWhoaENsMUxmYTJNODRGbktnODh5cVRpUDlqX0VV?oc=5",
-   "source": "Indian Retailer",
-   "published": "2026-12-17T11:34:28+00:00",
-   "score": 48,
-   "category": "expansion",
-   "company": "Dockers",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "expansion in headline"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "6f8e9140fef8",
-   "title": "How Shiprocket Is Embedding AI Across Its Business And Merchant Ecosystem",
-   "url": "https://inc42.com/startups/how-shiprocket-is-embedding-ai-across-its-business-and-merchant-ecosystem/",
-   "source": "Inc42",
-   "published": "2026-12-17T11:30:21+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "How Shiprocket Is Embedding AI",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "ba6565b6a436",
-   "title": "PhonePe retains lead with 11.1 Bn UPI transactions in Nov; G-Pay records 7.76 Bn",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTl5R2dmeGRuczdSbVgwUFpfcHFyLVlrcG5LNElZRjdlSDVTLTlNQ21senNBdExpSVc4cnFGam40X1F3WXBfa2VVeXB4TTd4TGQ1eUZKZkxYb0pMUnNOTEpLWUVHTVpJQ0s4MUdONU1rUUpqUTc2QUxDT21RQm9oUXFkUU5zbkdQWEg0TXBkQ0lyeEc1SUk4WXNKZGxvSnA1Ym9Gc1ZwN281UmE0b09fQmFB0gGyAUFVX3lxTE01OXlHZ2Z4ZG5zN1JtWDBQWl9wcXItWWtwbks0SVlGN2VINVMtOU1DbWx6c0F0TGlJVzhycUZqbjRfUXdZcF9rZVV5cHhNN3hMZDV5RkpmTFhvSkxSc05MSktZRUdNWklDSzgxR041TWtRSmpRNzZBTENPbVFCb2hRcWRRTnNuR1BYSDRNcGRDSXJ4RzVJSThZc0pkbG9KcDVib0ZzVnA3bzVSYTRvT19CYUE?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-17T11:24:18+00:00",
-   "score": 36,
-   "category": "other",
-   "company": "PhonePe",
-   "amount": "11.1 Bn",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "11.1 Bn"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "bd9c7b10641c",
-   "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136819356.cms",
-   "source": "ET Tech",
-   "published": "2026-12-17T11:20:28+00:00",
-   "score": 20,
-   "category": "other",
-   "company": "Chinese",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "ab1bf660d169",
    "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWFPUG50MmpsaWFRM1NkT1VOSTdLdU1vcWNTTTVOSWxUTnplaUgxdnRSUV9BT2lTVEloakt2bVp4eGtRMHVTemJTQWhoYlFuV01hc2NDZ2lHLVNxcWRRTDF5RHhNa0tTTDlvMjN3SmVSOWZJelp5REdCc1Mxb1VwT2p2RHA4UWt0UkVSLXFReXpOVlRtM3EzcXE2QzZZQ0RubE5sZVVkLVFuQdIBqgFBVV95cUxPRWFPUG50MmpsaWFRM1NkT1VOSTdLdU1vcWNTTTVOSWxUTnplaUgxdnRSUV9BT2lTVEloakt2bVp4eGtRMHVTemJTQWhoYlFuV01hc2NDZ2lHLVNxcWRRTDF5RHhNa0tTTDlvMjN3SmVSOWZJelp5REdCc1Mxb1VwT2p2RHA4UWt0UkVSLXFReXpOVlRtM3EzcXE2QzZZQ0RubE5sZVVkLVFuQQ?oc=5",
@@ -6041,40 +6169,6 @@
     "Seed"
    ],
    "alerted": true
-  },
-  {
-   "id": "821c8b28a17c",
-   "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-   "url": "https://economictimes.indiatimes.com/tech/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says/articleshow/136819186.cms",
-   "source": "ET Tech",
-   "published": "2026-12-17T11:16:59+00:00",
-   "score": 20,
-   "category": "other",
-   "company": "Nvidia's H200",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "643c06e3fe22",
-   "title": "Delhivery opens 4,580 centres across India for walk-in bookings",
-   "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-",
-   "source": "YourStory",
-   "published": "2026-12-17T11:15:56+00:00",
-   "score": 22,
-   "category": "other",
-   "company": "Delhivery",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "c76577621952",
@@ -6096,40 +6190,6 @@
    "alerted": true
   },
   {
-   "id": "c6a7f3cf652f",
-   "title": "India-EU FTA opens $3.5B clean-tech trade opportunity, reshapes auto, manufacturing landscape",
-   "url": "https://yourstory.com/2026/12/india-eu-fta-35b-clean-tech-trade-opportunity-reshapes-auto-manufacturing-landscape",
-   "source": "YourStory",
-   "published": "2026-12-17T11:13:33+00:00",
-   "score": 22,
-   "category": "other",
-   "company": "India-EU FTA",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "df9bc27e5d42",
-   "title": "Ather Energy Touches All-Time High As JP Morgan Sees 22% Upside",
-   "url": "https://inc42.com/buzz/ather-energy-touches-all-time-high-as-jp-morgan-sees-22-upside/",
-   "source": "Inc42",
-   "published": "2026-12-17T11:11:39+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Ather Energy Touches All-Time High",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "f151e082ff38",
    "title": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmw0ckUtRnlJa195QlU1WFRsdEdSd2ZaTmhJT3k3eEl1d1lXVGxYSGJFeEpzZUFOcWYxcWV3YWhDMGpycDY0eFl0Z1AtNmhPdE5SSkZTRTM4YWxFT3FhU055OHpPT0JrbDJ3YTItWkJxVW1KS0IxbkdwdVdpbFQ0Rk9KbHJtRmlNZ3lodkhyZTJ3QXlpZ1puSHJjMjVBb2RlTjIwSVdmWW5CMTRiZzNDYXpFYmJiNURtMWVFZ21vcGhRLXlwSkZkbDBR0gHKAUFVX3lxTE1abDRyRS1GeUlrX3lCVTVYVGx0R1J3ZlpOaElPeTd4SXV3WVdUbFhIYkV4SnNlQU5xZjFxZXdhaEMwanJwNjR4WXRnUC02aE90TlJKRlNFMzhhbEVPcWFTTnk4ek9PQmtsMndhMi1aQnFVbUpLQjFuR3B1V2lsVDRGT0pscm1GaU1neWh2SHJlMndBeWlnWm5IcmMyNUFvZGVOMjBJV2ZZbkIxNGJnM0NhekViYmI1RG0xZUVnbW9waFEteXBKRmRsMFE?oc=5",
@@ -6147,41 +6207,6 @@
    "alerted": true
   },
   {
-   "id": "5fee1514cf77",
-   "title": "New Category II AIF launched with \u20b91,000-crore target to back 30 startups",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNjgzZnJxMlJpV3BPaXg0MEZ6SkdxYUhveXZGcDBxTmt2T284dURFVTRKRlp3Q3U2TVFLNHU3dHAxSnR1Q1h0djN1dzhWRjB6d29FRlpWTUVIVnNXSVRzNVVqVE5BOWh5VnFPelU3WU15eU9DTDZEMTItVHVibGdOaVQ2RjcwZTNaZ0VCamNlWk9WazQ3TzkycTREUm9KeHBlLU1oN1ZVeUVzX1NRVmxBb1VVQjAySzJvaXVvMWRwd21tUDA0WmdkNndjeU9LNjVmcVdRZ0dESdIB3AFBVV95cUxOZG1TLTY5RXN5dnBrTnRSMW5WaVdKQ0tJUmVxYzlGZkExa1ZiY3NHaFdkY3BHVnpCbmpPNHhZdXlGVU92MGRkMVRiQ0U0cXVlOWRPNUpWcjQyTXhad2pZb25MZjRLOEpsb3laSlRscDNmQ0daQ1JwQjZpUDJpdFJoZU1zbGxJZElPTGlLY2JqeWJiTVluOGFxUURSWnowR3pCdEp4ZUFzdU96cXNIMTNhOU5XX1lHYWtlSVJpdWsyM2xITWJEMERmTHFDaE5WcTg3WnQ1Q0JSbHc0d1lJ?oc=5",
-   "source": "CNBC TV18",
-   "published": "2026-12-17T11:06:37+00:00",
-   "score": 18,
-   "category": "launch",
-   "company": "Category II AIF",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "listicle/opinion"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "7c7ccfd86b12",
-   "title": "Anna\u2019s Archive shuts down following suspected enforcement action",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYkhGdllNeE9rd1RGb0Z6dnFES1VxcE9VU2VOZUxobm45MTNVMjZCWEs1Rm5xSXVJa3R5NXdLVDdJdGlDQ3R6dkNHc0ZDQzZYcHItMGYtR0hhZ1V4dTY3aEFscUExYU93UG9JcWdiTU4yTkp5SndWbEpHemZwc2Q0Z3pDOXU5ZzBUU1VXNnd5dk9acl9y?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-17T10:57:15+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Anna\u2019s Archive",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "bbccb903633d",
    "title": "MakeMyTrip launches Split Payment feature for group hotel bookings",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTV5MzlLY2dwS05jaUlhZFRxVUh3R19OUjNaZlNlX1JtcHRsZktUR0lFTldpM0NhdDI3VzIzaTdpSVEtM3ZfblJHS0l0SV8xSFNuT3ZGYUdrUXdlVVZFeVp0VDhHSUhhRHlnS3I1OEtNVTZ2ejN3cUdmVmZ6R2JnMGItTlY0NHdDQWhPSEl3OFhwc2RkS0gyd2g4dGkwWmhwVGJOeHlNc0hDbzlUSjVtQTFXZmZOU2_SAcQBQVVfeXFMTWZNaTI5VGRmOVdSVGFQUHZodmE3ZWU2SGEzdnJvVzZGeFgyUDdFRW5kNkhoMlhiQ1hGeUZvRE1MR3JLNlQxemNrNWh6TzZZNWlQLXlTYnhvWDA1aGc1YWYydU1MdXZoaDFoQVkwVVZpV1JQRUh5VmdjaDZXZGZVUUZ1elowbDZHNXNNMDdmZGRJSlM5U1R2cnQ5TlV1eVBJZnVfcXh3cUdrcGVSTmplcDRQNzJpSThEeFJBZy1wVThLOExmMw?oc=5",
@@ -6197,24 +6222,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "e5d8bea07ede",
-   "title": "Vijay Mallya case: SC stays Diageo\u2019s win in \u20b92,700-crore UBL share dispute",
-   "url": "https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-17T10:53:14+00:00",
-   "score": 36,
-   "category": "other",
-   "company": "Vijay Mallya",
-   "amount": "\u20b98,000 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "\u20b98,000 crore"
-   ],
-   "alerted": false
   },
   {
    "id": "0d2975bcb43b",

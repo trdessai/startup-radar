@@ -1,12 +1,785 @@
 {
- "generated_at": "2026-12-22T01:48:30.687244+00:00",
+ "generated_at": "2026-12-22T07:59:59.432448+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 6,
-  "fresh": 4,
-  "alerted": 2
+  "fetched": 73,
+  "fresh": 50,
+  "alerted": 15
  },
  "items": [
+  {
+   "id": "da2a50234976",
+   "title": "10 Indian AI startups that made headlines in 2026",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM1JVcngxWkZPMjdLTElNbGUwdzcwaHZ5TGhGb2UxdGlMZ1pYdGNiZG5jbzJmTXNXVnduMDVjTks2SWlLSnItQUlERjNPWXhCSEY5U0tlQUNtdk1LNTgyb1JWdmVsb2V3QW4zZ3VoRkxFYk1CQkFPRTdCNzhfeEtKZHR6U2l4YXoteEU2WE9MOW56Qm0tNDd2Y2NPX1lEaFVm0gGgAUFVX3lxTE4zUlVyeDFaRk8yN0tMSU1sZTB3NzBodnlMaEZvZTF0aUxnWlh0Y2JkbmNvMmZNc1dWd24wNWNOSzZJaUtKci1BSURGM09ZeEJIRjlTS2VBQ212TUs1ODJvUlZ2ZWxvZXdBbjNndWhGTEViTUJCQU9FN0I3OF94S0pkdHpTaXhhei14RTZYT0w5bnpCbS00N3ZjY09fWURoVWY?oc=5",
+   "source": "Indian Startup News",
+   "published": "2026-12-22T07:57:22+00:00",
+   "score": 11,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "6449059b2efc",
+   "title": "Triton Investment Advisors Closes Second Fund At \u20b9275 Cr",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONloyeXVneDZpd2xoV0hUNy1FVVp4N24wVHRYbXlGTXVnZjQzdzhnWWg4ZFBfWlV0dHhmMXpMVmV6bE16dlJwdnlSOG9KNklyS1c2dTdCenF4M0RTODhmaWFlb3ltSmxFc084NDNIR254Q0RMUmVKS3Vwanc5M2todDdUR2swaWFtSHJIU2ZIaEZ1QQ?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-22T07:50:55+00:00",
+   "score": 41,
+   "category": "other",
+   "company": "Triton Investment Advisors Closes Second",
+   "amount": "\u20b9275 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b9275 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "9d9b2aa41f7f",
+   "title": "India Budget 2027: Will the moonshots meet the market in India's rising Gen Z factories?",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOMDM3Ymd2Nk1YemxOMFYyUE1nWXZJeUpOVUgta0RJbWVobHFoOHR0dl9WV1M3dlZ6ZlJPVklkRFRnTjZZZG42Y1prb19uY0FmR091eXh2Ynl1LWF1NmNRZlNHcTZxWE0xSXNhMUVfRlBRT01KdTJJTnprYUp5OEp3aWl5R2k1MHRteE5VX2Z5U0N1OXpwMXRvS0NERzI3Vk9NV05ibkpRS2ZYVjZTSDBIOXNiWktsbTV1cENrN2tMVldNRUVSM1FrbzRRZU9LWVZGYzQ1MkFoaUZSSnptcHN6M1F1RlFTeGt2QVlnMWhNQi1EWHZybjlkYi01T1hsWUd0dUR0MjNrc3lNWjFwcnNNVGczNjc0RlllOHpVOU9WRlNfWm5DM0h1Z1VEaFg0Y3lPaW50aVFMeE94azdpbzNKQ3JwY0ZjWTlrR1BBQmRwNlBoNUhrdGw3dkVxTWzSAeICQVVfeXFMTXg1c2FvdWRBaU9qUWFXYllDa2p3QmtnN3RJZTdrMTNIc1J5V1Bvd3IyYVhLblpHaUJhYWNKbFR1OXBSRGJZSlVycTBnT3lsYm9pbU9Qem41VXlLR3Jpb1JYcmtCb2FfZ1ZRNWZWbkFsYUlXWmU1VGw5Z1EtM0JWSzdiRnJROUdGT2stRFlrRTQ0aFQ5MDNjOVExYklrbDE2UFI2SnBDQ3NEN2Z6U0R5NlJIR29NQ0lFS0tTRlFlQXUxV0VjLXRuZTE1TGdKVnJEY2tkM050SnhoS2s2RlBCbHNaSTFjRVpKQlVTVE1kaWZFbFQ0cVAyQXNfMHFiUk9DNjVZU3ZReXlSUkgzOTFuQzg4bmpHTUdFTzYxdWtzaWdVdW1zb3NHQ2Z5cmVhMWhnNUJ3SVFicGFoRE9zQUdqMVZKR25KQjJUV2V6T3FfR2MyYnB5YklfRFBTVVlvUEpTaTFR?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-22T07:49:43+00:00",
+   "score": 11,
+   "category": "other",
+   "company": "India Budget",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "question headline"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "28778a8200d5",
+   "title": "A91 Partners invests Rs 250 Cr in Bergner India",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc29KQ3RSMWg0V21XdDYzOGtaYnBpdFpjaDh2dWswVkJXQ2kyQmpEZ0YyT0FKWl9yZzdhTnNDNmhpaU1jYlVPU3M1RmFCektsbXFMUlpaaFhuMkxVRjJTTzJmY0w2R0xIdl9FWTBQT09SWFdOQ0UxVVRVMmNZZnAwbFhHeFV6QUF5ekHSAYoBQVVfeXFMTnNvSkN0UjFoNFdtV3Q2MzhrWmJwaXRaY2g4dnVrMFZCV0NpMkJqRGdGMk9BSlpfcmc3YU5zQzZoaWlNY2JVT1NzNUZhQnpLbG1xTFJaWmhYbjJMVUYyU08yZmNMNkdMSHZfRVkwUE9PUlhXTkNFMVVUVTJjWWZwMGxYR3hVekFBeXpB?oc=5",
+   "source": "Entrackr",
+   "published": "2026-12-22T07:40:19+00:00",
+   "score": 41,
+   "category": "other",
+   "company": "A91 Partners",
+   "amount": "Rs250 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs250 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "0cc4e6c817d6",
+   "title": "Traya Raises $54 Million from Verlinvest in Series C Round to Expand Offline Network",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaVJJSnlPbEl0b0NHeWo0TE5CSDJpY0lENjJMalZsNkJNaHRrdzR0OUdOQm5BQWZ6SFoza0xjVTI0Sl9EdkVrV3JhN0tITGtwZkhrZGRjUkNOV1Z5Vk12NjRpQS1MUmdKSEVkOGliR2U4dV9BWXZ1VFNfeXFuVUtLSUZieXNYODRYX3NOSDBSckVoWTBITjNnZFpoS1dFMmd5d0E?oc=5",
+   "source": "https://ascendants.in/",
+   "published": "2026-12-22T07:33:15+00:00",
+   "score": 87,
+   "category": "funding",
+   "company": "Traya",
+   "amount": "$54 Million",
+   "stage": "Series C",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$54 Million",
+    "Series C"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "dd60e0c9ce49",
+   "title": "The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India\u2019s Robotics Revolution",
+   "url": "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution",
+   "source": "YourStory",
+   "published": "2026-12-22T07:32:03+00:00",
+   "score": 27,
+   "category": "other",
+   "company": "The Physical AI Frontier: How",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "9f814372f9f2",
+   "title": "MeitY offers up to \u20b97.5 crore funding for deeptech startups under ADAMYA",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzlmTEdfRXg3Y0p3SmFLcWE2bnZFNi13d3Jsb1JDd1dYMElXVk1wUjJpSXRqOXZHVGZ2QzhMT1NCVGZFYzlTQTdWNHZoODRBOENfUkEtT0NhT3lZZVZ0OUFsRDdLMmtLMnVySkZhYWI1UHlOODhKZW9VTWVJS0FpVWp4RUpPTXUxbXRneENya2oxcnhjQ0E3QWlMYXR6TzRPdWpKRHlaTWpMYy03UUFoQU1kbXh6TDc4Zjk0X2F0ODJiUXVUR0NkM1VKWWFlWGRmOGfSAdcBQVVfeXFMTUVWa2Y2Z1NhcVBuY01NWklaRmM3Ymk3NlB2MzByWEJoNlVYd3Vxc3Q1U19VNVVsWGwteTAyc2hiVlhKOGdaMmw4NmdwbTlCSkJJX1NCeXlJVGpib095TU1QWDZwUnZ4NTFVUkJ4RzRRT04wNWotVmQta3hRUXNqczRjS1VTNXhmYi1hanp0R09xaVNjclg4NEo2WEMwLXFRb1pHUGp4VVZ0eHVHaGNEUjNZVXluTUZ4eWtwZTdiTk1UUkxsWDJjaUhwSnZLWU1BVkVsQXgtakU?oc=5",
+   "source": "ET Entrepreneur",
+   "published": "2026-12-22T07:22:37+00:00",
+   "score": 71,
+   "category": "funding",
+   "company": "MeitY",
+   "amount": "\u20b97.5 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b97.5 crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "7540b31cd8d0",
+   "title": "Red Balloon Aerospace to unveil India's largest private aerostat",
+   "url": "https://yourstory.com/2026/12/red-balloon-aerospace-to-unveil-indias-largest-private-aerostat",
+   "source": "YourStory",
+   "published": "2026-12-22T07:21:58+00:00",
+   "score": 72,
+   "category": "launch",
+   "company": "Red Balloon Aerospace",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "2ece0bc5e899",
+   "title": "BharatPe gets RBI offline payment aggregator nod",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUxOTEhNaHFMb0RkSThmZGk2UTFDS2J4MVgzNVdPUkxfb3VFWmlYc202WmRHVVMzcC1ieERISFlQOWJNeElNUDlidnVORkxNQzBsUnJEV0Vjb3ZiNWoySmhLU3dZY0N3b3hlNm1NbnFISDNUcXczNGE5Snp0Y1FhTTdvTHNRQmY4NGVVWmxhSTQ?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-22T07:12:26+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "BharatPe",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "6374823bbead",
+   "title": "Chandra can remain Tata Sons Chairman till next AGM",
+   "url": "https://yourstory.com/2026/12/chandra-can-remain-tata-sons-chairman-till-next-agm",
+   "source": "YourStory",
+   "published": "2026-12-22T07:05:23+00:00",
+   "score": 22,
+   "category": "other",
+   "company": "Chandra",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "ae52ad458fda",
+   "title": "Asked about AI risks in Parliament, Govt cites rules not yet in force",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObnJmMFhma0ZvdVV6WnlCdzBCTzVPYnpodWRGSXFJOHpUTGNYallaRl82Ylpha1RoWkhkZnB5NzVRMEl0SzB0VjRxZm0xWkhTMHpOdmxiNzd4bmlSTC1GazRCaDl1UVhlT2NiTjNybDV3T2JKYUJ0ZEFWYnpsa2k2RU13?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-22T07:05:22+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Asked",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "5968989e50be",
+   "title": "AI diffusion to workforce readiness: Microsoft Elevate and SBI Foundation bring together BFSI leaders to build AI workforce",
+   "url": "https://yourstory.com/2026/12/microsoft-elevate-and-sbi-foundation-bfsi-leaders",
+   "source": "YourStory",
+   "published": "2026-12-22T07:05:16+00:00",
+   "score": 10,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "65031e35b33f",
+   "title": "Traya Raises Rs 500 Cr In Series C Round Led By Verlinvest",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnlNY19KOWdmdXQ2VDlheXFndTBrQkJ6V215d2Zra3JuX0FkbUJiVmlicXhqcUVJMk5fMExWZUo3VVNGcEpHVWx2WVUxeVEwYXd2azNrZHJZaURCMHpVUlZxMjVrLVNadjZSY1JYdzdpZUZ5TEJYNkRTUHBOZG5fVGVXWjd5bHMxQXo2X1VvMFlwUVBKdjZKNnRfbVJGUENi?oc=5",
+   "source": "BW Disrupt",
+   "published": "2026-12-22T06:59:34+00:00",
+   "score": 82,
+   "category": "funding",
+   "company": "Traya",
+   "amount": "Rs500 Cr",
+   "stage": "Series C",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "Rs500 Cr",
+    "Series C"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "4788956dbc6c",
+   "title": "Hair health startup Traya raises Rs 500 Cr from Verlinvest",
+   "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest",
+   "source": "YourStory",
+   "published": "2026-12-22T06:55:22+00:00",
+   "score": 82,
+   "category": "funding",
+   "company": "Hair",
+   "amount": "Rs500 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "Rs500 Cr"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "97af60ac7d44",
+   "title": "Traya Raises \u20b9500 Crore from Verlinvest to Scale the Clinically Backed Hair Loss Treatment Category in India and Drive Offline Expansion",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWml4UlpuX3lqMi1NQ2xpQjU5SUkzVURON09CNWxfNGw0V3V6ZFNpMldGbXVvWXhJbURxRktQTkUwMzZCMVZxWmY5VV9OT1VnX1EycnRRTWx3aS0zUkhLMzVEQkREelE5M3ZqQkNwc0lPcWY5TUthaEdqakxmMTRtd2F3OFQ?oc=5",
+   "source": "Indianweb2.com",
+   "published": "2026-12-22T06:54:00+00:00",
+   "score": 78,
+   "category": "funding",
+   "company": "Traya",
+   "amount": "\u20b9500 Crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b9500 Crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "d44f770f7b37",
+   "title": "Acko posts Rs 114 Cr loss in H1 FY27, while listed peers report profits",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXMyV0VHTmNhR3FHUFdKc0pwazhnMlNRbTlMRG9YbEFtSEFESEtpLVRyYnYxWDdRVVRfZFYtVXEtOXowQ05ZVHFuMy1ST1QxZXlpWVFPZHhaeG1sYl85NnFiTFNBTHhXb1QyNjV1eUNHODFmV1ZsNjhpay1BVDU4bThsWFFQVWtQcjlqV3dOT0F6RlZ5ZzRoLVJ4LUdORE9IMXFtOWFlWVlFRzBOMFBV0gGvAUFVX3lxTE51czJXRUdOY2FHcUdQV0pzSnBrOGcyU1FtOUxEb1hsQW1IQURIS2ktVHJidjFYN1FVVF9kVi1VcS05ejBDTllUcW4zLVJPVDFleWlZUU9keFp4bWxiXzk2cWJMU0FMeFdvVDI2NXV5Q0c4MWZXVmw2OGlrLUFUNThtOGxYUVBVa1ByOWpXd05PQXpGVnlnNGgtUngtR05ET0gxcW05YWVZWUVHME4wUFU?oc=5",
+   "source": "Entrackr",
+   "published": "2026-12-22T06:52:03+00:00",
+   "score": 32,
+   "category": "other",
+   "company": "Acko",
+   "amount": "Rs114 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs114 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "050b5466c723",
+   "title": "[Update] Exclusive: Traya Raises \u20b9500 Cr From Verlinvest",
+   "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
+   "source": "Inc42",
+   "published": "2026-12-22T06:42:21+00:00",
+   "score": 76,
+   "category": "funding",
+   "company": "",
+   "amount": "\u20b9500 Cr",
+   "stage": "Series C",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b9500 Cr",
+    "Series C",
+    "no company named"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "c4398049fb11",
+   "title": "Exclusive: Traya In Talks To Raise Around \u20b9300 Cr From Verlinvest",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzZDZl9BZi0yRVJUUGFNU2F2dVIxRnlLc2ppZjIxam93ekZaaWJBbjBlLTU5ZDliWUZDamhTWXJ6TEZwRFoxWjlSckFhNGVWcEVEd1ZfeDR6c2JFU1RiVzNHR2UtbG5GLTNPa2pJQW9ZYXlSNk40OTVFNE4zMTNPa3AtVnlySFJHck5ra2N3?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-22T06:42:21+00:00",
+   "score": 36,
+   "category": "other",
+   "company": "Traya In Talks To Raise",
+   "amount": "\u20b9300 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b9300 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "0f9c6ea4d349",
+   "title": "Meet Vignesh Rajendran, the 29-year-old Indian-origin founder who began studying computational biology in",
+   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQOE9oSW4wWWZ5OFBzVnpFSmwxeXdtaGxveDVLOEptSUlMeFlHQzlPQUVjelBPQTRjOGE2aVBXcVctLWYtOUJpV2FzVkUxMFFEYXpaZUs5MjZjOUFSMmJRUXdtaFZXT2FPUmhLNGNzTXFfS0tQX3JHUV9CRkhFTllFdjFuTkV0RWlPVmpabDFleVd0ZVNpYWZaNlRWcW95bi1hU1hZcS1ua3ViWmtXclF5dWRVZjRrRFdOZTZvMGl6VkFDcG0tUFdfTV9zMkxCLTJLRjlpMzhKZTNzbnZ3LUhZRjFDaGNxNEh6MEtGS1FYWkFibkRVbTJQSERZaVU3WkswNWNOS2dtcS1TQ29nZDFXODM5N1U5VDhSUGZUcUZ6NnhPakFKeTNKeU1saU9iQkk3Ni13Z2hwTnJrUlRZQkhBZENMLW01azJlZ0ZXenlqVjhONXpEckFHQVFQQlFBdVNEbzdrQUxzVzVwSW1RVXhpOC02VDZrY0hwS0pqZHl4S1bSAYYDQVVfeXFMT3R6dkJrTFF2T3R5TWROSkgxc3pLMUdkVk1FMFhYX253Yk8wNEYtTmw2Yl9fMDM0b1Y0LVIwN2NzNWJQZTl5OURMNE9HWDh2WXhQNXo2RFEzTXV4S0UzdXBEeVcwNzluRC0yblE2eUZhRHhvYmhxLVdrbjM4cWtYWVpWdVJKZGtuVmVxcldMUWtNRGxLTVdVTHVxYjg0R09ndWlQamxjOHh2ZGNPVF9mTVpVSW4xaUFwQzhmRXlFQ3Uzc0tadWNfMDZmaURVODh0bFBERmZLUEllU2E1cm43aUN4Q092M2NDb3BKSFJGUGlEVXFRY2V6a090YXhRSXdOVU10SGJnWlNYamtEejhQekZhaml6YmJOSk9JSUR1VjdKQmpBLW8wc0VSVTNZdktMMXcwYjJZRGJjcjFJVUE4Ym56T3JTRlRMTHlHREI2ZXpfMksxbTdfa0N5NlAwYk5GMzdxbTVEU0FQXy1NamdKdVQ3S1B5emR5bTJUUG5fT0V0N1hPeWJB?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-22T06:35:00+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Meet Vignesh Rajendran",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "40c06d820ba5",
+   "title": "Shyam Metalics to expand presence in higher-value steel with \u20b91,800 cr investment in pipe, cold rolling facilities",
+   "url": "https://www.livemint.com/companies/news/shyam-metalics-to-expand-presence-in-higher-value-steel-with-rs-1-800-cr-investment-in-pipe-cold-rolling-facilities-11797920853310.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-22T06:33:07+00:00",
+   "score": 63,
+   "category": "product",
+   "company": "Shyam Metalics",
+   "amount": "\u20b91,800 cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "product",
+    "\u20b91,800 cr"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "2efdc3db394d",
+   "title": "Google India complaints rise 5.7% in October 2026",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTRCZ014NlRJcGZZZDFkRDNGOUFNMHh5UWNvdWdoMnRvUzNOOTNfSFlwakg4Y210bE5IcVktVXFlREZJNFVXX21JUTZvR2hsNW05M0RhYWNfdW5DZ20xdXhaU0U2RFNTWWJVSld6Sk8zMV8weHphZm90OVhoQjNQVGt2YmU4UGc?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-22T06:31:31+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Google India",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "dd2db48b55f4",
+   "title": "Razorpay\u2019s Pre-IPO Year: When AI Became The Other Side Of The Payments Giant",
+   "url": "https://inc42.com/features/razorpays-pre-ipo-year-when-ai-became-the-other-side-of-the-payments-giant/",
+   "source": "Inc42",
+   "published": "2026-12-22T06:31:27+00:00",
+   "score": 46,
+   "category": "expansion",
+   "company": "Razorpay\u2019s Pre-IPO Year: When AI",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "expansion"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "103904b17b64",
+   "title": "Acko Raised \u20b9550 Cr Ahead Of DRHP Filing, General Atlantic Invested \u20b9285 Cr",
+   "url": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
+   "source": "Inc42",
+   "published": "2026-12-22T06:30:51+00:00",
+   "score": 84,
+   "category": "funding",
+   "company": "Acko",
+   "amount": "\u20b9550 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b9550 Cr"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "6e40169e74af",
+   "title": "How IndiaShoppe Built A \u20b91,297 Cr House Of Brands With Just One Distribution Network",
+   "url": "https://inc42.com/startups/how-indiashoppe-built-a-%e2%82%b91297-cr-house-of-brands-with-just-one-distribution-network/",
+   "source": "Inc42",
+   "published": "2026-12-22T06:30:15+00:00",
+   "score": 42,
+   "category": "other",
+   "company": "How IndiaShoppe Built A",
+   "amount": "\u20b91,297 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b91,297 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "0b0bad8afea5",
+   "title": "Travelstack Q2 Profit Falls 84% To \u20b95.8 Cr On Tax Base Effect, Revenue Rises 26% YoY",
+   "url": "https://inc42.com/buzz/travelstack-q2-profit-falls-84-to-%e2%82%b95-8-cr-on-tax-base-effect-revenue-rises-26-yoy/",
+   "source": "Inc42",
+   "published": "2026-12-22T06:08:52+00:00",
+   "score": 30,
+   "category": "other",
+   "company": "Travelstack Q2 Profit Falls",
+   "amount": "\u20b95.8 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b95.8 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "304998225079",
+   "title": "DLF Malls launches loyalty app, offers 2X reward points during festive campaign",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbjIybzk1N2xhRmxvUkVzRE5WdzJ6NDZ4aUxxM0JWbU1SQ1V4bUtjWl9jdDdWYUp6Q2pEMHUyeUdDSERydWlCMWZRSXluYnV5aHphV1I4YjlKUzdqTHdsU1U2YTJxWUpsdFdPWnFjN3U5NEZFZ2otRFdVS2t2Y0g2YVo1U19iaFlkc3ZJM285NHh3YmxxSXp5R0w1ZzVZRTV0bjg2YXlQLTR2TFp4dnA1cWZ2S3Q1cXg5ckZsNFR3Y3dwN3VnS2p0a3lxVFgwRDZEME9JVjJKcHl4VjRXVTZjU0dCbHVIc0djRGJtbUdtemZMWkZsSUp2OUR2LVJ4eUXSAYQCQVVfeXFMTnYtbUViMVRSQWZndnRSSk5qejNNNXdJRHRKbEUtWFg2NVB0SkFBNzRiQTYzZHFMQy1wT2NPdnFrOXVERDJ0WFY0S3c1b1MzNDFTY2stdC1HekZfMm5KSnZSZW11OEs2RVl3V2J3VlBvd2Y1MlFwR2Z5RDM5VUN2eVd1Smg2Ulg5WHFXTFBScE5tUUFoNEZ6WXFSenNoajV5ZlBRNHduNGx2elZfSGI4bzBqVWtoaTBJR1psQy1KTFozck5XeDRyZ1pOUHdPS1RXOEVWMmtiX29pU3h4Y2pHd3hqOG50d0trVmhHeHJ3VDQ1ZkozNUVjX2FvanJSNE1nd0pBeG4?oc=5",
+   "source": "ET Retail",
+   "published": "2026-12-22T05:59:09+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "DLF Malls",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "ad63599ff3e8",
+   "title": "Grapevine: TPG, Blackstone, IIFL Finance, Eicher Motors, others in news",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVA2c1FGczJ3Qi0zdVhiSEd0Ymk4YXVNQjBrMzJyX0dJV0JscjAxaGtQWjFNYUdXajMwWC1vaW1lYnV3WnJlRFlWSldRcWs4LXc5Zkl4QXZGMVg1NDNRRTZhVjhucDlDbmVQUFRVWGp6WTFrVXZsU1dtWmlZWUxkWk50WDUzYW9ZMkxfVGtyUlRrSEFM0gGcAUFVX3lxTE9fUElxTkh1V0FpSGJpYjlVLWNaa0xJZk9FSVpPOVRCUHlaaHhkNWowQml3NnI0eE5hZWE0c0MwU095ZUtJR081X0thcW16OU1pUm9mQUt3Wk1uNVBZakFFSXJab3ZmWXlGeTJ5a1NiN0V0QVBDUTNlZnBXTVE3ZmYxM1ZVaHF5cW1jLUltVjFaX0ZrU0FHTXNSZ0UyeA?oc=5",
+   "source": "VCCircle",
+   "published": "2026-12-22T05:54:52+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Grapevine: TPG Blackstone IIFL Finance",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "4686e1519ed8",
+   "title": "Products",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FWDJNd0VLeGV5dTNlT0ZZLTFnU3oyeHhRSUQzUm1lT3RPbzQ3RjRUWlRlUkxPbFhCZmFmTFFlTjlMaEdWclVuSS15V0I?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-22T05:50:20+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Products",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "7e7cc228ac1a",
+   "title": "Samsung exits microwave business in India, plans shifting of some AC production to OEMs amid restructuring efforts",
+   "url": "https://www.livemint.com/companies/news/samsung-exits-microwave-business-in-india-plans-shifting-of-some-ac-production-to-oems-amid-restructuring-efforts-11797918086908.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-22T05:49:56+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Samsung",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "c37fade415c2",
+   "title": "India Startup Funding: IITs' \u20b91,450 Crore Deep-Tech Push",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXF3bVByV25MLVlleC1ONDhHcDROUEoxNDZtV0piSEozYnlEaDlCLURuSjVpYmdscVg2b0RjWFJuZ0VVY0NmWkxJWUs5LVZMRS1qNHRWVUxQNnMxb3F3MGlGR1V0LXRNSExtbUw0Y25aNTExUVZVREVpTmVzQ2FicnRkaWlLYVQ5UFNES1FVUmFsdEpybkZoRHhB0gGaAUFVX3lxTE9BcXdtUHJXbkwtWWV4LU40OEdwNE5QSjE0Nm1XSmJISjNieURoOUItRG5KNWliZ2xxWDZvRGNYUm5nRVVjQ2ZaTElZSzktVkxFLWo0dFZVTFA2czFvcXcwaUZHVXQtdE1ITG1tTDRjblo1MTFRVlVERWlOZXNDYWJydGRpaUthVDlQU0RLUVVSYWx0SnJuRmhEeEE?oc=5",
+   "source": "TICE News",
+   "published": "2026-12-22T05:32:03+00:00",
+   "score": 78,
+   "category": "funding",
+   "company": "India Startup",
+   "amount": "\u20b91,450 Crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b91,450 Crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "c685ee7b480c",
+   "title": "Anastasia Beverly Hills Founder Anastasia Soare Visits India for First Time, Plans to Double Retail Presence",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdnRKX2szMm5FeUVnMEJnblpSdGEzUE1WWkYzOC1lTkdTdW53aG5tUWw2X1BHc2xOeTNRT08zNExfY0xNYnJSWGp2aW1DRmxsVUxIWkhQbU50Y014ZUVsOGJ1bHdndzR5akRiNHlqeVE0bU5zeVpGSlJidnY2azZRVW1vdGEwZUt6NzRRVkNjSWhCYWEySjB3Z0lhZnJpYVgxV3p2eDNCYklKenlhX1RRc2JheERNYkxQWkU2ZVpCdEs?oc=5",
+   "source": "Indian Retailer",
+   "published": "2026-12-22T05:31:11+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "Anastasia Beverly Hills Founder Anastasia",
+   "amount": "",
+   "stage": "",
+   "founders": [
+    {
+     "name": "Anastasia Soare Visits",
+     "handle": null
+    },
+    {
+     "name": "Anastasia Beverly Hills",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "a86f550f3df7",
+   "title": "The Missing Key In India\u2019s Toy Story",
+   "url": "https://inc42.com/features/the-missing-key-in-indias-toy-story/",
+   "source": "Inc42",
+   "published": "2026-12-22T05:30:46+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "The Missing Key In India\u2019s",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "55b8352dfdf4",
+   "title": "Shopify launches Shell app for AI agents to build custom merchant software",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZi01dV8xZjJJUUNOSENDQUM4eV9oRjdXRWFKaG5rNThVREVIb3hMejdQWTJxdlBacGhGR0g0WUtkX0l2SW9lOThtR3VEN2Rac09ZN2RxYm9Ibl84MDdjUU1nRlB0MVkzeU4tN25FczlQdUlHWXg1Y282YmwtMWZvWEl2N1BaRThKcmt1QVpJNlprSXJ3eHlBMldPZGc1X2NaRGNGU2pUX0RLOS14VFctYVVVM3lhYVgzMWfSAb8BQVVfeXFMUGptcUttdkdETm15ZTV3TmlwNVpwWnc3TXIxemdjZXlXTWdENlBEWXRBb19nR0NrbEw3UHJVMXZweURuZ0xuUE40NGg0RlluR0M4bjMyN1VkT1ZhX1RzeG9LQVNSdzVXSzIzUUlEajFMcE55bzJCUEJPZnZHY0ozd3ljX2NRSXFxZG5kS09mT3Q1VHNQcTNWNnVTa3FjaVJWX1h3NGx2TUo2UWdvck0wVnRpQzdaSEFfUzdOUnVLT0U?oc=5",
+   "source": "TechGig",
+   "published": "2026-12-22T05:03:45+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Shopify",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "e4602ee33efb",
+   "title": "In 2027, India\u2019s fintech hopefuls must prove they\u2019re worth backing",
+   "url": "https://www.livemint.com/companies/start-ups/in-2027-india-s-fintech-hopefuls-must-prove-they-re-worth-backing-11796925188670.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-22T05:00:13+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "In",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "9a87ddb49961",
+   "title": "Japan\u2019s Marubeni, Mt K Kapital launch $450 million India real estate fund",
+   "url": "https://www.livemint.com/companies/marubeni-mt-k-kapital-450-million-india-real-estate-fund-11797912368223.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-22T04:58:09+00:00",
+   "score": 81,
+   "category": "launch",
+   "company": "Japan\u2019s Marubeni Mt K Kapital",
+   "amount": "$450 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline",
+    "$450 million"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "359b09b072b0",
+   "title": "GIC-backed holding co of Bandhan Bank eyes 2027 IPO after pausing stake sale",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2ZmcGVsVVFtNU1KWHk0U3V3a2pHcjlqZF9MNHVXY3Z6OEI3bjhhLXprMnhBNUl3T0ZmZFlNOURzRUZpRDJ0dVh0Rmp5WXpXZlVyVmswSHc0bm1NYzQxYkFDWXhEVU1tc1dpaEE2anA3RWJDRzc4OHhVNGpkN3M3YU12WVRoNGV1THFkT0pKTTg4YTRhYjNzR0lxQUJKc1RaS1HSAaoBQVVfeXFMT2J5NEUzd0thc0lIU01tWGtZUXUxdGNTazMyT1NOQldnY3dlYmFjN2g3WV8ya2pTeGMxcDBudkxxYTd0N1pKQTFrQUNjT1VfTUkwakxMcDJxX2NqZ2p3TDczZDMtblE5SW9fU2RQSW0tYWJYMVZYRjViYUR1a1haMndjcEJ6WExobG0xU0F4cWRUUkw0UEducmU3djZqb3RISnBmbXBCNUYxX0E?oc=5",
+   "source": "VCCircle",
+   "published": "2026-12-22T04:56:09+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "GIC-backed",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "5f141eca5e04",
+   "title": "Acko files draft papers for IPO with Rs 1,250 Cr fresh issue",
+   "url": "https://yourstory.com/2026/12/acko-files-draft-papers-for-ipo-with-rs-1250-crore-fresh-issue",
+   "source": "YourStory",
+   "published": "2026-12-22T04:43:52+00:00",
+   "score": 40,
+   "category": "other",
+   "company": "Acko",
+   "amount": "Rs1,250 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs1,250 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "8e59eeb075ff",
+   "title": "India's deeptech startups draw bigger seed checks, face follow-on hurdles",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM3FhRVo0cjRlY3duNktHVlNrQkduZ3J4RFNGUVVoazZVSG83WFVOUjFSN0xLY3dpaHVQMkZnR015N2VBT05uZFY0TDBYemZHeTloUG1EYlZYUmR6MnFIbGdfeDhIUXBUYXdNa0JxcDA1eUtRNkdqQ19fNXBWWlRZZEdoQktBRUlteXBJN2J5YmJfYkt4M2dFQnNCYnVMWWl1U2dPVjRRdUxFdG44c241VXNpYk5OWlBORUNz?oc=5",
+   "source": "NewsBytes",
+   "published": "2026-12-22T04:43:49+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "Seed",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Seed",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "0d98281ab61f",
+   "title": "Akasa Air considering adding widebody aircraft to its fleet, CEO says India\u2019s youngest airline could IPO before 2030",
+   "url": "https://www.livemint.com/companies/news/akasa-air-considering-adding-widebody-aircraft-to-its-fleet-ceo-says-india-s-youngest-airline-could-ipo-before-2030-11797913819479.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-22T04:40:50+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "Akasa Air",
+   "amount": "",
+   "stage": "",
+   "founders": [
+    {
+     "name": "Vinay Dube",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "fcf7c198c93b",
+   "title": "Amazon-Backed Acko Files DRHP For \u20b91,250 Cr Fresh Issue",
+   "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
+   "source": "Inc42",
+   "published": "2026-12-22T04:32:41+00:00",
+   "score": 42,
+   "category": "other",
+   "company": "Amazon-Backed Acko Files DRHP For",
+   "amount": "\u20b91,250 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b91,250 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "14e96960a6f5",
+   "title": "KKR, Accel, A91: Inside The Biggest Startup IPO Paydays Of 2026",
+   "url": "https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/",
+   "source": "Inc42",
+   "published": "2026-12-22T04:30:22+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "KKR Accel A91: Inside The",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "6005b95366ff",
+   "title": "Traya raises \u20b9500 crore from Verlinvest at \u20b93,200 crore valuation",
+   "url": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-22T04:10:55+00:00",
+   "score": 78,
+   "category": "funding",
+   "company": "Traya",
+   "amount": "\u20b93,200 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "\u20b93,200 crore"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "e0105b0fe782",
+   "title": "SpaceX launches Starship in bid for first full rocket recovery",
+   "url": "https://economictimes.indiatimes.com/tech/technology/spacex-launches-starship-in-bid-for-first-full-rocket-recovery/articleshow/136938808.cms",
+   "source": "ET Tech",
+   "published": "2026-12-22T04:07:17+00:00",
+   "score": 65,
+   "category": "launch",
+   "company": "SpaceX",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
   {
    "id": "965e14e183a2",
    "title": "TN space-tech startups get Rs 5.3-cr booster shot",
@@ -4957,77 +5730,6 @@
    "alerted": true
   },
   {
-   "id": "6fd7739ec1c1",
-   "title": "Moody\u2019s Cuts Ola Consumer\u2019s Rating To Lowest Grade After $66 Mn Loan Default",
-   "url": "https://inc42.com/buzz/moodys-cuts-ola-consumers-rating-to-lowest-grade-after-66-mn-loan-default/",
-   "source": "Inc42",
-   "published": "2026-12-18T05:36:36+00:00",
-   "score": 42,
-   "category": "other",
-   "company": "Moody\u2019s Cuts Ola Consumer\u2019s Rating",
-   "amount": "$66 Mn",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "$66 Mn"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "99af26186d5a",
-   "title": "OYO parent PRISM shares list at 3.85% premium to IPO price",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0RmV1NvYVZpeHBYaWxTcUthaDI0UUdiMDBPUmNkRlNFVHpHTnhMY3pwWHlCZ2NYWE5oZW5sUTlJSEFVaHJNMHZFY3NVay1ET2w4dGF3RHR0MEwxdHhNdUpwbXlpNVhqUEQyQXJCeGJGVkRiUFcyaEgxTFY1eHhreHRDQTNvX3ZNUGp3dk85SnNOS1ZNWkHSAZYBQVVfeXFMTVNEZldTb2FWaXhwWGlsU3FLYWgyNFFHYjAwT1JjZEZTRVR6R054TGN6cFh5QmdjWFhOaGVubFE5SUhBVWhyTTB2RWNzVWstRE9sOHRhd0R0dDBMMXR4TXVKcG15aTVYalBEMkFyQnhiRlZEYlBXMmhIMUxWNXh4a3h0Q0Ezb192TVBqd3ZPOUpzTktWTVpB?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-18T05:35:21+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "OYO",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "e736d489ac77",
-   "title": "L Catterton leads Rs 330 Cr Series C round in supply chain startup Prozo",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM1pMV1ozSnc2d3NuVVZVTTE5TEViVXlCd2Z3RGxNbTJqeWdlMTJrMC0zUnlmZUloYW5wZ01mNzlNSTV2THVLaDAwd1FfNFVZWXZncy1yNTV1T3l6d0djdjByMXhNLVpfYjVsNmtWdWVXZ3B2cUFhRURyelR4eGpCQnRBZ093WXB1WmN4M3prbXowOW9pOVc3Nmw1bC1LSmFKRnFLUUJVUHcxdDDSAasBQVVfeXFMTjNaTFdaM0p3NndzblVWVU0xOUxFYlV5Qndmd0RsTW0yanlnZTEyazAtM1J5ZmVJaGFucGdNZjc5TUk1dkx1S2gwMHdRXzRVWVl2Z3MtcjU1dU95endHY3YwcjF4TS1aX2I1bDZrVnVlV2dwdnFBYUVEcnpUeHhqQkJ0QWdPd1lwdVpjeDN6a216MDlvaTlXNzZsNWwtS0phSkZxS1FCVVB3MXQw?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-18T05:28:09+00:00",
-   "score": 40,
-   "category": "other",
-   "company": "L Catterton",
-   "amount": "Rs330 Cr",
-   "stage": "Series C",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "Rs330 Cr",
-    "Series C"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "517798c225ed",
-   "title": "Founder ownership in Indian unicorns rises to 8-year high | Median founder stake rose for 2nd straight year | Inshorts",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXlPRG1YSXh6dEV4TEJOVUw1WFp4R0puNk5IS3lRY2lBT2RGOTI3LUVRLURpUXJ5Z1BtMTdYMlhIUlV6LWtjSkZvRjZQUkJpaGFYdWtqVDJYQVR1Vm5JSjNiVm5SVzVtVlJrczkzd21PY3lNbE8yU2hRRjJqQWgzczZNVjY3RE5mMjFxLTI2dGJsdEtvSXZ4THlkQ3ZZbl9ORkHSAacBQVVfeXFMTTh0OVcyMFpRd0FWclNldW9HQkRFSGFScU5BalM1YmhVVDdSbUY5Z3hlYThRc25UMXVQOUNEN3Y3UHZHeUNQSUxFcUg2SVdvREFIRHFsMGNIZWZtYk1UaE1LWUU3UDZXckJKM295UjJfaFlwUU1HazdsQzBpaXNwMnVOQkNRak5yYzN4S3R4QXhZX1FWRHR3TGlkWlpxS3YxcEhiMTI5VDA?oc=5",
-   "source": "Inshorts",
-   "published": "2026-12-18T05:27:10+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Founder",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "2f92caaefde0",
    "title": "\u2018Not For Sale\u2019: Cashfree Rejects Reports Of Paytm Acquisition Talks",
    "url": "https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/",
@@ -5083,93 +5785,6 @@
    "alerted": true
   },
   {
-   "id": "456c16030426",
-   "title": "India's HealthTech Year in Review 2026: Startup Launches, Funding, Partnerships & Innovation Bets",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2lpbWVaeDRza3FUdHAtZVdYOEZacFJvQXg1R2IyaGNmdGNIenB1cnR5TVdYM05NMmxUcXRfUFlBeU5MYXRmTVAxZ2xsVmM2QU1TeEVSdHdQTmtoQkprNFpBNl9pY29OTDVSRGZiZm5TdmpjZUxQN21SQTZPTVIzQnJZYURqMTkyODBRZW9ueDFmY1hvX1NPWmdIbW1HcjRSN1RfV1RXTlVDYkFpNDlWTThWMm8xZG1GWVJYOUd2d1FaWEFw?oc=5",
-   "source": "Digital Health News",
-   "published": "2026-12-18T04:53:00+00:00",
-   "score": 18,
-   "category": "launch",
-   "company": "Year",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "listicle/opinion"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "7190a45868f1",
-   "title": "Adani in talks with IndiGo co-founder Gangwal over airline venture",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOXVhc1NCdEptRlF0eXhRZnJDTU1fNm5ubHh0Vl9FVC1tV2E0dUNCVlZkaGdPeFppOVVRcEotS0RhakhLeUh5RTR1OFQ4VkNtQ3hCcEdQSE03bkNjMmQ2bEpHUlZOOHB3eGpaVnBuZS1KdFB5aGdEeW9hSUhWTVNBeWNMR2VSaUtqdHV1Q05mbkYycFdj0gGcAUFVX3lxTFAwVzJ0TUpvNHhoMms0WDNkQi1lNlpuQmRWRFNXRFcxZVc5V1BWV1hHNU1iSFFQZGFQVHBTd0t1MmotckxoZW83dzVoejV0QUpqTUpybzl0NWZrYVZVTmxjdFVsNHJEOEZFUGhnU3ZibkRkaHpLZWY5TEV1eGF6anJ1ZjMxUk5QWW8weU1yRi0yc2U5TmRUVWhDcUxONQ?oc=5",
-   "source": "VCCircle",
-   "published": "2026-12-18T04:52:27+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Adani",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "5d3bc01b95de",
-   "title": "Belgium's Incofin gets commitment from returning LP for second India fund",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUp0RmczcXplTVhiektfdnN1YnRrVGpTMFcxYlFRSzhuYktyYXhIR2VWMHNySTRJN0xDWi1waWlCNVZ6a0ZKdXA1MVQwRkloTGNwZ212dUpqTmk3cUJFVXlHdjBadEpVbElDSEdMY1hsZm1RbHB5Z0hNdDNZb2dJVnBJZTJ2UXp2dWFBTkVhT19ucWhTYXNIbGRBa0hkd9IBpgFBVV95cUxQR3JFemRFYW9SZVpQRXdmUmhCR2pZQS1sOXBpM1MtaENMcVpLdm4wX1R1ZU1tSjVxd2ZvUmQ3QUx4V2JlcmR3Qk9fSTVMWlZOMU1VUG1mTVdieGZ1SUppRlNkQ3BLYkhKMEROTzJtZjNTU1kzMFZobDJYNVZFaDlEQnlER3NYY2RvWjByVlNpVUJ2bG1rbkZKWVYwYWR5TUtFSFpyV2lR?oc=5",
-   "source": "VCCircle",
-   "published": "2026-12-18T04:52:25+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Belgium's Incofin",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "59f354880cd2",
-   "title": "Atomberg surges in stock market debut but Oyo makes a slow start",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdkFQY3YzMjNkbU5JUHJYdkI4bGIzYkNFUnMxRUJhZ3lHc3VSQjdLNWhDZ0dHQktkV3pkY01wQjBuMVNaOHNQWU1jRmtCS2J1eTlNbzJvLU5heUZvTkVGWnNqTnY4ZWZDVjhiUXd4VzhsTTJ0akc4Z2ZCcmtDS2RSbWdJeXVYcDNRbXZITU52cGdhd9IBmgFBVV95cUxNUy1YdGhSZVktN0pJSFVyRWhJU2hndmxLMU5NYXpudzIxVDBZd2dmSkdEbDhpV0xuSjE5aTlWbkxvOXJIWXVuUXRISndNTm1YQlVwMG9zY3FUVm5IdzZ0QTYtM05wbG5nZ29IQzVQV1plWTlBaUdNc1lyMHF5eXZGRG8yOFR6LXZJQVg1MTBqeFhNYUpIQ3RzLXd3?oc=5",
-   "source": "VCCircle",
-   "published": "2026-12-18T04:48:30+00:00",
-   "score": 28,
-   "category": "launch",
-   "company": "Atomberg",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "markets story"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "afb583c45d14",
-   "title": "Mirae Asset Venture\u2019s Puneet Kumar on new fund, investing themes and India strategy",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWRWS19HTVhlMWxfLV84cEwtNTlBcUw5clQ4NDBiR2JyLTNBY2ZzdXd4US11WGR4NFZOalZmcEhBaTNnZ005MUFyVlp0VVVSS1YtSFV2ekE2aXVFZklLRE9SZHlqbVJ2OWlIVXFjWk5NNllxMnREc1FFNE5ESUpab1JtTXdJSExGcXZCaVR1SS1GQzBoU2djYWFGTERNR1Q5MjdDWtIBrAFBVV95cUxOcHZOMkFsWldMdWNBcWVNS1V4MWlDMElzOU5sU19qTDZ3UnVnMlFYRDFsMzdYYWw4ZVQwOWFOd2ZzUk5ZbHU2Y3NOT094RUlMX1dlWDR5S19UZzZXeEVxM2hDZW9fOXhkN1Zid1dlQ1FvSlVQVmdWaUFKQm1qT2FUZWc3dHBHQy13alFCd2RKODcwR21qdC1LdFBmS1U4c1piQXROZ3F3ZGNnWWpY?oc=5",
-   "source": "VCCircle",
-   "published": "2026-12-18T04:38:20+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Mirae Asset Venture\u2019s Puneet Kumar",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "7f0177fd7952",
    "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWZvbEdKS1hCa3NDYUViSHZzT05xSzVDaUJOblRHd3hMV0Vhb3RkOGJCN3pYZGpVTGpyZWg1TGVtRVA4XzllOFExSHV6NjIwRzRmUlVidHlxTHQ2cUxmSnRFQ0QwOGxFTEc3UktSZDBLbEx3Nmp3OUdTbHY3WFJzdXZkWjAyZUk?oc=5",
@@ -5186,75 +5801,6 @@
     "$17 M"
    ],
    "alerted": true
-  },
-  {
-   "id": "0912103203ec",
-   "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
-   "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
-   "source": "Inc42",
-   "published": "2026-12-18T04:30:33+00:00",
-   "score": 26,
-   "category": "launch",
-   "company": "Atomberg Lists At",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch",
-    "markets story"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "cfc33c952e19",
-   "title": "Beating inflation by 5 percentage points: Inside Dinesh Hinduja Family Office\u2019s playbook",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUG1EcGJfNmh4MDE0ZHl2SzlXeGJQZjdwSTJKXzRrR0pmeG40YUFkOHAtdnREdjU2M29BcHh4ZGFmdWxMWDdYZXd2U0NDRjdCOXdkTlpFaWt1b2dyWVJ3MVZPN2JwZWVrNGhHRzBwSFdPel9aazJXRElOUk5jTUNsZEE2LWU0QXJZYVAtNWJsbXBRT3FFRGpoZzVXNS1GR2lycXprMGdnOEZIQWNuTDJVVNIBuAFBVV95cUxNS3FvdHJzbncyaFJ2eHJvYmppeGJzUXA3Y0NJckVSVHdNbll5WEg3ZUNGa3ZiU3RhOXcyNWk0cVIxN2xBR21YWnkxMURlcjM0ZEsxQm1fLUNGaTRoS1BVblF4WnVBTEpfUlFDRE1Mcl9hZTQybHRwNmtyZ0l2ODlhMmZhc0ZkYVZDek1rQVFqTk9IaXZKLWd1a2xoYzAzeTdVckpEWHZORVBRMG85bXgzMlBVTzF2R2Jm?oc=5",
-   "source": "VCCircle",
-   "published": "2026-12-18T04:26:34+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Beating",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "4f9209d5425f",
-   "title": "Special Newsletter: 6 Talking Points\u2014November Edition",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwLS1hbnU0NmRZUi1KVG4yUmtGdHlsOE1DM0d3bVVxT00waWtMd2xnV0FnWERsS0NVSFpHTUM5U2N5aktYeTJHYWdMN0VCcnBVZEI5VUpYbW5VOGxub25FS3J4UXl0NHdsWjh6ZENYSjVoRVY4N2ZBWDNBSmxuams?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-18T04:04:12+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Special Newsletter:",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "87a780fc1b1d",
-   "title": "Five takeaways from US commerce chief Howard Lutnick's Senate hearing on Nvidia, chips",
-   "url": "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms",
-   "source": "ET Tech",
-   "published": "2026-12-18T03:58:48+00:00",
-   "score": 20,
-   "category": "other",
-   "company": "Five",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "db59d78f7d7f",
@@ -5292,45 +5838,6 @@
    "alerted": true
   },
   {
-   "id": "2eb23d3b1220",
-   "title": "HDFC AMC joins institutional rush to tap India's private credit market",
-   "url": "https://www.livemint.com/companies/news/hdfc-mutual-fund-amc-india-private-credit-11797508241813.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-18T01:42:41.786599+00:00",
-   "score": 28,
-   "category": "other",
-   "company": "HDFC AMC",
-   "amount": "",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Navneet Munot",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "437c17a28761",
-   "title": "No slots, no response: foreign airlines cry foul over Adani's Mumbai airport silence",
-   "url": "https://www.livemint.com/companies/news/adani-navi-mumbai-airport-foreign-airlines-flights-slots-11797516449780.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-18T01:42:41.786508+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "No",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "bae8cc82ca41",
    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1NmS0hseXZ6dEVrUUljWUN6Y3dfWVBKS1BUVDdXTGNUWjRLUUx3bkxaQWpzQzc2cmRfT3JMVVN6emtJeXEweGMwZHB5eXpKVHdDSWlfVGQ1Vk5sMHVuVEVtQ09ZeW4xNjdsMjB4R3lzdnN1S2xMSkQ3NmUwaXZNY2xkdnA1WnI2c2dMblc3eVB4cXlhY2xoTWVVcXd6NWZ1YVIyRWh4SjVQc0pWQzktS0ZuMzYtUU9fS2VBaTdxRi1TTlp6elZmY0YxT2h5Zl9YVzk0RHBVNGJzWjJVa2c?oc=5",
@@ -5346,23 +5853,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "ac7228992489",
-   "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXNESENDZ1pmZXRUSXlOVTU3X3BtbmJTajVBVllvODVFRXlmaGRQOWM2elFOdUpTZWR0Y1ZvaTVvOW8tSWppa1VkeVhtOEVwNFFkS0hlcjgybmVjRzlJMmhFQXFodjBwRWpkM0hLTjNfd1oxVlZDeVVDeko3aDVSOXVGNUY1T3FuMU5hWU1ERGY3WkJ2c3pXT1g2YXE?oc=5",
-   "source": "TechCrunch",
-   "published": "2026-12-18T01:02:00+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "India\u2019s",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "29b8c954a860",
@@ -5400,23 +5890,6 @@
    "alerted": true
   },
   {
-   "id": "26cfed9ed472",
-   "title": "Symbio Generics India Pvt Ltd",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OMTM1OVM0QldKZmY5NGpJQ0pLOFBPVGlpZmNOYjVBNURKSjFXS2FNbFlsYWYtdVQ4U0M3d2Nqc0tkWURWcTdwRU1JVXhJZnZjbnRnb0RCdWF2VE1YMUJaZWVmWjg3R3RYZlE?oc=5",
-   "source": "VCCircle",
-   "published": "2026-12-17T23:08:43+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Symbio Generics India Pvt Ltd",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "fde492212da2",
    "title": "Anthropic rolls out dictation tool for desktop, expands language support",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/articleshow/136832062.cms",
@@ -5432,57 +5905,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "c50527b5af0c",
-   "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply: The Information",
-   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-the-information/articleshow/136832030.cms",
-   "source": "ET Tech",
-   "published": "2026-12-17T19:10:38+00:00",
-   "score": 20,
-   "category": "other",
-   "company": "Microsoft",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "f9813ab91efc",
-   "title": "Nvidia proposes revenue sharing terms of new business model: Bloomberg News",
-   "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-proposes-revenue-sharing-terms-of-new-business-model-bloomberg-news/articleshow/136831997.cms",
-   "source": "ET Tech",
-   "published": "2026-12-17T19:08:39+00:00",
-   "score": 20,
-   "category": "other",
-   "company": "Nvidia",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "e5c5514dfef5",
-   "title": "The words that made tech in 2026",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmk5ZWpQS2JBTFJwOFN2VzE0aGEydnhnTkRSTkZwdGZZOG00eXNacTFXcWw0b2psVmNxNGU0ZnhDcmJrTld4MG5nR3FBcEV1U1JjN3RSOENuTUQyWHZ0VjIxUDI4VFZVRk1YeXdJV0MtUE9tYVVaUG9SdGNCTF9Wa2hmOUdjWlFjZHJzZXhBZWdMTmtVQi0w0gGkAUFVX3lxTE4yX0NQMTFYclhFNWVQWmFuYlhnS24xQjVha0dRTlE1UURZTXphWThLZ3hkOTdTOG9fUmNhVEY2MFJDMmcwVk5QQnQyN1ZaeHhMSVdFajBKNXotTTUyT2laZ0FPcVhjNGpaY1c5NDgtb2kzakNYdkJCSzkxLWZBSjdfbVVrNkVGMEIyUE1YRERnLWh0M3AzMFBEaFAxOUNZQUZSa3k3?oc=5",
-   "source": "The New Indian Express",
-   "published": "2026-12-17T19:01:09+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "The",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "4545aa14ead2",
@@ -5517,24 +5939,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "782e04366f84",
-   "title": "US appeals court overturns $525 million patent verdict against Amazon",
-   "url": "https://economictimes.indiatimes.com/tech/technology/us-appeals-court-overturns-525-million-patent-verdict-against-amazon/articleshow/136828889.cms",
-   "source": "ET Tech",
-   "published": "2026-12-17T17:06:52+00:00",
-   "score": 38,
-   "category": "other",
-   "company": "US",
-   "amount": "$525 million",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "$525 million"
-   ],
-   "alerted": false
   },
   {
    "id": "74486d9b3df2",
@@ -5572,64 +5976,6 @@
    "alerted": true
   },
   {
-   "id": "b978988e1119",
-   "title": "Inside Groww\u2019s AI Plan: CTO Neeraj Singh On Building Within SEBI\u2019s Lines",
-   "url": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/",
-   "source": "Inc42",
-   "published": "2026-12-17T16:39:47+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Inside Groww\u2019s AI Plan: CTO",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "a652a70497a6",
-   "title": "Noida startup spends \u20b91.5 lakh on Delhi Comic Con stall, clocks \u20b92.5 lakh sales \u2014 founder\u2019s blunt tip for Indian brands",
-   "url": "https://www.livemint.com/companies/news/noida-startup-spends-1-5-lakh-on-delhi-comic-con-stall-clocks-2-5-lakh-sales-founder-s-blunt-tip-for-indian-brands-11797523241434.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-17T16:31:32+00:00",
-   "score": 29,
-   "category": "other",
-   "company": "Noida",
-   "amount": "\u20b92.5 lakh",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Anany Shukla",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "no clear event",
-    "\u20b92.5 lakh"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "1f34d6dfbd80",
-   "title": "[Update] Fibe Ends Debut Session 8% Above IPO Price On NSE",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSzhGdlc5dS1LSXl3cHF3NkRUdWI5R2ZXV1BIMWdLeXBjaEhKdDBNMEllN2Vmd3pmT3NiLXNpNVBJTzkxY2RKbEY5eU1QLWkzMnNhM3BFNFcwdHQ5ZVpfMFlNUFBfdWY3RC1LZXYzc3Q3eXVtbjdVYnl4U05xOW5Fc2lIMGNDY2RUMllXM2JIZm9aTHhiUlE?oc=5",
-   "source": "Inc42",
-   "published": "2026-12-17T16:24:39+00:00",
-   "score": 51,
-   "category": "launch",
-   "company": "",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "no company named"
-   ],
-   "alerted": false
-  },
-  {
    "id": "343157676c0c",
    "title": "Vijay Deverakonda-backed Unhype sells 75,000 skincare units in two months, launches third routine",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTZvM1dJam8yY09IVXdIR01qaFZLQUpZNUFKdHZibTBzamsxUDhUcGRBVFN6WjU1SlNfUlg3WFlheFdwbE5ZNzVucElfaDRQTUJqdVJQU1lpSzVYY1VnZHV0Y0pvRlBKZ01BUXgyU3ZaT29UbVJvejh5RE1QTU0wYzBQUnRvQTUtdF9IeHk4U1NWODAzQzlxRkZ4WThZQUw2ZWU3bDZqTXY0c0Rhc0NadWpyUjctN1hrdGFHSV9XVlhqNnFfTUNrRzFkdGVCMnRBejFPdEFaRzZkSnowN0xqRThEa0k0MVJkYlJuNGZFS2RBYWNkUjR3M25jUG80Y2psa3fSAYcCQVVfeXFMTm5MWktBZWRJTTIyU19pWG1OeVR0MGZNYlo4N1lvOXVybjdkQkZDZldZeW9BMUZOVmVCczIxa05FUzFNZ0VJQ25GR0s5ZmdRMElUend2dUNkbUd2LWFtRG5VbVc5TGhZelJ0X2JlcGxUY0k3WEpZTnZ4cDZfZnNOTS1kelo3WWZrVmNMUVpGMVMyM3NYUEFIaUJMY1hnQTNxc1pBc3htVlQxcmEtaUdKb3VYVVQ1emtjcGptU0FYaF9tSHlzcElDYUZHUkpudXRfcTcySkluY0hTQUR4a2I4RzdOYkdOQTZKR0xBWktVbXdnWUtfaDRpTkdINXZaQTVZMzB3bnU1UUU?oc=5",
@@ -5645,129 +5991,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "5ce3f56d0f8a",
-   "title": "Zostel\u2019s unfinished OYO deal returns to court a day before PRISM\u2019s \u20b93,350 crore IPO listing",
-   "url": "https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-17T16:03:25+00:00",
-   "score": 36,
-   "category": "other",
-   "company": "Zostel\u2019s",
-   "amount": "\u20b93,350 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "\u20b93,350 crore"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "8abe91f171b8",
-   "title": "Can Yatra Take ixigo The Extra Mile?",
-   "url": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/",
-   "source": "Inc42",
-   "published": "2026-12-17T15:57:20+00:00",
-   "score": 12,
-   "category": "other",
-   "company": "Can Yatra Take",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "question headline"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "2241c2c0a102",
-   "title": "TikTok fined $2 billion as EU targets features that keep users scrolling",
-   "url": "https://economictimes.indiatimes.com/tech/technology/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling/articleshow/136827251.cms",
-   "source": "ET Tech",
-   "published": "2026-12-17T15:52:57+00:00",
-   "score": 38,
-   "category": "other",
-   "company": "TikTok",
-   "amount": "$2 billion",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "$2 billion"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "fd430f80a556",
-   "title": "52",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DQUpTSHlvTURLTHNpLWFFYk5INGowYnY4OGVndWZEb3ZaZ25VcGNfOGhMRG1XQkNwN1pxYnd1YTVfTklMeWhVS1VlZml2ckY0amE1dXNtUUFMVnpCczJTMGNMSFQ?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-17T15:50:31+00:00",
-   "score": 6,
-   "category": "other",
-   "company": "",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "no company named"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "be646b556d1f",
-   "title": "India-EU FTA opens new opportunities for joint innovation in AI, chips, quantum tech \u2014 Nasscom",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2R4SmJZVzZwdEI0NUZaSGp0WUcxNUhnMV8tTm53SjJiS1UwLV9pWXp4Q05ERU5JUlQ3WDgtbWdOcFd5UVNpRGhLWWl4MjlwVTl6ajB6UW82SGY5VVJMeDVUcXlwMzJKSXpheS1HY19EWVBGNlVBRDcxd3hGSklDajBPelUybzJwcklOTDNQSWRZbTk2YkllU1g4dDloeFZjY0FYRjZkYkkxYy1Vdy1rV2wtbkF0NXMxUG5Qb2FSajNIYUhlVjA4?oc=5",
-   "source": "Eastern Mirror",
-   "published": "2026-12-17T15:11:15+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "India-EU FTA",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "68ee71057d49",
-   "title": "SpaceX veteran has an eye on Mars",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpMZ2dFeGg0X0syMkIzSG5yTVJBZUNnRFBRblA2T2g0X3B4emlNTG1IZ3JZTGxVOFdyYVhvLTh2LVdpTEJDRWVTakVXR2hrUG5Wc3M2VEhLZlYtTExDRFlhNDlBSlJiV0h5QTk0aWRWQ20wVVpCckkzUTc4c1docWFKQno0bTZ1OEI3alowX1p6TFJDSk5MTg?oc=5",
-   "source": "Magzter",
-   "published": "2026-12-17T15:07:49+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "SpaceX",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "a768d0126acb",
-   "title": "Dream11 to relaunch as AI-powered sports platform in January",
-   "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
-   "source": "YourStory",
-   "published": "2026-12-17T15:01:50+00:00",
-   "score": 22,
-   "category": "other",
-   "company": "Dream11",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "c4929e19bc00",
@@ -5845,41 +6068,6 @@
    "alerted": true
   },
   {
-   "id": "438c8ae8265f",
-   "title": "Beyond Solar: Where India\u2019s Cleantech Money Will Flow In 2027",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ3JSb2xkak5kZDdUaDFIdlVOaWJ6d0hrckZHRDdPWG5uMkg2TnlJdVNHUzFyU21XbFdzbi11SUtWNGZRYXM1blJwTDVsUGVrWTJjaG5RMFI4UjZZS1N4enUteWdaSFNFN2NvMTFaRzkycWpQUXBxWWJZQ3BCZVFXY2FvUlJUcXBjbTVROGR1eEY?oc=5",
-   "source": "Inc42",
-   "published": "2026-12-17T13:30:59+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "Beyond Solar: Where India\u2019s Cleantech",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "11602ee8bc0b",
-   "title": "82% of Indian Organisations Report Higher Storage Costs Amid NAND Flash Price Hikes, Finds Dell-IDC Study",
-   "url": "https://economictimes.indiatimes.com/tech/internet/82-of-indian-organisations-report-higher-storage-costs-amid-nand-flash-price-hikes-finds-dell-idc-study/articleshow/136823330.cms",
-   "source": "ET Tech",
-   "published": "2026-12-17T13:29:22+00:00",
-   "score": 13,
-   "category": "other",
-   "company": "",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "no company named"
-   ],
-   "alerted": false
-  },
-  {
    "id": "69c6ecbc2553",
    "title": "Nothing Joins Smartphone Price Hike Wave, Raises Rates By \u20b92,000",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRlo2cDBFdGxTQjdaSTUzdDYwTVdBRWVkMWY3bElFYV9JRWNuQ3R1dlRyc09pQjRxcGh2NjhTdjJkbVFHOTEyNnhNeWRsZXNrT0xkUjU5Ry1YN1YxUWlvSXdvVEdHMlo4cDcyZHg4MTMzY0pFUkRVckRuYVhQdk1CR2VaZW5NRjlocDlDc1MzOUwyLVpSOS1sYnln?oc=5",
@@ -5895,116 +6083,6 @@
     "funding in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "a2b8b28c7579",
-   "title": "Now, Bank Of Baroda Users Face Net Banking, App Glitches",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkx4by1lNWhQTW5zZFJoM1hKbDVhVFV2MEdhN0pfdGVydWRneDJLNjBHTjlmZTVJZ1lldXNKTVhDTEh2a0VIekdlSWVqQjhKaDJEUHZweVJFTDJlQy1idkVKSHE3Z3BLVmI3OVB4N1VidXN1ekQ4dkw1eUdEbFJCYklsMlg?oc=5",
-   "source": "Inc42",
-   "published": "2026-12-17T13:25:37+00:00",
-   "score": 23,
-   "category": "other",
-   "company": "Now Bank Of Baroda Users",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "f210ed0d0e80",
-   "title": "TVS family dispute: Will Venu Srinivasan block daughter Lakshmi Venu's share claim? What he told Madras HC",
-   "url": "https://www.livemint.com/companies/news/tvs-family-dispute-will-venu-srinivasan-block-daughter-lakshmi-venus-share-claim-what-he-told-madras-hc-11797511223664.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-17T13:25:36+00:00",
-   "score": 19,
-   "category": "other",
-   "company": "TVS",
-   "amount": "\u20b91 lakh",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "India only in body",
-    "no clear event",
-    "\u20b91 lakh"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "c725292d3b4a",
-   "title": "Aditya Vuchi on Patient Capital, Founder-Led Growth and the Future of India\u2019s Startup Ecosystem",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd25HR3NkdU5icGpocGhiTVlYOGdEeUt2Q1ZsY3R5bko0WG9MUU5ZSGNFTkxhMGxaUUpZUzF6VjlnUE1rUmdQbWRHX1ZMLUNnbjNoLWNhbmdyWGxCeVUwY21DSFZZRHhOU0NHX21ya3g4UERFR2lCSEZBLTlCU3lkMy10aUx4TzBnWmZEOWJacWdTZERKT0I0VE5OT01RMk9QaHFxQThuWC1hTEw3SFNXNWh6SzdLN1hUalVjTG9nT0o2eG5HZ1dwVDZLX18tR3F5SHdxZHk3bw?oc=5",
-   "source": "Indian Startup Times",
-   "published": "2026-12-17T13:24:32+00:00",
-   "score": 28,
-   "category": "other",
-   "company": "Aditya Vuchi",
-   "amount": "",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Patient Capital",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "c0db35d600e9",
-   "title": "Poland's Orlen hit by cyberattack, halts gas trading",
-   "url": "https://economictimes.indiatimes.com/tech/technology/polands-orlen-hit-by-cyberattack-halts-gas-trading/articleshow/136823019.cms",
-   "source": "ET Tech",
-   "published": "2026-12-17T13:18:47+00:00",
-   "score": 25,
-   "category": "other",
-   "company": "Poland's Orlen",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "7ea6fb679df1",
-   "title": "Will 2027 Bring Indian Gaming Back Into Play?",
-   "url": "https://inc42.com/features/will-2027-bring-indian-gaming-back-into-play/",
-   "source": "Inc42",
-   "published": "2026-12-17T13:14:56+00:00",
-   "score": 39,
-   "category": "expansion",
-   "company": "Will",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "expansion",
-    "question headline"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "466d9d9dd613",
-   "title": "Maryland, Bengaluru Bioinnovation Centre Sign MoU for Research, Startups",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNzRiTVV5ZWxMV2taOTVJTWE1WHhWQnRBTkFfaFJ4VnFPbkVCLTdkOXZObmtzS2I2WnpXcmFtVHlpeUZPTXNRN3B1NFR5VjZQU0pDc1VfcTZfYzBRbC1FY010bG9SZ08tSW5OOTZrMGFfREZneWV2LXFpdDdnYS11UXJmZTdlM1dFNGZvZ1otYUNIQ09FYlhuRkxLb2Y1VXo4WVZ5NmhtWkxYNGdSb3ljcUgzUi1MOEtxOU0zbDQ3Ty1XSVdocFZJSWQ2MW12MV9HRlHSAdcBQVVfeXFMUG9PVllPUzdTYnp2VHdpbDctSExkMkVPbUF4bzN5dUdSMWpucnZoMVhrMXBHV0ZsbFdVb2Y2cU9tRXNPTGlmODN1UGVhb3dCYU51UHF1a0VTcmNxekdkV3MyZXFxRXNSN25NdFFkbDh1aG5wcnM3MXo0Slg0MHQ2UUZnV2p5bDJHQkR1bGotOTZ1OG5oalZuVlJBRHRFR1gtbS1lbnI4V3N3U3lkTEtCdHdjN1ZSSlNFa2pzVHJTd0pNZEJyMUtfVmQ4SVVwemNQaEZjSWlUWWM?oc=5",
-   "source": "Deccan Chronicle",
-   "published": "2026-12-17T12:59:35+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Maryland Bengaluru Bioinnovation Centre Sign",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   },
   {
    "id": "f201c14e007f",
@@ -6025,40 +6103,6 @@
    "alerted": true
   },
   {
-   "id": "5a525220051d",
-   "title": "Microsoft 365 Sees Another Global Outage, Third Within A Week",
-   "url": "https://inc42.com/buzz/microsoft-365-sees-another-global-outage-third-within-a-week/",
-   "source": "Inc42",
-   "published": "2026-12-17T12:36:30+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Microsoft",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "2b675cab4b97",
-   "title": "Exclusive: Aakrit Vaish, Miten Sampat\u2019s Peercheque Hits Pause On New Investments After 34 Startup Bets",
-   "url": "https://inc42.com/buzz/aakrit-vaish-miten-sampats-peercheque-hits-pause-on-new-investments-after-34-startup-bets/",
-   "source": "Inc42",
-   "published": "2026-12-17T12:35:03+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Aakrit Vaish Miten Sampat\u2019s Peercheque",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
    "id": "bc07406c235f",
    "title": "Mozark Launches IndoorMark in India, Enabling Users to Measure and Rate Indoor Mobile and Wi-Fi Connectivity",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU0RhSF9oM0ZhdC16a3h1a3lwWVRYOHZEX1ZSWWhJTWFEUndNWUtBX1NtVDh6T0o3TkZySnRlWmM3c2xNU1BoR1RGTnNxbFBJU2RCZTk4RFhLODZRa1VTLUFmTkgwbU54ODdUX2ZWZFJXazlSbWY2Vmh1anZKa3RoZGwyLWh6emdqYzNnNlM5dHBwR04zS2xEMW9LZnE0YjFqdkJZTTVGTXJwdm1PTl9XeVh5ZGcwSHlXSUY2aEpMV3M2TW5TX1V1QWhXQlhheTl2MTdacENCN1M1dElU?oc=5",
@@ -6074,41 +6118,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "7bfcb8ae03ee",
-   "title": "GBA Naksha portal lets Bengaluru track road works",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZWkpIR3B1M3hLaGJ2ZkpuaDYyck9MbzcxamEwMTRoTmI1bnh5R3V1RVBtLUZGQTBGM1dZUkdyUVlmQi1rclZsUU5YZ0V0SEZESTZaSExpMGh2MlZVbmxOTEJyOWxtNUpGeXZpUmFCR3Vya01wZmJhWGJn?oc=5",
-   "source": "Urban Acres",
-   "published": "2026-12-17T12:15:45+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "GBA Naksha",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "ea52d60447de",
-   "title": "Indonesia\u2019s anti-scam centre returns Rp210.89 billion to fraud victims, blocks nearly 800,000 accounts",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNksweWNjUDU5b010SGxhUklTNWl0NXdpT21hZHFmN0NCclVQaDVzRGF5bHpoVVhBTFlVbGdBbFRiaVk4OU02ZXNJbUpqdTl4NDdpVzRpbERWQ3p2b0tkVVltMlBXN1dnMW9rSmZCdm5HLTNwdmcydmZwdFdpcThRY3kzUFVDVldOQS1Fa3h0OE9KcV91Y3UxU091ODZOdHgtY0FNbzdnQUJJbHFpUnpXTng4VkdVUThlYmZPZGdZRnFjWTMzWW1HWg?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-17T12:10:13+00:00",
-   "score": 36,
-   "category": "other",
-   "company": "Indonesia\u2019s",
-   "amount": "210.89 billion",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "210.89 billion"
-   ],
-   "alerted": false
   },
   {
    "id": "72a506f0dfab",

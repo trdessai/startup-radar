@@ -1,12 +1,46 @@
 {
- "generated_at": "2026-12-22T15:36:10.660678+00:00",
+ "generated_at": "2026-12-22T21:00:04.934639+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 42,
-  "fresh": 30,
-  "alerted": 8
+  "fetched": 8,
+  "fresh": 6,
+  "alerted": 1
  },
  "items": [
+  {
+   "id": "ea76294d53ab",
+   "title": "Indonesia's OJK launches portal to disclose listed companies' shareholding & market enforcement data",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODBkUEJiTFNCVlBMYmF1SUh1U1VRbzlmS3ZaR2VsVmQ4c3dJaVMxV1BmUWZoQXRlbnBRa0RfMmdqd19JVW1neUNsRlJkNjZVd2pJdXo3VUkwVV8zY0hpUHVIWG9OM2xNeUZ3NmVMTmUzdlFUUHJhY1h4M2V4TDBMc0gwYXNGVl9CODJKazM4aHRKbjZxckhQNXo5SWhfZlFrdWRmdmVIekRFdFdLaloyVENzMlduUWNJdXNLT0NJakh5Qjg?oc=5",
+   "source": "MediaNama",
+   "published": "2026-12-22T18:50:57+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Indonesia's OJK",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "500c0097455c",
+   "title": "Shoppers Stop opens fifth Noida store at Central Ikon, expands department store network across 75 cities",
+   "url": "https://www.livemint.com/companies/news/shoppers-stop-opens-fifth-noida-store-at-central-ikon-expands-department-store-network-across-75-cities-11797960677585.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-22T17:55:21+00:00",
+   "score": 48,
+   "category": "expansion",
+   "company": "Shoppers Stop",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "expansion in headline"
+   ],
+   "alerted": false
+  },
   {
    "id": "7deeedf4e3ac",
    "title": "WhatsApp AI Ban Faces India\u2019s Competition Watchdog",
@@ -7073,93 +7107,6 @@
    "reasons": [
     "funding in headline",
     "Rs65 Cr"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "a82d529c8dc3",
-   "title": "Ex-Tech Mahindra Execs\u2019 AI Venture humanizetech.ai Bags \u20b925 Cr",
-   "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
-   "source": "Inc42",
-   "published": "2026-12-15T19:20:42+00:00",
-   "score": 76,
-   "category": "funding",
-   "company": "Ex-Tech Mahindra Execs AI Venture",
-   "amount": "\u20b925 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "\u20b925 Cr"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "3c76b193f4ca",
-   "title": "Instamart exclusively launches Hot Wheels 1:43 collectible range across nine cities",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOGpENFR2OVowMkM4dXpJbkVTTWZFa1Q3N0xzbFgxV2RNQV9ncjYzMXpWdGFxXzZYSGhXLWZkdFhHYUxuLW1kYXhBdUk3UllyNGVfc0tBeGhnNGFCdFlabFdKNUJmdTZQU25jUk15Q181TDg1YVNub25CQmZGS29iTGJULXJkZTNQSUtxZmVNaXBwT0ozY0ZRT2E1Y3BhYnZXWG82bFRvY2NjUEtTNkhRVHB5d1p2WXQweU5PNFRCbkhGMkx5MVM5eDIwbVBYN2pZVzNsbG1tZEU2YnFqbGpiaS1pRUpQdUtQcEppQmd1TWNmeW1l0gH6AUFVX3lxTE5sZGRfczZySWdqaU1zQmpOWmU3Z09ibEV5S3V4UUctWjZQT21MLUVyZGZZOVdHd29JVXFNMUQ2cmpRNEt0NVNKOGU1dF9LVi1kWGtGUEJ2ZnRnRG8yWFBudnM1N0pKc0FSY09qRlVOVERNY2tOSjkzNFotQjVBalFIX3pqakVudExZZlBGQ2xPWTRIczJub1I3Y1p6LUNZbWY4WW9SYkhGWEM1bGdXdV91UVlQSnZNX09HYTNUSm5oUDdXaVo1SENERWZPbXBsOXctMmt3d3ZNTWxXVUNGa010eEwzUmZIVXl1LV95YTVDSDhUVTJkd1kyNHc?oc=5",
-   "source": "ET Retail",
-   "published": "2026-12-15T18:36:02+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Instamart",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "5bf566c9b2cf",
-   "title": "Yatra To Delist From Nasdaq After ixigo Acquisition",
-   "url": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/",
-   "source": "Inc42",
-   "published": "2026-12-15T18:27:54+00:00",
-   "score": 62,
-   "category": "acquisition",
-   "company": "Yatra To Delist From Nasdaq",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "acquisition in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "ef64cf3bd4f4",
-   "title": "The Face Shop Launches Wedding-Season Campaign with Actor Mahima Makwana, Highlights Rice & Ceramide Cream",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOERpeXhjX05wVzZBU2l5b1haWmp2SkhMNHlDS0lQQU53eW5SQUg4WWMwRkoyM2I0UWVmVVd5S1RUeTdhVDROVmh6aE1XcnVQZElNNDdwQTExb2tqbjVGVTBVenpSRmtkREE0aWpLZzB1VWFfajJPQWxxZVM3SU5nVk05MmZGaXlaaE14ZGZjNUd2cHZLVG5FakZKZEgtWXpTNWdzNUNleTVZVGVRR0xmQ3FmR1FjTV9nTHdjQks1dEJJQXZtdW43aXhWRE52OGNySldwMW1aZG5JaklF?oc=5",
-   "source": "Indian Startup Times",
-   "published": "2026-12-15T17:54:27+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "The Face Shop",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "e4c3bcdc9bd6",
-   "title": "Nykaa parent buys Deepika Padukone\u2019s skincare brand 82\u00b0E for \u20b940.4 crore",
-   "url": "https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-15T17:20:47+00:00",
-   "score": 66,
-   "category": "acquisition",
-   "company": "Nykaa",
-   "amount": "\u20b940.4 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "acquisition in headline",
-    "\u20b940.4 crore"
    ],
    "alerted": true
   }

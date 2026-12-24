@@ -1,12 +1,100 @@
 {
- "generated_at": "2026-12-24T14:12:29.832135+00:00",
+ "generated_at": "2026-12-24T19:59:20.456033+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 66,
-  "fresh": 50,
-  "alerted": 12
+  "fetched": 11,
+  "fresh": 8,
+  "alerted": 2
  },
  "items": [
+  {
+   "id": "aebf4d9cf0bf",
+   "title": "IIT Guwahati, NABARD launch ~$296K fund for Northeast India startups",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1VTd3lFM0tvUzhKbTd4eFJFQzJKZ3lucHlPSFljbm9tM1gwcG1IeDl1MFI1RVMwQ0JrdDBpQ3lBN2FKZ3ZYVnhCUkJadEhMSFV1aWJ4UFkwUlU3dlBYV1hWM1JzdFdxaDRWYmFBb1hiY09EMExEZXhicWgxUW12Q1BtRVRvV08xb1pJcXJ2OWc4WFlwcVhuSDlKQ3p2SnF2?oc=5",
+   "source": "Dealroom",
+   "published": "2026-12-24T18:30:58+00:00",
+   "score": 69,
+   "category": "launch",
+   "company": "IIT Guwahati NABARD",
+   "amount": "$296 K",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline",
+    "$296 K"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "ab9b7ec422cb",
+   "title": "Bengaluru medical edtech startup MedGurukul receives ElevenLabs startup grant",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXJONWU0bDkyZms4VGNFbjRvVmdoeTZwMW9uWjNkeElyb0hRcmt1eUNSdTJ6MlhpcGhvazBGM29BdkpFdGUzek1VazI0VUZWM3hNWlRrcW43bWVsOWljV1owWEZKQTFDc2FHOE43bmRES19RVHZfRTVSNFlSbUxEU2wxSHZpRXRBaXlRVHYtckxkdi1zZHFIZ1BWX0Y3cVljSVJKNXFMOHB6QlBmbWExaXUtYkpxbVJwZHI3bFNzWDQtY3VJcGtORQ?oc=5",
+   "source": "PropNewsTime",
+   "published": "2026-12-24T18:30:00+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Bengaluru",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "546fbbc27eab",
+   "title": "Online platforms must take responsibility for services and content on their platform: Vaishnaw",
+   "url": "https://economictimes.indiatimes.com/tech/technology/online-platforms-must-take-responsibility-for-services-and-content-on-their-platform-vaishnaw/articleshow/137021966.cms",
+   "source": "ET Tech",
+   "published": "2026-12-24T16:25:59+00:00",
+   "score": 20,
+   "category": "other",
+   "company": "Online",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "48aa88e7f8f8",
+   "title": "Beyond Drones And Warehouses: Where India\u2019s Physical AI Opportunity Lies",
+   "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
+   "source": "Inc42",
+   "published": "2026-12-24T16:19:02+00:00",
+   "score": 76,
+   "category": "funding",
+   "company": "Beyond Drones And Warehouses: Where",
+   "amount": "$8.8 Bn",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding",
+    "$8.8 Bn"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "4cc3ed2438f6",
+   "title": "Murugan Idli opens its first Delhi outlet: What is restaurant bringing to national capital from Madurai? Check location",
+   "url": "https://www.livemint.com/companies/news/murugan-idli-opens-its-first-delhi-outlet-what-is-restaurant-bringing-to-national-capital-from-madurai-check-location-11798124626124.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-24T16:03:08+00:00",
+   "score": 10,
+   "category": "launch",
+   "company": "Murugan Idli",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch",
+    "listicle/opinion"
+   ],
+   "alerted": false
+  },
   {
    "id": "09199c336ba7",
    "title": "Bengaluru-based premium electric cab startup Shoffr has shut operations in Delhi and Bengaluru amid a cash crunch and difficulties in raising fresh equity. Shoffr co-founder and CEO Vikas Bardia announced in a post on X that the startup had closed its Delhi",
@@ -6985,127 +7073,6 @@
    "founders": [],
    "reasons": [
     "funding in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "fde492212da2",
-   "title": "Anthropic rolls out dictation tool for desktop, expands language support",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/articleshow/136832062.cms",
-   "source": "ET Tech",
-   "published": "2026-12-17T19:13:12+00:00",
-   "score": 65,
-   "category": "launch",
-   "company": "Anthropic",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "4545aa14ead2",
-   "title": "Aditya Birla Group, Times of India consortium completes RCB acquisition",
-   "url": "https://www.livemint.com/companies/news/aditya-birla-group-times-of-india-consortium-completes-rcb-acquisition-11797527928769.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-17T18:02:38+00:00",
-   "score": 61,
-   "category": "acquisition",
-   "company": "Aditya Birla Group Times",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "acquisition in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "e835aa747b80",
-   "title": "Deloitte India Launches NVIDIA-Powered Data Centre Digital Twin for AI Factories",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmUyNi04eDZnRlFRd1BWeVpGeTZzdGd1dW52ZlUyaGtIcloxMVFXSHozRkRnM0IwYjRNUFdLYXUzMzdvVGdacHpqaFNUalVZVXJOSEhxZ3lFdWNPVEQyanV6ZEJUWmpxcC02N3JqTnd6Tms0aFFtbWhibm1oc1VBaTlCZm1teHFxLU9UOUZKX2EweDBESTVROGNDdzZIU0JFZ2NzNy1xYlZrVkRpWXc?oc=5",
-   "source": "CXOToday.com",
-   "published": "2026-12-17T17:58:56+00:00",
-   "score": 68,
-   "category": "launch",
-   "company": "Deloitte India",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "74486d9b3df2",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHVVZzZrWjBNQWdRT0JITkJ4ZlliQXZPQU1VeXFXejk1R05sMWsxemhyazktVVlKVGc3WFp3cmk2X2dmWXo2OHppbEJXWVpnUmgzN1NVX3RjTEFhUVoxdGVKWURKT0Z6LVU4U1RieEpoOENDQUJaWUtuaFIwYldPUWZYVlFTc29nMHlXOTVhLWFPNHNRMmpoMG1BRUR3Y05PemNJaGF3cFZyVUJBUUxMYWpOWUpsajZNOWdDV2VtTQ?oc=5",
-   "source": "TechCrunch",
-   "published": "2026-12-17T17:00:00+00:00",
-   "score": 69,
-   "category": "launch",
-   "company": "Pocket",
-   "amount": "600 k",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "600 k"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "519f53168518",
-   "title": "Apple Launches Self Service Repair in India, Offers Genuine Parts",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaG0tcUh3MmdEeHlkNkR1RkNQLV9vazBIOTZEWHFYSXBSMlQzY3pYWDJ5WFN2bGNoRXpWYVQwZUhBa09SUVY4YmYxdklLaDJjalpfZjNDcGxua2Job2p2TVRfbjBjQ2NxYkRoSWxIcHFMUEVVcUpuTGt1aG40MkhYd29jc3FMWHRXZl9qU3VVUGpnbEpxRTlOZTFoMmpTWkU?oc=5",
-   "source": "India Business Trade",
-   "published": "2026-12-17T16:51:57+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Apple",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "343157676c0c",
-   "title": "Vijay Deverakonda-backed Unhype sells 75,000 skincare units in two months, launches third routine",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTZvM1dJam8yY09IVXdIR01qaFZLQUpZNUFKdHZibTBzamsxUDhUcGRBVFN6WjU1SlNfUlg3WFlheFdwbE5ZNzVucElfaDRQTUJqdVJQU1lpSzVYY1VnZHV0Y0pvRlBKZ01BUXgyU3ZaT29UbVJvejh5RE1QTU0wYzBQUnRvQTUtdF9IeHk4U1NWODAzQzlxRkZ4WThZQUw2ZWU3bDZqTXY0c0Rhc0NadWpyUjctN1hrdGFHSV9XVlhqNnFfTUNrRzFkdGVCMnRBejFPdEFaRzZkSnowN0xqRThEa0k0MVJkYlJuNGZFS2RBYWNkUjR3M25jUG80Y2psa3fSAYcCQVVfeXFMTm5MWktBZWRJTTIyU19pWG1OeVR0MGZNYlo4N1lvOXVybjdkQkZDZldZeW9BMUZOVmVCczIxa05FUzFNZ0VJQ25GR0s5ZmdRMElUend2dUNkbUd2LWFtRG5VbVc5TGhZelJ0X2JlcGxUY0k3WEpZTnZ4cDZfZnNOTS1kelo3WWZrVmNMUVpGMVMyM3NYUEFIaUJMY1hnQTNxc1pBc3htVlQxcmEtaUdKb3VYVVQ1emtjcGptU0FYaF9tSHlzcElDYUZHUkpudXRfcTcySkluY0hTQUR4a2I4RzdOYkdOQTZKR0xBWktVbXdnWUtfaDRpTkdINXZaQTVZMzB3bnU1UUU?oc=5",
-   "source": "ET Retail",
-   "published": "2026-12-17T16:12:42+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Vijay Deverakonda-backed Unhype",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "c4929e19bc00",
-   "title": "GenWorks Health Raises \u20b965 Crore from Existing Investors and Wipro GE Healthcare",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb2toNFdId2FkVm5oUld5RG5SRTZlU29LLXBTeEZlMUFKZHh5T2FieHAyUkpvRTIwUWhwbmdoVjF3emNZeDZmazhObUd0TV85ZXJXMTNuYzRDb3Q3cEl2TXdsZTkzMGI3c0VnTW9ISDBFSUZ1WjRWYmhJblhjSWg1VGtXVGZTZEdIX0dBS0ljSXZCNDhuVUtiN1ZFS3pEYXE0QUFoZnRVWHdsRFBOVUhKS3hLVGo1WEY1QTF3QnFzaUp2cEN5U2F3dQ?oc=5",
-   "source": "Indian Startup Times",
-   "published": "2026-12-17T14:43:53+00:00",
-   "score": 74,
-   "category": "funding",
-   "company": "GenWorks Health",
-   "amount": "\u20b965 Crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "\u20b965 Crore"
    ],
    "alerted": true
   }

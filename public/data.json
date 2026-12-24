@@ -1,12 +1,46 @@
 {
- "generated_at": "2026-12-24T19:59:20.456033+00:00",
+ "generated_at": "2026-12-24T23:54:18.402139+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 11,
-  "fresh": 8,
-  "alerted": 2
+  "fetched": 3,
+  "fresh": 3,
+  "alerted": 1
  },
  "items": [
+  {
+   "id": "7d2d8d061f2d",
+   "title": "Bengaluru residents pay for services to handle daily chores",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb01jMkxxZjdIblZMRUs1UkZHNGVtei1NVV9PQzgxNDNRZENadjE2VDZZMWNLQ3EzZ3pkaS1lOTdER1BFVDJwSDE1eDJRdHpvYUxaTFUwNV8yek1OZ3lnb2Zjd0xad2NkazlCRmtOVEhXOGkwU2ZPS3JORXdHdUJzbGNhUUwwUi1YVFFCaE5aZW1lampnZzBYenVsMDJGWTE2c0VJWHItUQ?oc=5",
+   "source": "NewsBytes",
+   "published": "2026-12-24T22:19:46+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Bengaluru",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "f662a8e87321",
+   "title": "Rapido eyes IPO in FY28; Startup funding stays flat",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0NVU2N4Nmd2VXpzMVdpRTR2Vl9vQ25WMW5mdnloY2daN2JYNk1oaVBDVDFZZHRKYzdNaW9lR2RDZkJFcFhYQ0VGRWhGOGw4NDlCWEZnZ2N2RTdFQmlBSWNFWUNDb1hGekx4a1h2R1ZuaVRWUnc4eGZfX2xnMjd3V1hQRXZLTS1WNXhKOWxfVWhYZzJoNEk2S3hyUmJYM0xpclZqYU5KVjZtckZLVFNVWUpHVDA3QXBuQ1hseVRXZ3Bib0YwMmg3RHB2ZzlKSk1ZM01KVdIB2gFBVV95cUxPdy1zbnhKNW1RTi1SMkhTUmRzZWhXOWxFZDVUNllqVDJOWEdUS2ktSmNERGp5THM4anU0QTdPeklTYWFVd1Y3NHV5a1hxYWFtRXFfYXFKdkMtSEt3WERiYUdpUkRDMkRMWUZEX2lhUE1zMHNpMmFqa3N4Y0Q1enhGRmZoYThGM0M1b2w2SDBYWUFBb2FwdnY4SE9feEpJaHhZakpIUGt1R3h0R2dsdkZDUmxuNTJHc2lwSERkeXREcUlKdmc2ZnRoQXBDcnhUTHdhcHVCbFM3Qng0UQ?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-24T21:06:22+00:00",
+   "score": 60,
+   "category": "funding",
+   "company": "Rapido",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline"
+   ],
+   "alerted": true
+  },
   {
    "id": "aebf4d9cf0bf",
    "title": "IIT Guwahati, NABARD launch ~$296K fund for Northeast India startups",
@@ -7056,23 +7090,6 @@
    "reasons": [
     "funding in headline",
     "$17 million"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "dfba2b1f5cc2",
-   "title": "Latest Plutas.ai News | Plutas.ai News | Plutas.ai Funding | Plutas.ai Fund",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ti1DQnhUV3BnTTh3TmNCMzNFWUhxZ25oaTRTbU42b2Q0VWlxMHJVZ0g4eGszTHNka1ByTTdkc3UyT1hHaFpCYjExX3lkX1BlcG93?oc=5",
-   "source": "VCCircle",
-   "published": "2026-12-17T23:10:44+00:00",
-   "score": 60,
-   "category": "funding",
-   "company": "Latest Plutas.ai News",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline"
    ],
    "alerted": true
   }

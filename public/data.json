@@ -1,12 +1,29 @@
 {
- "generated_at": "2026-12-27T19:58:46.532007+00:00",
+ "generated_at": "2026-12-27T23:28:27.121818+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 14,
-  "fresh": 11,
-  "alerted": 2
+  "fetched": 4,
+  "fresh": 2,
+  "alerted": 0
  },
  "items": [
+  {
+   "id": "4966b6ade1b6",
+   "title": "EtherealX rocket facility opens 150-acre base in India",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRU5ITFIwdnhLeDFXVDdmVElCOVE4Q0ppV1V3bWo3Y2hFbzlmc0lYVjlqRGdMZFl0dDVKbThhZU16ODlwM3hlVER4eTFpLUE0ZmNETHc1N0E1QXRTeE5GTHQtZDBCcjRlcENCUVBuZFRNX0lrYXRMZ3V2SG1vekMzSko4NkVPWktYSzkxX3ROUVlhNUU?oc=5",
+   "source": "CPG Click Oil and Gas",
+   "published": "2026-12-27T22:05:00+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "EtherealX",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "6e0a09d2e1d9",
    "title": "AI opens new market for edtech startups in universities",
@@ -7081,29 +7098,6 @@
    "reasons": [
     "funding in headline",
     "Rs11.3 crore"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "5f476e779bf1",
-   "title": "Amazon founder Jeff Bezos-backed robot startup raises $1.5 billion at $20.6 billion valuation",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUhKQUQzWGFCRHcybDFIQXB1VlBMZjkzYi1ZMktGVGdyY0Y4V0FxczJ3NWcwQkNMcC03eEJuS1JfTkFYM01kR3EyZmxZLVl4V09kZHBjVlB6MmlvVURfY3VRR2o2UVczdE9XX0xILXl2QXhtNDVheEdzNXFPOVVWR201MGdhOFM3aW84N1JTUjFJLTFZbGxIaEktM2RHUm1Vc1lQWTdrZGV2N1I1a000QWJENkNoTUhadm1QN1cwcjZacHJrTWV4a1lmdkVvZUh0?oc=5",
-   "source": "Billionaires.Africa",
-   "published": "2026-12-20T23:20:47+00:00",
-   "score": 83,
-   "category": "funding",
-   "company": "Amazon",
-   "amount": "$20.6 billion",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Jeff Bezos",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "funding in headline",
-    "$20.6 billion"
    ],
    "alerted": true
   }

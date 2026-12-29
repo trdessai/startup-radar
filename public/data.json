@@ -1,12 +1,150 @@
 {
- "generated_at": "2026-12-29T11:47:40.134649+00:00",
+ "generated_at": "2026-12-29T19:12:32.422873+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 37,
-  "fresh": 33,
-  "alerted": 8
+  "fetched": 19,
+  "fresh": 12,
+  "alerted": 2
  },
  "items": [
+  {
+   "id": "4ef0f4bf18b5",
+   "title": "How Newtral Is Using AI To End Manufacturers\u2019 Compliance Woes",
+   "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
+   "source": "Inc42",
+   "published": "2026-12-29T18:14:49+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "How Newtral Is Using AI",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "2e31d8c0d496",
+   "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
+   "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool",
+   "source": "YourStory",
+   "published": "2026-12-29T17:13:31+00:00",
+   "score": 52,
+   "category": "acquisition",
+   "company": "PhysicsWallah",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "acquisition"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "8ec95babec20",
+   "title": "Indian space startups scaled new funding peak in 2026, raised $350 mn",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRWhuVm9pV3JEMk54b2N6M0FGXzNWYmY2R3pBZGV0WkZBMGl5VjhQN2dQSVE4am9mcW9CMjdkb242aTNBZHJ0NnRzaWo1eXM5b3VhNDAxYXBzUjVJQ3VCSFdvSFlWYkRLdWxWRElLSzFtanFKNExxWXpKdzdHYlBJbFpsbkxpUUg2UnZ1al8xZkZVVzlRcUFBQVBMdUUxdjV4UnA4X3U2OGMwQXQ1Q0E3NDlwYXNxcHFxU1JvM0NOdjFsR1pSbUpwZnVMOVVXclZrNGRUMmkyZkppd9IB3wFBVV95cUxQX25HSW45U2VvVHNhZEE0VlBkWDZFZndoZWNUYTJGeFBHRTdBc0tUNGcwRzAyXzY5akJDYzJZQ2pqSmVKU1lHclp3TUxKUEswNVo1dGExT3RDX012d3ozU1Q1R0xMZFJVbm5BRTBra0REVnlabVZPZXBuSnhjU19wMVhLbGhHRmV3U3hXLTUyaHgzZ2VzVFdpTnJFOXB2dXhIcW96X1B0Y1BmRmhhY3Zod3R4bTFLajl5MmNzRTdaUWJ1RTRaY2drWThjUzNsa1VnRDZEcWFsOUx5YkY1WTA4?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-29T17:04:00+00:00",
+   "score": 66,
+   "category": "funding",
+   "company": "",
+   "amount": "$350 mn",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$350 mn",
+    "no company named"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "08b759411bd1",
+   "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+   "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/",
+   "source": "Inc42",
+   "published": "2026-12-29T16:26:05+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "Data Breach At Indian Express",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "1d001143921a",
+   "title": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+   "url": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/",
+   "source": "Inc42",
+   "published": "2026-12-29T16:20:05+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "GainBitcoin Scam: CBI Files Two",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "7d55afacc216",
+   "title": "Rigetti's largest operational quantum computer goes live at C-DAC\u2019s Bengaluru facility",
+   "url": "https://yourstory.com/2026/12/rigettis-quantum-computing-platform-goes-live-atc-dacs-bengaluru-facility",
+   "source": "YourStory",
+   "published": "2026-12-29T16:19:48+00:00",
+   "score": 67,
+   "category": "launch",
+   "company": "Rigetti's",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "ca9e8340806a",
+   "title": "Jio Allianz Gets IRDAI Nod To Enter India\u2019s General Insurance Market",
+   "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
+   "source": "Inc42",
+   "published": "2026-12-29T16:14:43+00:00",
+   "score": 54,
+   "category": "expansion",
+   "company": "Jio Allianz Gets IRDAI Nod",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "expansion in headline"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "204136822700",
+   "title": "Telangana Extends EV Road Tax Exemption By A Year",
+   "url": "https://inc42.com/buzz/telangana-extends-ev-road-tax-exemption-by-a-year/",
+   "source": "Inc42",
+   "published": "2026-12-29T15:45:18+00:00",
+   "score": 24,
+   "category": "other",
+   "company": "Telangana Extends EV Road Tax",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
   {
    "id": "7c8a109b97a2",
    "title": "Hyderabad Startup Ojanvu Launches 336-Qubit Quantum Computer That Runs at Room Temperature",
@@ -6922,163 +7060,6 @@
    "reasons": [
     "funding in headline",
     "Rs460 Cr"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "ea76294d53ab",
-   "title": "Indonesia's OJK launches portal to disclose listed companies' shareholding & market enforcement data",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODBkUEJiTFNCVlBMYmF1SUh1U1VRbzlmS3ZaR2VsVmQ4c3dJaVMxV1BmUWZoQXRlbnBRa0RfMmdqd19JVW1neUNsRlJkNjZVd2pJdXo3VUkwVV8zY0hpUHVIWG9OM2xNeUZ3NmVMTmUzdlFUUHJhY1h4M2V4TDBMc0gwYXNGVl9CODJKazM4aHRKbjZxckhQNXo5SWhfZlFrdWRmdmVIekRFdFdLaloyVENzMlduUWNJdXNLT0NJakh5Qjg?oc=5",
-   "source": "MediaNama",
-   "published": "2026-12-22T18:50:57+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Indonesia's OJK",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "80193efbffc0",
-   "title": "SpaceX is making launches cheaper, but India's private space companies see a bigger opportunity",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN09sMS1sVGtDUDZTUms3TmZiVTYzNFFQdFRPWXo2dF9pRTNhN3ZVenZ0REZUM0xvcDhFNHY2ZXhneDNYUlVSQmF0VkpMeTVUNHFpa2JlckxJaXk3VnpRSmN1cVdrWDdTN1YzQUF5YXFXUEtCTm9HWURRRTZnVkZkZi1kbm1OR3RMZTJCSE51SlgyclZ6eFZPdVBHeV9oUGdtc29WQWkxbDNETnZPcXZ1S2pnclFnZ1NsXzNhWWM3N2dfcjlJU0JlTVcxT1Vkd1RTbWdz0gHTAUFVX3lxTE83T2wxLWxUa0NQNlNSazdOZmJVNjM0UVB0VE9ZejZ0X2lFM2E3dlV6dnRERlQzTG9wOEU0djZleGd4M1hSVVJCYXRWSkx5NVQ0cWlrYmVyTElpeTdWelFKY3VxV2tYN1M3VjNBQXlhcVdQS0JOb0dZRFFFNmdWRmRmLWRubU5HdExlMkJITnVKWDJyVnp4Vk91UEd5X2hQZ21zb1ZBaTFsM0ROdk9xdnVLamdyUWdnU2xfM2FZYzc3Z19yOUlTQmVNVzFPVWR3VFNtZ3M?oc=5",
-   "source": "CNBC TV18",
-   "published": "2026-12-22T15:01:16+00:00",
-   "score": 68,
-   "category": "launch",
-   "company": "SpaceX",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "ec3d513e4245",
-   "title": "Acko's Rs 3,000 crore IPO; VC vets launch new funds",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMklwcjV6RHFNNjVjN3ZKTDdpTkhaUW53LVU5NlJfRXdXc2dlTGw1MTNLbnhEd1hmTHZKaDZUR21Zc0JCV0EtdGJjaVhma1F3RmRpTWJXSUdTUWwzb1BPMmM5WDlMTWVvN0Z1b0xhVzNRR25Ma2pFUGttSF9vMm9nMmpQS0RMbURiNXlHeTI5Q2p2UjFkaGtrR0pzUkxOYmlxcXp6Zm94Z3U3Xzk4cHpzeW9rRzNHajFydXEyQ2x0eFo2WGJCU21tVNIByAFBVV95cUxOMklwcjV6RHFNNjVjN3ZKTDdpTkhaUW53LVU5NlJfRXdXc2dlTGw1MTNLbnhEd1hmTHZKaDZUR21Zc0JCV0EtdGJjaVhma1F3RmRpTWJXSUdTUWwzb1BPMmM5WDlMTWVvN0Z1b0xhVzNRR25Ma2pFUGttSF9vMm9nMmpQS0RMbURiNXlHeTI5Q2p2UjFkaGtrR0pzUkxOYmlxcXp6Zm94Z3U3Xzk4cHpzeW9rRzNHajFydXEyQ2x0eFo2WGJCU21tVA?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-22T13:55:00+00:00",
-   "score": 81,
-   "category": "launch",
-   "company": "Acko's Rs",
-   "amount": "Rs3,000 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "Rs3,000 crore"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "549cf5cb2ec0",
-   "title": "WhatsApp Faces CCI Scrutiny Over Blocking Rival AI Agents Days Before Launching Meta\u2019s Muse: Report",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON3BsU1FCYVV2WWNRcTVaRnB6czR5UHpoakw3ZE9ZVlJVa3d6YWZVbDdUR0FMa0duTTJXcTk5V2hpWmlJVjRCUG9saHhOMGdvYjk2QVJfWWFaYWZQTDlpRG1BZXFpMWs1QS1iNXliWkFrdWwzUGFvOHRnTnRHZXp4QmpDTjBQUk9jd1NRNWtrc3dIanlZTWtfWTR0MEFBZGRxRHlXZ1JuWkVrR3V0OWQ5TzUyN2xPV1lncURCMTZwS256Z05WUTBudkQ1Mm83blZla1dwWk5qY2xsR3fSAeMBQVVfeXFMTmZ5VVhkSEFpMDl3ODZ4NlRyZm81MjlMZWstNmFlZkowNFpqTDRwNU5ydnZRWWJOblpDbzFXQkZlbjlfaXFaSTFISFpOMHplMFRmMTdWTDJQMFZ5ZkNMci1Ca2NJcHpCODJsZHB5RHIxT3N0bmV0eDk4ZXJrbUt3YkxULXFMaDFSbWlfM3IwUzZtM3ctU0JfcDc0Tk1veFZMeXBCR2VoSjFkT2otSWFrNzJ3Nk1aZnhILTJCQldROGczekIxZS1naUVyMGhMeURxTVFmdkhoVFpQX2IxT2pOdEYxRlU?oc=5",
-   "source": "NDTV Profit",
-   "published": "2026-12-22T13:47:22+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "WhatsApp Faces CCI Scrutiny Over",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "2db04c0198a4",
-   "title": "Andhra Pradesh unveils India's first indigenous 10-qubit quantum processor",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQlhWZnZPaHBobERwOGhMY0N1dlJrM0dRbURmRmwyMXdTRlBSaFpHckpIZHlvNVpiMHNFWGtPbGhQaEt0OVBudGF4aUgzRjJtX0hCbmY4NUpNNkUtNWdlMVZER3FOcWtkc2ZMLWR0VERydDRmVjczMlV5aWFyRnJ5QUY0MmlveHZlWVpZbjR1eTJ4T1JZZ1RRS0ZQbnV3UjlxSUUzdTVMWWUxWnJpamtnMTllbDBCdnA30gG-AUFVX3lxTE1YeS01MjNrXzF3RjlTM2pXZDF0Y3FJSTlvWFgzS2JHdFRIYVNIdTJ5LXBJMkc2S2NwTzNfYkVPWVhYakYxRF80SzNtX0xLRFdSZ0dwM2NIWXljYWNSWmhMelBzb0JsUUdCZklHZTN6N0tJdk9iOVFndnJYLXNDWUEweTBhRUk2WWdGdjVDaDctdHB0Wk1XcnZYWDZLczgyYWFxUktzbnJDY0Z0MWtSNzZLUUlKQTRrbW90TWVSYnc?oc=5",
-   "source": "TechGig",
-   "published": "2026-12-22T13:07:30+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Andhra Pradesh",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "28c20ec5bbfa",
-   "title": "Zerodha makes investment banking debut with Acko IPO",
-   "url": "https://yourstory.com/2026/12/zerodha-makes-investment-banking-debut-with-acko-ipo",
-   "source": "YourStory",
-   "published": "2026-12-22T12:12:20+00:00",
-   "score": 85,
-   "category": "launch",
-   "company": "Zerodha",
-   "amount": "Rs1,250 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "Rs1,250 crore"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "8ed87d1b46ad",
-   "title": "Chapter2Drip Launches New 'Adda' Concept Store in Bengaluru",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjdFaWxia0NZMzB0OUhwOXV4RUlLOXp3azFPMHllZEw4Qk5CX2pwYWNkMk94OGpYT3lvelJGRnNZWDVsbWVZLUJYbS1obTBDbm41Q3ZubkhUVVJtQVRkcm5tTVF3YmliX0s0ME0yLU53N1Q1dVdSLTlNZm56di1hcXlMbk5nUzkxazdYM0szbWhuUlJr?oc=5",
-   "source": "Indian Retailer",
-   "published": "2026-12-22T12:06:38+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Chapter2Drip",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "ef98ae3652c3",
-   "title": "Premium kitchenware maker Bergner India raises Rs 250 crore from A91 Partners",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ1VRQTM0eVoyWDBnODhqQWtUU19UQnZBT3JaTC1DZC1CYnBpTEZ6U1M4M0xWUzFpeGNpSXRkX05USVl1TU13Wno1bjYzNUxPRXVoNkItLVpVOW9Zc3VoU3ZuajgyVW94ODZfaGdtYnV4UU13YzRRaE5TUjdvZWZMaDJFZ0dsUEwxemUzWnRsRmZGYU9PLVVleWw3bnlGMjczcVlWdGdIRTdRem8yZWVFbmlaemtyWk0xUkFxekwzN3Q4NkNNQzhobHRXX2dpdHNNcEs1MV9MZGxmcG140gHiAUFVX3lxTE1kTDdvZUIyYnJTRm9ET3h6VUxpeGY0ai15aE9PV29XYmxCSHFXdC1zY3pHLVZRcFVkaVVhNTJ3ODlVb0FSVFVoaFZyXy1SdEVISGJDMVRZZXVZZGlXU1pDTTA2QkVudHRmRVhKWHQwZHpSMnllX003QVdVeklzemZuQktzZWNqLVN6enJwdS1NVmtJaU40UENXZVJMclpPTkoyRm8yVnJXSzl5YktfeE5HQXRJWjlLamVyZkpkczUyM2JabFZTTmhvUm1UZ3JyX19panN6N190akw2aVowTU5XYWc?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-22T11:53:45+00:00",
-   "score": 78,
-   "category": "funding",
-   "company": "Premium",
-   "amount": "Rs250 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "Rs250 crore"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "0f9d6c525c53",
-   "title": "IIT Delhi Incubated Startups Raise Over $120 Million; 13 Professors Launch Deep-Tech Ventures in a Year",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOYTZPOFJzS0tCOTYxbTI1d0JSaU5GR3RHYnI5ejZvSFYweU52aThWb0c0NE5OYjlWamJ2dXRsV1NpVDVvX0NsSzZNdGRTQWFoR3B6TA?oc=5",
-   "source": "thepublicworld.com",
-   "published": "2026-12-22T11:48:47+00:00",
-   "score": 81,
-   "category": "launch",
-   "company": "IIT Delhi Incubated Startups Raise",
-   "amount": "$120 Million",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "$120 Million"
    ],
    "alerted": true
   }

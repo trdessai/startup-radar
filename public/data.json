@@ -1,12 +1,82 @@
 {
- "generated_at": "2026-12-29T19:12:32.422873+00:00",
+ "generated_at": "2026-12-30T00:38:28.257136+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 19,
-  "fresh": 12,
-  "alerted": 2
+  "fetched": 6,
+  "fresh": 6,
+  "alerted": 1
  },
  "items": [
+  {
+   "id": "d49caa5841c2",
+   "title": "Banks Reported 4.44 Lakh Digital Frauds Worth Rs 2,918 Crore in Three Years",
+   "url": "https://trak.in/stories/banks-reported-4-44-lakh-digital-frauds-rs-2918-crore-three-years/",
+   "source": "Trak.in",
+   "published": "2026-12-30T00:38:27+00:00",
+   "score": 41,
+   "category": "other",
+   "company": "Banks Reported",
+   "amount": "Rs2,918.49 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs2,918.49 crore"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "bbc195e92fe2",
+   "title": "Senior Citizens No Longer Required To Visit Bank For KYC",
+   "url": "https://trak.in/stories/bank-kyc-update-without-branch-visit-senior-citizens-pensioners-rules/",
+   "source": "Trak.in",
+   "published": "2026-12-30T00:37:16+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "Senior Citizens No Longer Required",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "40939c466bf9",
+   "title": "Anteros Metals Inc. (ANT) Raises $302.5K in Flow-Through Placement",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGJIY3RObEFCZmdsN3JfOFBoYkRyblJHd09yejJTaUVvNEJ2OWFvaVVFQmJiQ0k4M3hCb1dQVmRfeUhicURGcTBoN0ExTzRxUmhicFQwcURsandhYXRkTFZrM0h6d0VCWWd0bzB2U1VHZW1yVXhzbHI0ZGx1VkpuT0FQMHRIMHMtSkVJbTZEWkpNQ2RnOHNyQVdad2MwZzdyb093QXl1R3gyUV9vNDNsUnZqWGtiWVFQWnZCSVl2bm9YZw?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-29T22:15:00+00:00",
+   "score": 66,
+   "category": "funding",
+   "company": "Anteros Metals Inc. (ANT)",
+   "amount": "$302.5 K",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$302.5 K"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "0704e96e464d",
+   "title": "English Releases",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OdWdyY3pIZlVZNGJ3V2JKU1dNWERxM2p2b2cxWWdDdGVIX2Q4M0pmbHVIUWpOQWVkY2REemYyVHgwTkh5dlhRS1FTS09jTnUxRzgxSVpKYTc5ekVNQ3lIUHZ4eUNlQzY3UDRjRXVMNWc?oc=5",
+   "source": "Press Information Bureau",
+   "published": "2026-12-29T21:27:37+00:00",
+   "score": 53,
+   "category": "product",
+   "company": "English",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "product in headline"
+   ],
+   "alerted": false
+  },
   {
    "id": "4ef0f4bf18b5",
    "title": "How Newtral Is Using AI To End Manufacturers\u2019 Compliance Woes",
@@ -7000,60 +7070,6 @@
    "score": 78,
    "category": "funding",
    "company": "Hocco",
-   "amount": "Rs460 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "Rs460 Cr"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "02d08538613f",
-   "title": "Hocco raises \u20b9460 cr from Sofina in a mix of primary and secondary share sale",
-   "url": "https://www.livemint.com/companies/hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-secondary-share-sale-11797939542653.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-23T00:30:34+00:00",
-   "score": 83,
-   "category": "funding",
-   "company": "Hocco",
-   "amount": "\u20b9460 cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "\u20b9460 cr"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "40b485313768",
-   "title": "Ice Cream Brand HOCCO Bags \u20b9460 Cr To Expand Pan-India",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWE9XX1AyY0U5ZGRqQWl4Z1ZMQlp4SkpSQkN6Y1dmcElMSHQtWG9NNVdOTDBjZDJOVkcwUHlOUGY2QV9tMWI1Y3ZMX19vT3lpRk5rakgtRXFGWnZBRjJSSnVKTllhenRVZmh3X2FCX3g0MDlPaVZWdzEwUVBJMmZJclpWWTVCUC1kVHdGdVBHMA?oc=5",
-   "source": "Inc42",
-   "published": "2026-12-23T00:30:28+00:00",
-   "score": 83,
-   "category": "funding",
-   "company": "Ice Cream Brand HOCCO",
-   "amount": "\u20b9460 Cr",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "\u20b9460 Cr"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "e93641886e51",
-   "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
-   "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina",
-   "source": "YourStory",
-   "published": "2026-12-23T00:30:00+00:00",
-   "score": 87,
-   "category": "funding",
-   "company": "Ice",
    "amount": "Rs460 Cr",
    "stage": "",
    "founders": [],

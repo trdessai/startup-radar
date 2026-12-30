@@ -1,12 +1,109 @@
 {
- "generated_at": "2026-12-30T15:11:25.671941+00:00",
+ "generated_at": "2026-12-30T21:25:13.738416+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 41,
-  "fresh": 33,
-  "alerted": 8
+  "fetched": 11,
+  "fresh": 9,
+  "alerted": 2
  },
  "items": [
+  {
+   "id": "fa2b861b5174",
+   "title": "CoinSwitch\u2019s \u20b947,000 Cr Cross-Border Crypto Transactions Under ED Radar",
+   "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+   "source": "Inc42",
+   "published": "2026-12-30T20:08:18+00:00",
+   "score": 42,
+   "category": "other",
+   "company": "CoinSwitch\u2019s",
+   "amount": "\u20b947,000 Cr",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "\u20b947,000 Cr"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "7722df9365aa",
+   "title": "DataLabs by Inc42",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBseFhrU2FBU0tTazg4WXJPbTQ0Z0tUSDBZRFZoRVpuWU9oekxXdzNKdVM4bWpQVE53YmlRN2lLZzk4WVVWR09ueWdhZ2Iya2l0SkxRTVhtSFdORm01c2drSDNmVVlQQWJoY1VF?oc=5",
+   "source": "Inc42",
+   "published": "2026-12-30T18:19:13+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "DataLabs",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "d3709c08c067",
+   "title": "Starlink, Jio, OneWeb still await spectrum allocation for satellite broadband services",
+   "url": "https://yourstory.com/2026/12/starlink-jio-satellite-and-oneweb-get-licence-for-satellite-internet",
+   "source": "YourStory",
+   "published": "2026-12-30T17:55:16+00:00",
+   "score": 56,
+   "category": "funding",
+   "company": "Starlink Jio OneWeb",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "c7b240df3ec7",
+   "title": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
+   "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html",
+   "source": "Livemint Companies",
+   "published": "2026-12-30T17:53:37+00:00",
+   "score": 71,
+   "category": "acquisition",
+   "company": "From Infosys",
+   "amount": "$12.9 billion",
+   "stage": "",
+   "founders": [
+    {
+     "name": "Julien Chaumond",
+     "handle": null
+    },
+    {
+     "name": "Hugging Face",
+     "handle": null
+    }
+   ],
+   "reasons": [
+    "acquisition",
+    "$12.9 billion"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "2c9c7817add3",
+   "title": "Why Zingbus skips over 300 bus services on New Year's Eve",
+   "url": "https://yourstory.com/2026/12/zingbus-skips-300-bus-services-new-years-eve",
+   "source": "YourStory",
+   "published": "2026-12-30T17:50:30+00:00",
+   "score": 28,
+   "category": "other",
+   "company": "Why Zingbus",
+   "amount": "Rs2 crore",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs2 crore"
+   ],
+   "alerted": false
+  },
   {
    "id": "28ada31da415",
    "title": "Lenskart introduces OWNDAYS Japan's Honeycomb Lens Technology in India, prices start at Rs 5,000",
@@ -7012,95 +7109,6 @@
    "founders": [],
    "reasons": [
     "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "b04100310eaf",
-   "title": "Prime Minister Shri Narendra Modi Inaugurates SEMICON India 2026; Unveils India\u2019s Ambitious Roadmap for Transition to Semicon 2.0, with Expanded Support for Design, Manufacturing, Packaging, R&D and Talent Development",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzU0lVNy1XbnRmS1FZa1Y1dVU2d2Y5NWNSS2E5NTZyalFBaHdmZk10b2NfbENieXdPSXh1VkYyYXJZYU5lTjNYREQwTEZoZ0tVUGM3RC1sWWxHVDV4Ql9UNWVSelNVX1FKc1BocVVPdXZUTnJTOF9EUzBWYw?oc=5",
-   "source": "Press Information Bureau",
-   "published": "2026-12-23T18:50:21+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Prime Minister Shri Narendra Modi",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "fc573aea1db7",
-   "title": "Hyundai Motor India's engineering arm gets 408 acres in Telangana, weeks after \u20b98,250 crore R&amp;D centre launch",
-   "url": "https://www.livemint.com/companies/news/hyundai-motor-indias-engineering-arm-gets-408-acres-in-telangana-weeks-after-rs-8-250-crore-r-d-centre-launch-11798044128619.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-23T17:30:05+00:00",
-   "score": 81,
-   "category": "launch",
-   "company": "Hyundai Motor India's",
-   "amount": "\u20b98,250 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline",
-    "\u20b98,250 crore"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "389f9aea4f80",
-   "title": "India Tech Funding Hits $11.9 Billion as AI Funding Surges",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlM0ZYRDJEU0pkSTRCMFFUMTM3SEtuNHluRldTenBYVzBuVDJyUnlZQ3paQlFQMV9zM29RaE1UWXVFVFo0d19oVVFOSFAtcmZNNEVxWHlDblVrY0ZvZHFXaHVmN0lmZw?oc=5",
-   "source": "Techgenyz",
-   "published": "2026-12-23T17:05:20+00:00",
-   "score": 78,
-   "category": "funding",
-   "company": "India Tech",
-   "amount": "$11.9 Billion",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "$11.9 Billion"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "04f9bf3e33a5",
-   "title": "Unilever stock: Ventures backs Mainrose in seed funding round",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVloaGUwdnp4ZUZuOHlPaWt6dmdtWGpGRmNJVW1FZWtyUjJDVFIzWG01NVJrTnY3elhVWG0wbkROaXJlNmx0ekhweTBZUkNTM2R6WlVLTFpjVGNWY2RQUDg4cDdwR1VyNjE1NGRNX3hCaWVINzZ1LXE0akxHUXZqY2J2QUlUaFhMbFZpSmM0VnVkcnRnSFVsc0ZCZmR1YllVNDFmWTc5MFNEa3VVb21wMm55N285TzYteG9xZEpwWUc?oc=5",
-   "source": "AD HOC NEWS",
-   "published": "2026-12-23T16:42:57+00:00",
-   "score": 72,
-   "category": "funding",
-   "company": "Unilever",
-   "amount": "",
-   "stage": "Seed",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "Seed"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "e0727e40890f",
-   "title": "L&amp;T to buy Mitsubishi's 49% stakes in two power equipment joint ventures for \u20b9661.5 crore",
-   "url": "https://www.livemint.com/companies/news/lt-to-buy-mitsubishis-49-stakes-in-two-power-equipment-joint-ventures-for-661-5-crore-11798042408162.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-23T16:18:57+00:00",
-   "score": 74,
-   "category": "acquisition",
-   "company": "L&amp;T",
-   "amount": "\u20b9661.5 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "acquisition in headline",
-    "\u20b9661.5 crore"
    ],
    "alerted": true
   }

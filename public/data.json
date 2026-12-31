@@ -1,12 +1,30 @@
 {
- "generated_at": "2026-12-30T21:25:13.738416+00:00",
+ "generated_at": "2026-12-31T01:47:08.802952+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 11,
-  "fresh": 9,
-  "alerted": 2
+  "fetched": 3,
+  "fresh": 2,
+  "alerted": 0
  },
  "items": [
+  {
+   "id": "6ddf2b6cff65",
+   "title": "Startup funding in 2027: Why profitability could become the new priority for Indian investors",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHMwZFkzNmI2R2k0OHRJT0V3SzdaaWx0R0U1QS15U05vS0pjVzJ0dV9kWkVMN3FqaEpnbjAxMXkzQ3B4bk5QUGhLbUphRlRMZ3Jkd2lBRGxjZDRNaVZsWldESUNFRWpyQ3I0U2MtWjZiUTNodHAxZVJIUGpVc0FZMVpiYU0waFVlaE5Ec3hMTDU0dDRYMFV6dUY0LXkzM3RxckY2Q2YtQ3dycnZqVmxoSTVKcDdMa0dsZ01iYW93eXNKR2J2TTFrOWE4aF9NVjM5UllHSmc0N01VT2poMURlcdIB5gFBVV95cUxPT3g1enV5c18xeWlKNkpuOGVOUHBTS2tlcnFCQ3ZRdmJuUElhWlpKZVM5c3FmZjF0Y2sxZWRvbTdiRWthOW9IUDV6VXR6R0kwVm12UHoyNGFzUHY1Vm44QWZBcjdrWHNieEFqZHBIRk9sSE1UaldYQWVsRGdBcWlkYWVGUHRSWTR4eVhmTlh3OThfWGVTV0pCTnFES3k5c011TDRINUY5dk10OFlRNlRib21PN3B5eFFWQUpCbnhmdzhBbm1XU2JwMnVFNXF0ZmU4QUVQaTIzaEZmNUlaaUc5cnRFZ2F6dw?oc=5",
+   "source": "CNBC TV18",
+   "published": "2026-12-30T21:56:31+00:00",
+   "score": 48,
+   "category": "funding",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "no company named"
+   ],
+   "alerted": false
+  },
   {
    "id": "fa2b861b5174",
    "title": "CoinSwitch\u2019s \u20b947,000 Cr Cross-Border Crypto Transactions Under ED Radar",
@@ -7092,23 +7110,6 @@
    "founders": [],
    "reasons": [
     "funding in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "398f54a40bd2",
-   "title": "Indian startup AirRajasthan targets February launch",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTk1BQzRuZFdZd1ljMjQzWkRrYktYdElhWWRHYlNuaWdNS0JPQVQ0d2tTa01MZFR3Vl9UTDJIbWQ0VDN3c3hBLTdUUTlaSkdGT1VieGZST3R5eDZWWVNSOVR5ZUU1WU9NTnp4TE9nSHEzcGFMVkV4MUFNclRjV0ZveG80WF9qckd3bkZuTG1YcnpTenVLLW9rNA?oc=5",
-   "source": "Cargo Facts",
-   "published": "2026-12-23T22:18:16+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "AirRajasthan",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
    ],
    "alerted": true
   }

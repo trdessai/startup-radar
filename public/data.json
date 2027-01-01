@@ -1,12 +1,99 @@
 {
- "generated_at": "2027-01-01T18:14:28.365472+00:00",
+ "generated_at": "2027-01-01T23:38:39.421824+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 18,
-  "fresh": 11,
-  "alerted": 4
+  "fetched": 6,
+  "fresh": 5,
+  "alerted": 2
  },
  "items": [
+  {
+   "id": "0949c8a3c3aa",
+   "title": "Dista - Cross-border Commerce Infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9MTmVwNDRJNDZBRmljQm9iSnpJQldGdTNTMnRhVFdFVUdXWjZTdWNyTm5NZDhkR0g2RUZxQ0t3?oc=5",
+   "source": "yespress.io",
+   "published": "2027-01-01T23:11:30+00:00",
+   "score": 23,
+   "category": "other",
+   "company": "Dista",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "938b5e1e5052",
+   "title": "Hashed",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBHal93eU94N0ZZR3QwclN1WHNnS1FjTFRpZmxWd3h3a2h6d3VsNlIydUV0LVl4QlQwd21tU2VnYw?oc=5",
+   "source": "yespress.io",
+   "published": "2027-01-01T21:33:34+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Hashed",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "3a7e7e2ba664",
+   "title": "Builders with Blockchain",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hVV9PbzNocFBHYl80cU92RlMwX1hlZFJNZDdfZjQwZllZa0k5X2RkSzU4V2ZTZ2JkTjdWR0NaSE9mR3FIbUVUMmxnSTZCN1J4ajloclRkbw?oc=5",
+   "source": "yespress.io",
+   "published": "2027-01-01T21:29:39+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Builders",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "bda15662d204",
+   "title": "KleeNest Raises $2.4 Million in Seed Round Led by Sharrp Ventures",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWRaRFk2Y2ZMYjlzOUUzUXIyQWxfWEhyWVNmN0VmMnJESlN5QjltbDFxOE5PclZYNFJKQXFTYmRnWGVJM2FySWFFVnBqOHE4TDRpaVJNWHAzRzVXLWp5UExpQ3N3MGlUaTFFM0NtbW1SajZBbndBbEFSeFZ6NjBzdUF2MUVHckFTcUNfdjhncWYtWW1pLVNka3BR?oc=5",
+   "source": "D2c Insider Pulse",
+   "published": "2027-01-01T19:56:27+00:00",
+   "score": 82,
+   "category": "funding",
+   "company": "KleeNest",
+   "amount": "$2.4 Million",
+   "stage": "Seed",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$2.4 Million",
+    "Seed"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "cac9375b7739",
+   "title": "Lenskart Launches 100+ Harry Potter Eyewear Styles with Warner Bros.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEt3d09fYVg0VWQtOWRVSURlY05mLWdsbzd0S2g2eVk3ZS1sNldGSHZZakVNVnZURXF5ZDlvZFdvV1E3T09jVHhyLXhGN2w4OHBZSmkwM3cyWjBNdUZxd3dCemtJa0QzTHJ4UVlhQnZUd2VVLXl6ZkFoU3pkOEdhNTZvUTlRVGluSDhTN2xIdkwyR1hhUkdQUkZHRTg?oc=5",
+   "source": "D2c Insider Pulse",
+   "published": "2027-01-01T19:56:27+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "Lenskart",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
   {
    "id": "419015cbdd06",
    "title": "{Funding Alert} ProcMart Secures Rs 5.3 Mn Funding from Existing Investors",
@@ -6390,29 +6477,6 @@
     "no company named"
    ],
    "alerted": false
-  },
-  {
-   "id": "d54a29c29a22",
-   "title": "Urban Harvest and Deliverit Founder Announces Rs 210 Cr Funding at Rs 2,410 Cr Valuation",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVG8wS294WjlkaEg1Zng5VDR5LURRUldseGN2X2JmU1lBMWJOTVFMMnEwRUw0UlNGX0tVYno2T3p6aTJnQUJZenRLMHVieDRhVHVabXNSMWhhaHlwbkxKbkRtdUgyTGdRNXpNbjJNZmVrLXo0bmxjdS1pRk15bl9JQ2tlRWRPZExSbnVGS0RINlA5SGVFYXBTOWpvOEl2MVg0a1ZQYzBaYVdOeE9qalJaeHZ1NllKWEJDWmVCZFZBc3AzMi1JNlhoUw?oc=5",
-   "source": "BW Disrupt",
-   "published": "2026-12-25T23:26:38+00:00",
-   "score": 83,
-   "category": "funding",
-   "company": "Urban Harvest",
-   "amount": "Rs2,410 Cr",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Announces Rs",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "funding in headline",
-    "Rs2,410 Cr"
-   ],
-   "alerted": true
   }
  ]
 }

@@ -1,12 +1,207 @@
 {
- "generated_at": "2027-01-01T02:44:45.993274+00:00",
+ "generated_at": "2027-01-01T10:16:14.219754+00:00",
  "min_score": 55,
  "last_run": {
-  "fetched": 25,
-  "fresh": 19,
-  "alerted": 6
+  "fetched": 20,
+  "fresh": 12,
+  "alerted": 4
  },
  "items": [
+  {
+   "id": "59ada633e91b",
+   "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+   "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+   "source": "YourStory",
+   "published": "2027-01-01T09:45:21+00:00",
+   "score": 87,
+   "category": "funding",
+   "company": "Zepto",
+   "amount": "145 million",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "145 million"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "7f4096347b9c",
+   "title": "Week 53 Asia Startup Funding",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRHNtU3ZTUUJmOVZQRFhuMkVRNHRZRk54OE5ZV3hBZ2FVQkg1RXZBdWlxdldpV2QwQ2kxbFFqTTByd3BXZXZCcjNHZHlZTDA2ZzBnS1lrXzk2cXhGc1VQWUpTUQ?oc=5",
+   "source": "Techloy",
+   "published": "2027-01-01T09:32:19+00:00",
+   "score": 65,
+   "category": "funding",
+   "company": "Week",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "1ae23bd9dd23",
+   "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+   "source": "YourStory",
+   "published": "2027-01-01T09:27:22+00:00",
+   "score": 28,
+   "category": "other",
+   "company": "Adani",
+   "amount": "Rs2.5 lakh",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs2.5 lakh"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "39854f2a1a9d",
+   "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+   "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+   "source": "YourStory",
+   "published": "2027-01-01T08:53:46+00:00",
+   "score": 10,
+   "category": "other",
+   "company": "",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "no company named"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "ab63e72defc1",
+   "title": "GTA 6 launch and other events that became 'internet moments' in 2026",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRE5RWjl0NGRWQ0lkM1l0ejh6b0FQR3hHSWhydTctVFdCb0RyVVFUUFFvWDA2U1BGaGdmZnVROFNsMnlZX2NzUlUteDJEY1o4LXFHd1hkeTNVa3g3Vk9oTFRBQUc5WjJJM0NHQUpoOHctTEtrTE54eXhVR29iXzlzdktGLWl2UHdGdHQyc2Vvdk9ZWmd0eG5XaFVPWkV0S3YwSjFwSE8tclI4bnZ2eVlfTDZDTnEyMnY1LU41aWs0WXRQYnRub282YWFINFBXcWw4czFIWWZWQVdKZHBtOTh4NmZXWdIB6AFBVV95cUxOTEJDYTRTTUtQN2NFMmJpR0RldEw1dFpUb3RiZy12X1psMlBtWWhhN0RoRWp1Sld4UFZTUDNQT25CWkdVdkNIdGhaeFEwWDRtSzBnam5KclJkenN1NEQ0NHI0ME1pN2Z6S190STByTFQ3c1VqTnY0MVpGa1JWdnpWSWlEcFREdndEdjBxN2swaDNtS2c5cDhnVVFxUmlMdzBQWWFLZEhfM1Z6Zk9TSE80T0tMTmZKY1REMXNIWGhfQWJQbGJ0eHVKekFSY1EzczAwdlNYXzVYZE1rQ1lYVzNWRnBpbkFUYUNE?oc=5",
+   "source": "The Times of India",
+   "published": "2027-01-01T08:29:00+00:00",
+   "score": 63,
+   "category": "launch",
+   "company": "GTA",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "launch in headline"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "6dab5b91b7a7",
+   "title": "Delhi CM Rekha Gupta announces three major initiatives for 2027: What's changing for women and students?",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOWGpvblhwYU9uYXZQZXZOdUlqbWZxQXFkUE9nUkZTbzcxOVFURTR5TnliaWVrUGl4MTV0M01pV1FiaGhDcHcwVEluX2g3ZGVQZ2JoZE1SY3RQLV9DX2lkWEtfZ0NIM0VVTmIxbFJzeXF3b0V5aW9fbkFQcWs2VEZqUml6Ukdqem5kXzJUeENLQTYydUt1d2RsbHR6dXl2MHd2S1lRb0o0RjdobUdMdTFtOGw5WnJxZ2pueTYzT3B4Z3I3UTlQeDRETEdkRV9SbWkzTE1QYnFKRXhfQzh1TjFjNDlnVmgyS0U2eXJsTXE2Y0QxLXdPdWdnSGNUVWZkeWhadGdtZ2tESG41UdIBjwJBVV95cUxQY2RBS3ZRY25mSUZOYTU4bHBEV014ajh3TVBVZTJxVS1BUEZfR3hkcWROZVJRMHlsSFdoUktwYzFLR2dURVpQMWNqbXc1WlRTYzRrdmhlaG1TdTlwdEtFM1h6NEVGbDRmRDd3aGFRV241V1BoNGxidURzWEtCaHNqaVgzeGJqYnFmMy1lYTRmYnBPRmlBaElwRUNoOFF6NWJTNm9vRjN5LWZ1d0I2QnlVTnJZZVcwTUlPdExPSGFzMVFvYVRkZVF0bGxoVU1pcV93ajEyLUt0eE5naWZfVlZseXVUVGNhVXdRVWJKWElxOERGNTVucWFwTWdJaDZGSTJFdUhSTV9oZHdPVl9qOWdJ?oc=5",
+   "source": "The Times of India",
+   "published": "2027-01-01T08:22:00+00:00",
+   "score": 41,
+   "category": "product",
+   "company": "Delhi CM Rekha Gupta",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "product in headline",
+    "question headline"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "05121e454aa6",
+   "title": "Gross GST collections up 24% to over Rs 2.16 lakh cr in Dec",
+   "url": "https://yourstory.com/2027/01/gross-gst-collections-up-24-to-over-rs-216-lakh-cr-in-dec",
+   "source": "YourStory",
+   "published": "2027-01-01T07:39:26+00:00",
+   "score": 28,
+   "category": "other",
+   "company": "Gross GST",
+   "amount": "Rs2.16 lakh",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs2.16 lakh"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "c3c607dfda21",
+   "title": "At 14, Indian-origin student Mihir Garimella from Pittsburgh built a fruit fly-inspired robot and won a G",
+   "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQTWU3S2JJei1MYjdwbmNMeHA2MEdfYWg1cnZPel96eTNFVGdmaldId3F4bFNCLXBXX2k2Q2lEeU94ZTBHZ1BsUTQwUVAzeU9oTzRxdmZKNzBqeUVaRVFFcG90eG1fNXg3bWdLai0tMk50WHFMVUl2TXNFeU85OFhtbjZLZnVMdnlBRVllNzBYTDFfeW12RmhUVG5YQ3B6LVdYRFFPQVBMTnJiSHJVZjVGb0dhWFJhMHAxRmgzaTV4Q05tRHNXYVE5RDZGZVV0TlBCWGlTWEZlbVIwalVOZmJWQnlyOTNpWkxuT1JyZDJQTVZWWjBwRkxJei02Qml1RXBzSHVZZnc5X1FRNXZha3lPdi0zcGJBTDdlMmFGdUFSYk9LbDVZWV85NTZ5aC10TFBnb1BoU2VtT2RwMWUySVJhSEVjVE5vNFRTc2RqUEgtVDB6dUFtdjAxVGdCZTkxU3NZdWZPZmdtUFFUV1BHQTgteHMwOGtwdjcyT1Jua1JWOGhQdWJESnVB0gGMA0FVX3lxTE9WOUNYcGQ5cFRROUlYRHZha09KeVNPWl82Q3hDcWtOYXdqNG1vZkpjV0NiR0w4LXpBWGJpX2RZUU9jVkNNdlpHaXdBeGpXS1pTbzdlQmJxTHE0bkxKamE0OW1wYmJyOTNDU3lTMUZ6VXVlWmpLdF9IMTJMM3BlOUlhRTZiWGxNTDVSalM1bVdUckxmNFFyaUJNN0RkWndxQlBPUUhmcXRWS0xCQmJSNndFQ3NRYmR2VE9EN0pFdGZIQU1IYmU0TEd0bFVhbDdqeWNOcjFwZ1cyTG9jbjJBTDZWc3p4MWEzOC1jbjI0ODFNa3p2T292SFZwQUtBX20yNlVTaG1zMmFXTDRBekpiaE5pbkNONjhObWwzU1p5Umd5Q0xoR3JCWFVYcWRhbzYyNm8zOW9MNkw0Nk1uZFN5VHR5SVRyR1VDanFmQWNQOFd0enl4Y1JNUk15QXBDWmN1aGt5b19uSk45TS1hREwwd2NmWXBxVTNZcE1Oa2ZLNmU3ZURNRXFJaU03UWF5ZQ?oc=5",
+   "source": "The Times of India",
+   "published": "2027-01-01T07:31:00+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "At",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "f6248a3c82f8",
+   "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+   "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+   "source": "Inc42",
+   "published": "2027-01-01T07:30:04+00:00",
+   "score": 72,
+   "category": "funding",
+   "company": "",
+   "amount": "$520 Mn",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "funding in headline",
+    "$520 Mn",
+    "no company named"
+   ],
+   "alerted": true
+  },
+  {
+   "id": "cbc169323733",
+   "title": "Ola Electric slips to eighth spot as EV two-wheeler sales fall 18% in December",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNajAwc0puSm1mUGYzWGNrc0h4UldveFJfaWNCMFg2WU1sOEhsa2FHemsyNmxFeXM4Y1NPVGxTY0hnTmFESXZ5VlE3MTlyRmNBZEJrTW5Odi1HamNmcnYtek9FOU9ybVZzTm5RenJTZ3FsYlFGX1VRTzFDalRUVktWUFVKNWlRb25RN08zUXE4S3NDWHBvVFk1aGhIQWlOUXY3MzJlVmZTd1BVY19tZFo0b0Z30gGyAUFVX3lxTE1qMDBzSm5KbWZQZjNYY2tzSHhSV294Ul9pY0IwWDZZTWw4SGxrYUd6azI2bEV5czhjU09UbFNjSGdOYURJdnlWUTcxOXJGY0FkQmtNbk52LUdqY2Zydi16T0U5T3JtVnNOblF6clNncWxiUUZfVVFPMUNqVFRWS1ZQVUo1aVFvblE3TzNRcThLc0NYcG9UWTVoaEhBaU5RdjczMmVWZlN3UFVjX21kWjRvRnc?oc=5",
+   "source": "Entrackr",
+   "published": "2027-01-01T07:03:32+00:00",
+   "score": 18,
+   "category": "other",
+   "company": "Ola Electric",
+   "amount": "",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event"
+   ],
+   "alerted": false
+  },
+  {
+   "id": "fa6183380229",
+   "title": "UPI transactions hit record high of Rs 32.4 lakh crore in December 2026",
+   "url": "https://yourstory.com/2027/01/upi-transactions-hit-record-high-of-rs-324-lakh-cr-in-december-2026",
+   "source": "YourStory",
+   "published": "2027-01-01T06:40:37+00:00",
+   "score": 28,
+   "category": "other",
+   "company": "UPI",
+   "amount": "Rs32.4 lakh",
+   "stage": "",
+   "founders": [],
+   "reasons": [
+    "no clear event",
+    "Rs32.4 lakh"
+   ],
+   "alerted": false
+  },
   {
    "id": "76ed8efb1931",
    "title": "Bengaluru couple quit IT jobs, turn healthy meal startup into Rs 56-lac business",
@@ -6183,376 +6378,6 @@
     "launch in headline"
    ],
    "alerted": true
-  },
-  {
-   "id": "50240d6d4dd9",
-   "title": "10 Indian startups that built what once seemed impossible in 2026",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGFfcy1YMmJUTlJwVTlTS3VaaHh1NXJRazBnYUZhZW84SU12M3g0MGRpVk1SaXFPcGF4TUpvNjQzVDM3cUV6UnhLbVZKWGFKc292dm1hWEJidzVvNHVpNFU4OGE3Qkg2N0NyTEZvRUVVbGNUZXpGYmlGQ0hUQUw4Q0I5WkFXZmhkNDd3bDRLT0dBcGJXUTJ0ZWFnQzM5SU4wQk01YUxtWVl0V2E2UmdqRUV6Mmxtd9IBtgFBVV95cUxPcGFfcy1YMmJUTlJwVTlTS3VaaHh1NXJRazBnYUZhZW84SU12M3g0MGRpVk1SaXFPcGF4TUpvNjQzVDM3cUV6UnhLbVZKWGFKc292dm1hWEJidzVvNHVpNFU4OGE3Qkg2N0NyTEZvRUVVbGNUZXpGYmlGQ0hUQUw4Q0I5WkFXZmhkNDd3bDRLT0dBcGJXUTJ0ZWFnQzM5SU4wQk01YUxtWVl0V2E2UmdqRUV6Mmxtdw?oc=5",
-   "source": "Indian Startup News",
-   "published": "2026-12-25T10:07:30+00:00",
-   "score": 6,
-   "category": "other",
-   "company": "",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "no company named"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "59ebeedbe701",
-   "title": "Flipkart Minutes orders surge 4x, crosses 1,300 dark stores: interim CEO",
-   "url": "https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-25T10:06:46+00:00",
-   "score": 30,
-   "category": "expansion",
-   "company": "Flipkart Minutes",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "India only in body",
-    "expansion"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "e53716a7fd0a",
-   "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
-   "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
-   "source": "Inc42",
-   "published": "2026-12-25T10:02:49+00:00",
-   "score": 24,
-   "category": "other",
-   "company": "Rajasthan Takes",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "95338b1166b1",
-   "title": "Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again",
-   "url": "https://yourstory.com/2026/12/flights-payments-emails-how-tech-outages-brought-2026-standstill-again-again",
-   "source": "YourStory",
-   "published": "2026-12-25T09:33:57+00:00",
-   "score": 22,
-   "category": "other",
-   "company": "Flights",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "677ae57f5e64",
-   "title": "Week 52 Asia Startup Funding",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zSGZMLXBSSV9NYmgxMDUxOWxLVGNRaW9zZ2lHY0F2N2pjc2ViTDBCSm5fUnMwdDFRbWZDeWlRV1FJX1NjQWc3bHdrZUIxZTVjMEY2aEVxajhOSkhBOVRSbHFLdw?oc=5",
-   "source": "Techloy",
-   "published": "2026-12-25T09:33:20+00:00",
-   "score": 60,
-   "category": "funding",
-   "company": "Week",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "funding in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "02c64a231c5d",
-   "title": "Straive files draft papers for Rs 3,000-cr IPO",
-   "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
-   "source": "YourStory",
-   "published": "2026-12-25T09:26:15+00:00",
-   "score": 22,
-   "category": "other",
-   "company": "Straive",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "ab0f9912b10c",
-   "title": "Naidu Launches 2 Near-space Technology Projects Developed by Red Balloon Aerospace",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQc1h4SXg5RERzemNhSURnZFBuQ1RZU0tFSmJDSHk0WXV5OWw2MHJuTHFzak9aTkkyaEpra2xqUlg1OUd4eUZPQWN2VDJmTmkyNkRvQUl0TzVVb3BzRXJRZWpzdEV6NXE5blFFOFBQVExKNXhJX0hEWUVpemhock9FNHRBZHFGU2E0SUJVQmhEcUJjaTY1aEctdGsxalA3V1NtSVJoLW91Tnk1UFBJOXM1ZHIwN1hnX19QaXhCN25yQkMzTENEOHhCa0hZcWhBMDNpR0oxSDhVa25WX1Vfd2tZaVBQNWVxaUFMOVpia2Rn0gHuAUFVX3lxTFBzWHhJeDlERHN6Y2FJRGdkUG5DVFlTS0VKYkNIeTRZdXk5bDYwcm5McXNqT1pOSTJoSmtrbGpSWDU5R3h5Rk9BY3ZUMmZOaTI2RG9BSXRPNVVvcHNFclFlanN0RXo1cTluUUU4UFBUTEo1eElfSERZRWl6aGhyT0U0dEFkcUZTYTRJQlVCaERxQmNpNjVoRy10azFqUDdXU21JUmgtb3VOeTVQUEk5czVkcjA3WGdfX1BpeEI3bnJCQzNMQ0Q4eEJrSFlxaEEwM2lHSjFIOFVrblZfVV93a1lpUFA1ZXFpQUw5WmJrZGc?oc=5",
-   "source": "Deccan Chronicle",
-   "published": "2026-12-25T09:25:36+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Naidu",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "2e7fdc99a624",
-   "title": "Budget 2027: India has mastered the art of the startup. Now comes the scale-up",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOSmUyZlFhTm5xRlVNajJkWVgxVkt6S3l0WFQtaHY4THBLdVJOTkRINkUyS3dRbVVmdi0yQVBWREMzNDJhcW9uTTFmSlZiQ2hUTFFIZkYxMkN3dEZKYUU3UmZ4aHVJVnJfNHJCV3V0cUo0R0lRMXFpcEpTalpWRkNBeERSLXBFa3RsTzJuNkhUY3VQbkNmcnNUNHg4WEQ1VGtNenNlSnFDUjlrbi1hYkdhczJ1Q1M2ZWNENFVMYnVNQ2lCRVowaFNDN21jcUIyR2YwSEtubUJaQmFKTUQwMU5jWm5kMnJ2eHFWMjdnYkZKYjl1LXBTVDE0TnJKQ2g2ZGlPZS1qLWVPT2tMLVBJYjdxZnRFa1R1R0ZZbWlsVXhhZnFZTUtBWGYxeWRJNzhnc1pubE9KUjRxakpXZ9IBvwJBVV95cUxNRVQza0ItZnpEREJjbGJRQ0o2bTVBcjBxeGJmM3ZuMThsRU04RlZmVlR4ZExDRVRhX3ZQaDlCbkljQ0VPZk95akE3eVI3UEtOYUd3T01TWVhfdUpzaEt5N3FabEhUSWJ2Unp4SElnckE1eks5cFl2UUxyOEFidEZKUWIwWDVhd0xKUGRnUzNsVU5IN3VTX2tNLUYybE1EYlRScWpwZEtYZFZzNFZsZzNWTEgyelpESl9GX1lwSU9nQkI0TDBlRGdURVRHMzVTWTJBM2U1UW9NWnExRXhYdEJxbFVBYXBXUVQ4WUhsaXFfdmpOX09Oc0Z1TUpra1pLV0xYUXJYN2hZVkdoWFlMMS1wMkxWUlhWZ0dTbE5aS2szY1R6cUtBTVVibm9FVDIyTVVnRjV3LUo3cHI3cnF6MldZ?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-25T09:16:44+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Budget",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "a6ec8556d179",
-   "title": "UCF, ORF America launch multi-year India-U.S. partnership",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2l5RlZHeFlabFN5aUpYVXJVN29DTlJYS1l1cHdPb05LdHJKcTg5bndIZzBCUHFHVHN1R1JvQmlubW9HYUhQNEJiNkxlRndMVklYVUdzT3ZVN3d3Z1FIamxua1oyazBjNWNuQXV4Z3BvYjlkV3BPcV9Zek5lbUhJUnpKRUpubk1vUTF6VEJvUG9CSldndFZSOGtNMEI4VGM?oc=5",
-   "source": "New India Abroad",
-   "published": "2026-12-25T08:56:01+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "UCF ORF America",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "7ee4ea6b0b61",
-   "title": "India\u2019s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
-   "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
-   "source": "YourStory",
-   "published": "2026-12-25T08:55:06+00:00",
-   "score": 27,
-   "category": "other",
-   "company": "India\u2019s",
-   "amount": "",
-   "stage": "",
-   "founders": [
-    {
-     "name": "Ronnie Screwvala",
-     "handle": null
-    }
-   ],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "f68a81a3b1ad",
-   "title": "Akshayakalpa Organic Revenue Grows Fivefold in Four Years, Posts First Profit",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFJINzVFSDZycXFqbF9GUGJYVDFFOGY4MDREYmY1blpGVzRBRkEyY3hIbDRONk9GcXNPQjl2eFpidGhaY25kek05Vl9nQVdNaEExMmhqNjc2bWJvUXpqZEF3VFNtVHJnZnd0UlYtdUV1cXhzWnE3aVBScEUzRTV5dG9TMDJkWF82ZzVacEFzaS15NGRNb2dFemJDdEg2cmRtWUZiZFBaNmUyTHA2REE?oc=5",
-   "source": "Indian Retailer",
-   "published": "2026-12-25T08:48:45+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Akshayakalpa Organic Revenue Grows Fivefold",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "326574adb075",
-   "title": "Air India to launch new direct Mumbai-Tel Aviv route from April 2027 after 7-year gap",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc1k0azd3OGNWdzkyZDI4LVZGWndPRy1DbVpxWVdHS3ZvWFl1R1ZVZ0N0M2pBNW1RazVDek5EUjhLWXBOTEVVaEhiQW1xWEc4Tks0cFVTYzB6OFJMNW40OFE4cEFyOEdwaXhYcU04MFVqbUE5dGg1LV9aZjRGSjBfb3FKZF9kZjdOZ2h0aTc0UlNNTGQydWxmMGZ3OU1NenZwa2tsYW9oTmFkcG81bjh3SjM0LVA?oc=5",
-   "source": "Public TV English",
-   "published": "2026-12-25T08:26:54+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Air India",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "f1b518eb0728",
-   "title": "TCS, TPG step up data centre bet with fresh \u20b9850 crore investment",
-   "url": "https://www.livemint.com/companies/news/tcs-tpg-step-up-ai-data-centre-investment-india-it-services-company-hcl-tech-11798173168872.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-25T08:10:04+00:00",
-   "score": 36,
-   "category": "other",
-   "company": "TCS TPG",
-   "amount": "\u20b9850 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "\u20b9850 crore"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "fbbb269ffe1c",
-   "title": "- Inc42",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA5cXl2Y0JIVEFEbmtFczhXS0FpcHVTQ3hjeUJVUTdRRXJqcUVxcTJLTkJZOXVGVXE5SDhianlnaS0?oc=5",
-   "source": "Inc42",
-   "published": "2026-12-25T08:08:49+00:00",
-   "score": 6,
-   "category": "other",
-   "company": "",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "no company named"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "33e2473c82f3",
-   "title": "Shoppers Stop Launches Annual End of Season Sale Across 500+ Premium Brands",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkZOdzdBMXdCTDQwOHZQRUpSTXBtVVRPcHpFOHRuU0VjQ3VXOHdrTjk1T1ZOSkI3cUhLbC1wTER2X3hNNFN4bkE4YUJ2WDJILXZwVWsyRVNZOU5lbXdDeDJ3Y1F5d1IybzVicnMyU1NlMVdnNk8wT3RQbTlLUTBGbkxNU2ZGdm0xSGl0a0dBX1RKZnItRE9BWmdEV0NKZUhaTEFHTVkxc19xMGc?oc=5",
-   "source": "Indian Retailer",
-   "published": "2026-12-25T08:05:50+00:00",
-   "score": 63,
-   "category": "launch",
-   "company": "Shoppers Stop",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "launch in headline"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "9fdebdc58948",
-   "title": "PhonePe's financials: what the numbers show beyond UPI scale",
-   "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
-   "source": "YourStory",
-   "published": "2026-12-25T07:50:39+00:00",
-   "score": 40,
-   "category": "other",
-   "company": "PhonePe's",
-   "amount": "Rs201.2 crore",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event",
-    "Rs201.2 crore"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "5fae46f5ac20",
-   "title": "Bergner India",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXSUxtd1d5MElqaE5IVmgwVFFWRWlCMXdxME56OVctdU9HVnBMNmN2bmdBT0hObFZhV3RHdzgwdUI4elRGekJaU3hQWnJDdlg1?oc=5",
-   "source": "Entrackr",
-   "published": "2026-12-25T07:43:42+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Bergner India",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "af20f61498bd",
-   "title": "Wow! Momo Foods Targets Gen Z with New Burger Brand Drip Burger",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdGlqUzZ0ci1BdFpkb1FMOVZOLTBqSmpxLTY4dnBETUpOTGZqQ1BvT3JVSlVlbjNHTVB1Zl91dEJ5ZFUyczh0Tlp3TXlVaENCUnNPRnJiUXdsY3hZdzU1NFNXVzJLLXRPRlZEM3BEU2VNcTNDMDhuN1BjbEhVdDZiMG9DVHVZckpNcHhFdDBQdGdILWlGZ1JaSg?oc=5",
-   "source": "Indian Retailer",
-   "published": "2026-12-25T07:41:15+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Wow! Momo Foods Targets Gen",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "f3d1438bcf03",
-   "title": "Zouk Raises Rs 135 Cr in Series C Funding Led by Tata Capital",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUpGYkdteUxUWDExdnVtVjVVV1VoWmxTd3FFa01WVHVPQjlhUzZhMklJMTR3cFNPc1lBWmZOTE5iVjNnaHdCYVNOSzdYNVY3TVBabVZmODdLMEkzWnBrSDlnNXBBcFBJMHVIMDVoeXFEZGJaS2FlR1pzQ05jcGptdlpodUtxdk9qLThPVTk1ckxLM1VBNlE?oc=5",
-   "source": "Indian Retailer",
-   "published": "2026-12-25T07:36:58+00:00",
-   "score": 78,
-   "category": "funding",
-   "company": "Zouk",
-   "amount": "Rs135 Cr",
-   "stage": "Series C",
-   "founders": [],
-   "reasons": [
-    "funding in headline",
-    "Rs135 Cr",
-    "Series C"
-   ],
-   "alerted": true
-  },
-  {
-   "id": "e369df93ecc3",
-   "title": "Maruti Suzuki sees production impact of up to 35,000 units in FY27 due to a fire at its supplier's facility",
-   "url": "https://www.livemint.com/companies/news/maruti-suzuki-sees-production-impact-of-up-to-35-000-units-in-fy27-due-to-fire-incident-at-supplier-11798183106878.html",
-   "source": "Livemint Companies",
-   "published": "2026-12-25T07:21:12+00:00",
-   "score": 8,
-   "category": "other",
-   "company": "Maruti Suzuki",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "India only in body",
-    "no clear event"
-   ],
-   "alerted": false
-  },
-  {
-   "id": "72c7890d4cac",
-   "title": "Yoginii Looks to Build a Dedicated Women's Wellness Marketplace, Targets 100+ Brands",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWXJNdnZfWXdLb2I5Xy1YdWpYNXgtMzFyNURLczN1SElBUjRib0VFcktGRHdfTE16UzBRX1FpWGtKT3BMY1V3Nk81cTF6a2RBSVNlZGRHYmdRTnlCUmozZElPZzBIWEw4WFJxbjdoTVd0cjRDQzBFOXJMVXU4VVNRTmh4R0pUX1I0V1ItRE1mLUQzMTZXTzZnbkwwM0VWenU3TExtbmRQMGJUVFVRcEkwS2hzWUtqZE5RNjNRMlFJN3l2WERUTUdZ?oc=5",
-   "source": "Indian Retailer",
-   "published": "2026-12-25T07:16:38+00:00",
-   "score": 18,
-   "category": "other",
-   "company": "Yoginii Looks",
-   "amount": "",
-   "stage": "",
-   "founders": [],
-   "reasons": [
-    "no clear event"
-   ],
-   "alerted": false
   }
  ]
 }
